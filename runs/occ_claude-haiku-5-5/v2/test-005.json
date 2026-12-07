@@ -1,0 +1,256 @@
+{
+ "doc_id": "test-005",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "30885203",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "03/28/2020",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Shepard PLC 38754 Lisa Grove Lake Billyton, ID 54381",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Mays and Sons 4681 Warner Mountains Gillmouth, NY 78497",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "929-84-1184",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "937-72-6142",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB02ONNL63005814637467",
+   "confidence": "medium",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "CORK POPS Black WINE OPENER and Foil Remover",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "8,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "24,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "26,40",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Stemware Rack Display Kitchen Wine Glass Holder Bottle Carbon Steel Free Punch",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "42,32",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "126,96",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "139,66",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Bicycle Wine Bottle Holder/Excellent Condition",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "4,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "19,96",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "21,96",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Vintage Anjou Water Goblets/Wine Glass New Set by Leonard Silver MFG 4 Piece Set",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "9,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "27,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "29,70",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Wine Things Unlimited - Tipsy Wine Elf - Pewter Wine Bottle Stopper/Cork",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "8,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "44,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "49,45",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Waterford Elegance Chardonnay Wine Glass, Pair - 40001097 New In Box",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "19,98",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "79,92",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "87,91",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 322,79",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 32,28",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 355,07",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4012,
+ "output_tokens": 1314,
+ "latency_s": 5.81,
+ "route": "vision"
+}

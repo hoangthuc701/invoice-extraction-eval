@@ -1,0 +1,288 @@
+{
+ "doc_id": "devhard-003",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "67583819",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "06/01/2012",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Gibson Ltd, 92975 Scott Mount, Lake Laurentown, ND 29361",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Gomez-Martinez, 225 King Roads, West Scott, NV 81463",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "911-94-3128",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "911-97-3515",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB44NGGP09758261462915",
+   "confidence": "medium",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Escada Long Black Dress SZ 40 100% Silk Lining",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "74,99",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "224,97",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "247,47",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Lilly Pulitzer Lillywood California 8 Shift Dress",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "76,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "76,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "83,60",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Guess White Halter Dress Size 10",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "13,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "65,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "71,50",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Women Elegant Fashion O-Neck Knee Length Short Sleeve Retro Floral Print Dress",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "12,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "12,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "13,20",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "sandro dress",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "80,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "400,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "440,00",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Women Sexy Lingerie Lace Dress Underwear Babydoll Sleepwear G-string Bikini Lot",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "0,99",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1,98",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2,18",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Women's Almatrichi Madrid Dress Chevron Boho Ethnic Exotic Tribal Size 42 L",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "54,86",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "109,72",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "120,69",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 889,67",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 88,97",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 978,64",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3903,
+ "output_tokens": 1479,
+ "latency_s": 13.26,
+ "route": "vision"
+}

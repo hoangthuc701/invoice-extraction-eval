@@ -1,0 +1,89 @@
+{
+  "doc_id": "devhard-003",
+  "split": "dev_hard",
+  "file": "devhard-003.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#7",
+  "kind": "hard",
+  "degradations": [
+    "perspective (top squeeze 5%)",
+    "rotate -3.7 deg",
+    "downscale x0.28",
+    "blur r=2.1",
+    "strong shadow",
+    "sensor noise",
+    "jpeg q=30"
+  ],
+  "header": {
+    "invoice_no": "67583819",
+    "invoice_date": "06/01/2012",
+    "seller": "Gibson Ltd 92975 Scott Mount Lake Laurentown, ND 29361",
+    "client": "Gomez-Martinez 225 King Roads West Scott, NV 81463",
+    "seller_tax_id": "911-94-3128",
+    "client_tax_id": "911-97-3515",
+    "iban": "GB44NGGP09758261462915"
+  },
+  "items": [
+    {
+      "description": "Escada Long Black Dress SZ 40 100% Silk Lining",
+      "qty": "3,00",
+      "net_price": "74,99",
+      "net_worth": "224,97",
+      "vat_rate": "10%",
+      "gross_worth": "247,47"
+    },
+    {
+      "description": "Lilly Pulitzer Lillywood California 8 Shift Dress",
+      "qty": "1,00",
+      "net_price": "76,00",
+      "net_worth": "76,00",
+      "vat_rate": "10%",
+      "gross_worth": "83,60"
+    },
+    {
+      "description": "Guess White Halter Dress Size 10",
+      "qty": "5,00",
+      "net_price": "13,00",
+      "net_worth": "65,00",
+      "vat_rate": "10%",
+      "gross_worth": "71,50"
+    },
+    {
+      "description": "Women Elegant Fashion O-Neck Knee Length Short Sleeve Retro Floral Print Dress",
+      "qty": "1,00",
+      "net_price": "12,00",
+      "net_worth": "12,00",
+      "vat_rate": "10%",
+      "gross_worth": "13,20"
+    },
+    {
+      "description": "sandro dress",
+      "qty": "5,00",
+      "net_price": "80,00",
+      "net_worth": "400,00",
+      "vat_rate": "10%",
+      "gross_worth": "440,00"
+    },
+    {
+      "description": "Women Sexy Lingerie Lace Dress Underwear Babydoll Sleepwear G-string Bikini Lot",
+      "qty": "2,00",
+      "net_price": "0,99",
+      "net_worth": "1,98",
+      "vat_rate": "10%",
+      "gross_worth": "2,18"
+    },
+    {
+      "description": "Women's Almatrichi Madrid Dress Chevron Boho Ethnic Exotic Tribal Size 42 L",
+      "qty": "2,00",
+      "net_price": "54,86",
+      "net_worth": "109,72",
+      "vat_rate": "10%",
+      "gross_worth": "120,69"
+    }
+  ],
+  "totals": {
+    "total_net": "$ 889,67",
+    "total_vat": "$88,97",
+    "total_gross": "978,64"
+  },
+  "label_fixes": []
+}

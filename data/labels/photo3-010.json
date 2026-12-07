@@ -1,0 +1,34 @@
+{
+  "doc_id": "photo3-010",
+  "split": "real_photo_3",
+  "file": "photo3-010.jpg",
+  "source": "Cruz & Castelli, Zenodo 10.5281/zenodo.6371710 (CC BY 4.0) 20210428_150825.jpg",
+  "kind": "real_photo",
+  "degradations": [],
+  "country": "PT",
+  "date_order": "dmy",
+  "scored_fields": [
+    "invoice_no",
+    "invoice_date",
+    "seller_tax_id",
+    "client_tax_id",
+    "total_vat",
+    "total_gross"
+  ],
+  "header": {
+    "invoice_no": "A/29567",
+    "invoice_date": "04/03/2019",
+    "seller": "jmtd - ferragens do combro lda calçada do combro nº3 1200-110 lisboa",
+    "client": null,
+    "seller_tax_id": "513 350 535",
+    "client_tax_id": "510776914",
+    "iban": null
+  },
+  "items": null,
+  "totals": {
+    "total_net": null,
+    "total_vat": "15,24",
+    "total_gross": "81,50"
+  },
+  "label_fixes": []
+}

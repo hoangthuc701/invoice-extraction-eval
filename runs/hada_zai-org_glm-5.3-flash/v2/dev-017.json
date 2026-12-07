@@ -1,0 +1,256 @@
+{
+ "doc_id": "dev-017",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "96051364",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "04/28/2020",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Jackson Ltd, 134 Catherine Valley Apt. 756, Lake Jennifer, NE 09531",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "Williams, Fowler and Phillips, 115 Mccormick Knolls, North Kevin, TN 27580",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "914-85-0938",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "963-87-9620",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB61XXNT90578783067262",
+   "confidence": "medium",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "49\"x22\" Marble Top Center Table Carnelian Mosaic Italian Art Christmas Gift Arts",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "2 400,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "9 600,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "10 560,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "6'x3' Marble Dining Center Table With Black Top Floral Collectible Inlaid E963",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "6 040,40",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "18 121,20",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "19 933,32",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "7'x4' Blue Random Marble Dining Hallway Table Top Lapis Lazuli Inlay Decor E947A",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "8 194,09",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "40 970,45",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "45 067,50",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "36\" Marble White Top Counter Table Lapis Inlaid Pietradura Art Christmas Gifts",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "3 200,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "9 600,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "10 560,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "6'x3' White Marble Dining Table Top Multi Inlay Floral Elephant Art Decor H4952",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "6 408,49",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "32 042,45",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "35 246,69",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "6'x3' Marble Dining Center Table Marquetry Inlay Italian Mosaic Patio Arts H3112",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "6 647,61",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "33 238,05",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "36 561,85",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 143 572,15",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 14 357,22",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 157 929,37",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3139,
+ "output_tokens": 4115,
+ "latency_s": 29.7,
+ "route": "vision"
+}

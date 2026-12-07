@@ -1,0 +1,96 @@
+{
+ "doc_id": "photo3-004",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "11272",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "27-07-18",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "GAR. RIBAMAR F.CUNHA COSTA, Rua Correia Teles 20 B, 1350-099 Lisboa",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME, LISBOA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "PT500119406",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "GASOLEO SIMPLES",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "31.20 L",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1.424 EUR / L",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "44.43",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23.00%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "44.43",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "36.12",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "8.31",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "44.43",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 455,
+ "latency_s": 6.9,
+ "route": "vision"
+}

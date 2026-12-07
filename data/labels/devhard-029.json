@@ -1,0 +1,51 @@
+{
+  "doc_id": "devhard-029",
+  "split": "dev_hard",
+  "file": "devhard-029.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#4",
+  "kind": "hard",
+  "degradations": [
+    "perspective (top squeeze 4%)",
+    "rotate -4.9 deg",
+    "downscale x0.31",
+    "blur r=1.9",
+    "strong shadow",
+    "sensor noise",
+    "jpeg q=30"
+  ],
+  "header": {
+    "invoice_no": "76588527",
+    "invoice_date": "11/21/2018",
+    "seller": "Oliver and Sons 49905 Anthony Loaf North Kristi, WA 43365",
+    "client": "Kirby-Charles 4159 Brown Valley Apt. 572 Brownstad, MN 48794",
+    "seller_tax_id": "991-79-5422",
+    "client_tax_id": "982-95-3864",
+    "iban": "GB27XROJ22702939702011"
+  },
+  "items": [
+    {
+      "description": "Nintendo 64 Console with Box, Foam and extra oem controller",
+      "qty": "1,00",
+      "net_price": "120,00",
+      "net_worth": "120,00",
+      "vat_rate": "10%",
+      "gross_worth": "132,00"
+    },
+    {
+      "description": "Sony PlayStation 3 150GB Charcoal Black Console (Used)",
+      "qty": "4,00",
+      "net_price": "139,99",
+      "net_worth": "559,96",
+      "vat_rate": "10%",
+      "gross_worth": "615,96"
+    }
+  ],
+  "totals": {
+    "total_net": "$679,96",
+    "total_vat": "$68,00",
+    "total_gross": "$ 747,96"
+  },
+  "label_fixes": [
+    "header.iban"
+  ]
+}

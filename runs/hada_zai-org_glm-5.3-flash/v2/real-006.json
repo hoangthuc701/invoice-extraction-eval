@@ -1,0 +1,160 @@
+{
+ "doc_id": "real-006",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "FT 014/6892",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-03-27 10:14:20",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Pastelaria MouraPão II, Manuel Odilia & Paulo Barbosa, Lda, Av. da Marina Loja 5 e 6 8125-468",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "flikehome algarve lda",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "509875645",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "514407395",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "tranças creme",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1.60",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "13",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1.60",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Torta",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1.30",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "13",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1.30",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Cafe",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1.60",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "13",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1.60",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "3.99",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0.51",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "4.50",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 2850,
+ "latency_s": 23.69,
+ "route": "vision"
+}

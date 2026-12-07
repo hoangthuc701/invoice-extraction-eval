@@ -1,0 +1,288 @@
+{
+ "doc_id": "dev-024",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "14878236",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "04/26/2015",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Hernandez, Coleman and Alvarado, 6080 Justin Fort Suite 152, Brownburgh, NC 87582",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Turner-Green, 7245 Stephens Orchard, Lake Mitchellview, MI 50388",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "988-79-4495",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "950-70-5065",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB17VARZ09653710676977",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Cabi 5610 Striped White Blue Launch Maxi Dress Womens Sz M",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "48,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "146,97",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "161,67",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Boden black blue floral short sleeve dress size 6",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "36,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "73,98",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "81,38",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Ann Taylor LOFT 3/4 Knit Sleeve Dress Size 0",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "8,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "32,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "35,20",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Divided Black Asymmetrical Dress -size 8 - NWT",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "7,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "15,98",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "17,58",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Women Elegant Fashion O-Neck Knee Length Short Sleeve Retro Floral Print Dress",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "12,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "48,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "52,80",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Vintage 90s Sostanza Plus Size Dress 22W Floral Cottagecore",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "49,96",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "149,88",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "164,87",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Matilda Jane Women's Light Rising High Low Green Floral Dress Size L Pockets",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "50,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "50,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "55,00",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 516,81",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 51,68",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 568,49",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3081,
+ "output_tokens": 1538,
+ "latency_s": 11.84,
+ "route": "vision"
+}

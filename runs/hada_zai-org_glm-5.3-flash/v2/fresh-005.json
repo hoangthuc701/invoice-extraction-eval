@@ -1,0 +1,96 @@
+{
+ "doc_id": "fresh-005",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "FT 08280051901010618/004806",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "26-11-2019",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller": {
+   "value": "Pingo Doce - Distribuição Alimentar, S.A. Sede: R Actor António Silva,N7, 1649-033 Lisboa",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME LDA, AV DA LIBERDADE 36 1B 1250/145, Lisboa",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500829993",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "E 23% REC AIRWICK FMATIC W",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "4,06",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "4,99",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "4,06",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,93",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "4,99",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 6102,
+ "latency_s": 53.5,
+ "route": "vision"
+}

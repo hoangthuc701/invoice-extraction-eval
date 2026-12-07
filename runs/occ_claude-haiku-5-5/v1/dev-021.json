@@ -1,0 +1,160 @@
+{
+ "doc_id": "dev-021",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "53339803",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "09/11/2018",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Evans LLC, 507 Young Parks Suite 231, Robinsonside, WV 82205",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Ball, Smith and Rhodes, 472 Marcus Courts, Kristinatown, AK 01280",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "968-83-7054",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "991-83-1943",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB94JWPV41308802932072",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Yilong 5.5'x8' Handwoven Silk Area Rugs Red Living Room Classic Carpets 1696",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "3 300,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "3 300,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "3 630,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "YILONG 4'x6' Golden Handmade Area Carpet Tribal Hand Knotted Silk Rugs 074B",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "3 600,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "3 600,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "3 960,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Yilong 5'x7' Handknotted Silk Carpet Home Interior Classic Luxury Area Rug 1047",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "8 400,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "8 400,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "9 240,00",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 15 300,00",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 1 530,00",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 16 830,00",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3764,
+ "output_tokens": 875,
+ "latency_s": 4.92,
+ "route": "vision"
+}

@@ -1,0 +1,34 @@
+{
+  "doc_id": "photo3-008",
+  "split": "real_photo_3",
+  "file": "photo3-008.jpg",
+  "source": "Cruz & Castelli, Zenodo 10.5281/zenodo.6371710 (CC BY 4.0) 20210508_202449.jpg",
+  "kind": "real_photo",
+  "degradations": [],
+  "country": "PT",
+  "date_order": "dmy",
+  "scored_fields": [
+    "invoice_no",
+    "invoice_date",
+    "seller_tax_id",
+    "client_tax_id",
+    "total_vat",
+    "total_gross"
+  ],
+  "header": {
+    "invoice_no": "FTR 6/12364",
+    "invoice_date": "2018-08-19",
+    "seller": "botaminuto centro comercial amoreiras, loja 5041 1070 lisboa",
+    "client": null,
+    "seller_tax_id": "506175502",
+    "client_tax_id": "510776914",
+    "iban": null
+  },
+  "items": null,
+  "totals": {
+    "total_net": null,
+    "total_vat": "0.90",
+    "total_gross": "4.80"
+  },
+  "label_fixes": []
+}

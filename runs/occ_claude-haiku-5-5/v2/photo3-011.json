@@ -1,0 +1,96 @@
+{
+ "doc_id": "photo3-011",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FTR 6/17522",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2018-11-10",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "botaminuto Amoreiras, Consertos Rapidos Amoreiras, Lda Sede: R Quinta Palmeiras,31 D. Deiras Centro Comercial Amoreiras, loja 5041 1070 Lisboa",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME LISBOA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "506175502",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "CHAVE PLANA UL050 / U-5D 172",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "3.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "2.400",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "5.85",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "7.20",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "5.85",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "1.35",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "7.20",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 1248,
+ "latency_s": 9.5,
+ "route": "vision"
+}

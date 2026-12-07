@@ -1,0 +1,73 @@
+{
+  "doc_id": "test-003",
+  "split": "test",
+  "file": "test-003.png",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#48",
+  "kind": "clean",
+  "degradations": [],
+  "header": {
+    "invoice_no": "37959814",
+    "invoice_date": "07/12/2013",
+    "seller": "Moore, Wells and Wilson 98502 Walker Parkways Cassandraside, OR 96399",
+    "client": "Hopkins-Moreno 6832 Rice Mill Apt. 735 Carterfort, NV 04380",
+    "seller_tax_id": "967-92-2894",
+    "client_tax_id": "970-94-8001",
+    "iban": "GB05XBMF67798318915337"
+  },
+  "items": [
+    {
+      "description": "10-Core Gaming Computer Desktop PC Tower HDMI 8GB DDR4 R7 Graphic CUSTOM BUILT",
+      "qty": "4,00",
+      "net_price": "348,88",
+      "net_worth": "1395,52",
+      "vat_rate": "10%",
+      "gross_worth": "1535,07"
+    },
+    {
+      "description": "Dell Desktop Computer 3020 Micro Tiny PC Intel i3 4GB 120GB SSD Windows 10 WiFi",
+      "qty": "5,00",
+      "net_price": "134,95",
+      "net_worth": "674,75",
+      "vat_rate": "10%",
+      "gross_worth": "742,23"
+    },
+    {
+      "description": "Custom Gaming Computer Ryzen 7 2700 32GB DDR4 Nvidia RTX 2060 RGB SSD 500GB HDD",
+      "qty": "2,00",
+      "net_price": "1092,27",
+      "net_worth": "2184,54",
+      "vat_rate": "10%",
+      "gross_worth": "2402,99"
+    },
+    {
+      "description": "10-Core Gaming Computer Desktop PC Tower 500 GB Quad 8GB AMD R7 GRAPHICS NEW",
+      "qty": "3,00",
+      "net_price": "501,32",
+      "net_worth": "1503,96",
+      "vat_rate": "10%",
+      "gross_worth": "1654,36"
+    },
+    {
+      "description": "Dell Desktop Computer PC Optiplex 790 Quad Core i5 8GB 480GB SSD Windows 10 Wifi",
+      "qty": "5,00",
+      "net_price": "144,99",
+      "net_worth": "724,95",
+      "vat_rate": "10%",
+      "gross_worth": "797,45"
+    },
+    {
+      "description": "Dell Desktop ComputerlIntel Core 2 Duo 8GB 1TB HD Windows 10 PC 22\" LCD Wifi",
+      "qty": "2,00",
+      "net_price": "69,95",
+      "net_worth": "139,90",
+      "vat_rate": "10%",
+      "gross_worth": "153,89"
+    }
+  ],
+  "totals": {
+    "total_net": "$6623,62",
+    "total_vat": "$ 662,36",
+    "total_gross": "$7285,98"
+  },
+  "label_fixes": []
+}

@@ -1,0 +1,34 @@
+{
+  "doc_id": "photo3-016",
+  "split": "real_photo_3",
+  "file": "photo3-016.jpg",
+  "source": "Cruz & Castelli, Zenodo 10.5281/zenodo.6371710 (CC BY 4.0) 20210428_144106.jpg",
+  "kind": "real_photo",
+  "degradations": [],
+  "country": "PT",
+  "date_order": "dmy",
+  "scored_fields": [
+    "invoice_no",
+    "invoice_date",
+    "seller_tax_id",
+    "client_tax_id",
+    "total_vat",
+    "total_gross"
+  ],
+  "header": {
+    "invoice_no": "FS 1A1901/1152",
+    "invoice_date": "2019-02-07",
+    "seller": "rogerio pais, lda avenida almirante reis, 9-e 1150-007 lisboa",
+    "client": null,
+    "seller_tax_id": "500544000",
+    "client_tax_id": "510776914",
+    "iban": null
+  },
+  "items": null,
+  "totals": {
+    "total_net": null,
+    "total_vat": "0,99",
+    "total_gross": "5.30"
+  },
+  "label_fixes": []
+}

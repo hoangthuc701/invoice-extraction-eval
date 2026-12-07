@@ -1,0 +1,77 @@
+{
+  "doc_id": "dev-006",
+  "split": "dev",
+  "file": "dev-006.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 test#23",
+  "kind": "degraded",
+  "degradations": [
+    "sensor noise",
+    "downscale x0.4",
+    "uneven lighting"
+  ],
+  "header": {
+    "invoice_no": "71748307",
+    "invoice_date": "12/24/2011",
+    "seller": "Velasquez, Ward and Ballard 87336 Payne Way Suite 716 Parkerton, FL 76330",
+    "client": "Lewis Group 537 Wilson Parkways North Mary, AL 69775",
+    "seller_tax_id": "950-74-4484",
+    "client_tax_id": "996-86-8087",
+    "iban": "GB48EAPQ46997886926034"
+  },
+  "items": [
+    {
+      "description": "2pcs baby boys clothes cotton hoodied top+pants baby boys Outfits gentleman",
+      "qty": "5,00",
+      "net_price": "10,99",
+      "net_worth": "54,95",
+      "vat_rate": "10%",
+      "gross_worth": "60,45"
+    },
+    {
+      "description": "fire los angeles dress Medium",
+      "qty": "2,00",
+      "net_price": "6,50",
+      "net_worth": "13,00",
+      "vat_rate": "10%",
+      "gross_worth": "14,30"
+    },
+    {
+      "description": "PAS DE CALAIS DRESS WOMENS SIZE 36",
+      "qty": "3,00",
+      "net_price": "9,95",
+      "net_worth": "29,85",
+      "vat_rate": "10%",
+      "gross_worth": "32,83"
+    },
+    {
+      "description": "Zara Yellow Shift Dress XS",
+      "qty": "5,00",
+      "net_price": "24,75",
+      "net_worth": "123,75",
+      "vat_rate": "10%",
+      "gross_worth": "136,13"
+    },
+    {
+      "description": "miley cyrus Bubble Dress",
+      "qty": "2,00",
+      "net_price": "16,00",
+      "net_worth": "32,00",
+      "vat_rate": "10%",
+      "gross_worth": "35,20"
+    },
+    {
+      "description": "NWT $1200 J.Crew Silk Chiffon Ivory Wedding Dress with Beading",
+      "qty": "4,00",
+      "net_price": "295,00",
+      "net_worth": "1180,00",
+      "vat_rate": "10%",
+      "gross_worth": "1298,00"
+    }
+  ],
+  "totals": {
+    "total_net": "$1433,55",
+    "total_vat": "$ 143,35",
+    "total_gross": "$1576,90"
+  },
+  "label_fixes": []
+}

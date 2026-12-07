@@ -1,0 +1,96 @@
+{
+ "doc_id": "real-019",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "FS 2/36726",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-03-13 09:14",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "DROGARIA SEMINO, SOC.FERRAMENTAS E FERRAGENS SEMINO LDA, MATERIAIS DE CONSTRUCAO - FERRAMENTAS, SEMINO 8125-303 QUARTEIRA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "JOAQUIM BATISTA",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "502607300",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "299.1370 FAMURA -PISTOLA SILICONE T/P",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "7,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "6,46",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "7,95",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "6,46",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "1,49",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "7,95",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 3339,
+ "latency_s": 31.19,
+ "route": "vision"
+}

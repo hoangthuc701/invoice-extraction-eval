@@ -1,0 +1,224 @@
+{
+ "doc_id": "devhard-014",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "56513760",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "10/25/2011",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller": {
+   "value": "Lyons-Murphy\n178 Mann Shoals Apt. 732\nWest Johnview, WI 44188",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "Lawrence LLC\n2959 Marquez Junction Suite 826\nMichaelchester, CA 10095",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "975-78-1218",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "987-70-6179",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB22WVAZ26078980173503",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Nexlink DG41RQ Desktop Computer Windows 10 w/DVD/CD Rom Drive",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "2.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "11.95",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "23.90",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "26.29",
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Gaming PC Desktop Computer HDMI RGB Intel i7 RTX 2060, HDD+SSD, Windows 10, WiFi",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "5.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "999.50",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "4 997.50",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "5 497.25",
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Lenovo i5 | 32GB | 2TB | SSD Windows 10 Pro Desktop Computer PC WiFi Bluetooth",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "139.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "139.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "152.90",
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Gaming PC Desktop Computer RGB Intel i7, RTX 2060, 16GB RAM, 240GB SSD, 2TB HDD",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "903.80",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "903.80",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "994.18",
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "HP 8200 USFF Desktop Computer PC Core i5 4GB 500GB Windows 10 Pro DisplayPort",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "4.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "99.95",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "399.80",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "439.78",
+     "confidence": "low",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 6 464.00",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 646.40",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 7 110.40",
+   "confidence": "low",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 3366,
+ "latency_s": 21.47,
+ "route": "vision"
+}

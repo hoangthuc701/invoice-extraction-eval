@@ -1,0 +1,57 @@
+{
+  "doc_id": "devhard-018",
+  "split": "dev_hard",
+  "file": "devhard-018.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#33",
+  "kind": "hard",
+  "degradations": [
+    "perspective (top squeeze 4%)",
+    "rotate -6.9 deg",
+    "downscale x0.29",
+    "blur r=1.9",
+    "strong shadow",
+    "sensor noise",
+    "jpeg q=30"
+  ],
+  "header": {
+    "invoice_no": "62788012",
+    "invoice_date": "03/12/2013",
+    "seller": "Barker-Fletcher 4689 Pamela Court Suite 384 Courtneychester, UT 24853",
+    "client": "Anderson, Webb and Perkins 4124 Ray Via South Elizabeth, HI 42034",
+    "seller_tax_id": "977-94-1841",
+    "client_tax_id": "999-97-8734",
+    "iban": "GB44TFDA45632987322948"
+  },
+  "items": [
+    {
+      "description": "VINTAGE ANTIQUE BRASS TABLE TOP WINE BOTTLE OPENER /WOOD HANDLE",
+      "qty": "2,00",
+      "net_price": "60,00",
+      "net_worth": "120,00",
+      "vat_rate": "10%",
+      "gross_worth": "132,00"
+    },
+    {
+      "description": "Wall Mounted Upside Down Wine Bottle Rack Goblet Glass Holder Storage Organizer",
+      "qty": "5,00",
+      "net_price": "14,98",
+      "net_worth": "74,90",
+      "vat_rate": "10%",
+      "gross_worth": "82,39"
+    },
+    {
+      "description": "Wine spoon",
+      "qty": "1,00",
+      "net_price": "5,00",
+      "net_worth": "5,00",
+      "vat_rate": "10%",
+      "gross_worth": "5,50"
+    }
+  ],
+  "totals": {
+    "total_net": "$ 199,90",
+    "total_vat": "$ 19,99",
+    "total_gross": "$ 219,89"
+  },
+  "label_fixes": []
+}

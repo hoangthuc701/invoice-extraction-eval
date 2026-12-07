@@ -1,0 +1,224 @@
+{
+ "doc_id": "dev-013",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "32131502",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "02/26/2019",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Campbell, Mathis and Johnson\n5501 Blankenship Brook Suite 458\nDennismouth, AL 87925",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Jimenez, Smith and Lee\n5429 Stevenson Ways Suite 661\nPort Rogerland, AZ 76661",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "909-79-0983",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "958-90-4314",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB10SIZT52690986751126",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "FAST Dell Optiplex Windows 10 Desktop Computer Tower C2D 4GB DVD WiFi 17\" LCD",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "124,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "124,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "137,45",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Gaming PC Computer RX 580 8GB Ryzen 5 2x8GB Ram",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "400,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "800,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "880,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "AMD Quad Core Custom Built Gaming PC Computer Desktop 16GB 2TB Blue LED",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "509,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2 039,96",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2 243,96",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Gaming PC Desktop Computer i5 8GB 120GB SSD+1TB Win10 WIFI +Keyboard",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "168,88",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "675,52",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "743,07",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "HP ProDesk 600 G5 Mini Desktop Computer i5-9500T 8GB 256GB SSD W10 (new)",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "599,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2 396,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2 635,60",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 6 036,43",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 603,64",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 6 640,07",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3081,
+ "output_tokens": 1491,
+ "latency_s": 13.16,
+ "route": "vision"
+}

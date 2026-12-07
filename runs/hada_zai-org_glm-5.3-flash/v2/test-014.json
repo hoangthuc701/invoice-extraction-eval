@@ -1,0 +1,160 @@
+{
+ "doc_id": "test-014",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "61874671",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "07/26/2018",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Gonzales-Faulkner 2532 Ian Springs Suite 638 Williamshire, NE 03882",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Garcia-Jones 0715 Vasquez Ford East Jeanette, MD 91592",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "992-82-8738",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "918-90-3872",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB53QIPA71313865022785",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "fire los angeles dress Medium",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "6,50",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "19,50",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "21,45",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Tommy Bahama Women's V Neck Linen Floral Dress Size M Beige Short Sleeve Tan",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "34,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "69,98",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "76,98",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Jams World Hawaiian � Dress Rayon sz.L",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "65,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "195,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "214,50",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 284,48",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 28,45",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 312,93",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3081,
+ "output_tokens": 1338,
+ "latency_s": 10.45,
+ "route": "vision"
+}

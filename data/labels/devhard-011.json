@@ -1,0 +1,41 @@
+{
+  "doc_id": "devhard-011",
+  "split": "dev_hard",
+  "file": "devhard-011.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#34",
+  "kind": "hard",
+  "degradations": [
+    "perspective (top squeeze 5%)",
+    "rotate -5.1 deg",
+    "downscale x0.3",
+    "blur r=2.0",
+    "strong shadow",
+    "sensor noise",
+    "jpeg q=30"
+  ],
+  "header": {
+    "invoice_no": "87428284",
+    "invoice_date": "06/17/2015",
+    "seller": "Grant and Sons 9167 Holly Divide Apt. 414 Combsside, MI 28094",
+    "client": "Meza, Harrison and Campbell 8386 John Spurs Lauraberg, HI 82777",
+    "seller_tax_id": "990-75-0951",
+    "client_tax_id": "934-80-1178",
+    "iban": "GB78DQDN59792115898542"
+  },
+  "items": [
+    {
+      "description": "That Quail Robert",
+      "qty": "4,00",
+      "net_price": "4,89",
+      "net_worth": "19,56",
+      "vat_rate": "10%",
+      "gross_worth": "21,52"
+    }
+  ],
+  "totals": {
+    "total_net": "$ 19,56",
+    "total_vat": "$ 1,96",
+    "total_gross": "$21,52"
+  },
+  "label_fixes": []
+}

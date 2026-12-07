@@ -1,0 +1,224 @@
+{
+ "doc_id": "test-013",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "12681565",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "09/07/2015",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Clay-Koch 2467 John Knolls Apt. 099 Markside, MT 79068",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Thompson-Baker USNV Kennedy FPO AA 01185",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "915-72-3800",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "971-96-6933",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB20IFBT89821062114124",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "N64 Nintendo System Console Lot Bundle W/ 2 Games 1 Controller Tested Working",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "95,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "479,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "527,95",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Original Nintendo Gaming Console with Robot, 9 games & extras",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "475,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2 375,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2 612,50",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Nintendo BLUE Wii System Game Console Complete with 2 Motion Remotes Tested Work",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "99,98",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "199,96",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "219,96",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Nintendo Gameboy Pocket Console Clear Purple with Box MGB-001 Japan Tested 53",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "85,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "340,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "374,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Playstation 2 Slim console white SCPH-90000 boxed Japan PS2 System",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "199,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "597,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "656,70",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 3 991,91",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 399,19",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 4 391,10",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3081,
+ "output_tokens": 1273,
+ "latency_s": 13.47,
+ "route": "vision"
+}

@@ -1,0 +1,96 @@
+{
+ "doc_id": "fresh-020",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FAC 367061201800337390",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2018-07-19",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "IKEA Portugal, Móveis e Decoração Lda, EN250, R 28 Setembro, 2660-001 Frielas",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME, MED IMOB, LDA, AV DA LIBERDADE, Nº 36 1º B, 1200-000 LISBOA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "505416654",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "EKBY MOSSBY pratel 119?8 aço in",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "2",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "29,50",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "59,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "59,00",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "47,97",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "11,03",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "59,00",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 497,
+ "latency_s": 4.28,
+ "route": "vision"
+}

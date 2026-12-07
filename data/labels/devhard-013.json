@@ -1,0 +1,75 @@
+{
+  "doc_id": "devhard-013",
+  "split": "dev_hard",
+  "file": "devhard-013.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#22",
+  "kind": "hard",
+  "degradations": [
+    "perspective (top squeeze 4%)",
+    "rotate -6.5 deg",
+    "downscale x0.3",
+    "blur r=2.0",
+    "strong shadow",
+    "sensor noise",
+    "jpeg q=30"
+  ],
+  "header": {
+    "invoice_no": "32131502",
+    "invoice_date": "02/26/2019",
+    "seller": "Campbell, Mathis and Johnson 5501 Blankenship Brook Suite 458 Dennismouth, AL 87925",
+    "client": "Jimenez, Smith and Lee 5429 Stevenson Ways Suite 661 Port Rogerland, AZ 76661",
+    "seller_tax_id": "909-79-0983",
+    "client_tax_id": "958-90-4314",
+    "iban": "GB10SIZT52690986751126"
+  },
+  "items": [
+    {
+      "description": "FAST Dell Optiplex Windows 10 Desktop Computer Tower C2D 4GB DVD WiFi 17\" LCD",
+      "qty": "1,00",
+      "net_price": "124,95",
+      "net_worth": "124,95",
+      "vat_rate": "10%",
+      "gross_worth": "137,45"
+    },
+    {
+      "description": "Gaming PC Computer RX 580 8GB Ryzen 5 2x8GB Ram",
+      "qty": "2,00",
+      "net_price": "400,00",
+      "net_worth": "800,00",
+      "vat_rate": "10%",
+      "gross_worth": "880,00"
+    },
+    {
+      "description": "AMD Quad Core Custom Built Gaming PC Computer Desktop 16GB 2TB Blue LED",
+      "qty": "4,00",
+      "net_price": "509,99",
+      "net_worth": "2039,96",
+      "vat_rate": "10%",
+      "gross_worth": "2243,96"
+    },
+    {
+      "description": "Gaming PC Desktop Computer i5 8GB 120GB SSD+1TB Win10 WIFI +Keyboard",
+      "qty": "4,00",
+      "net_price": "168,88",
+      "net_worth": "675,52",
+      "vat_rate": "10%",
+      "gross_worth": "743,07"
+    },
+    {
+      "description": "HP ProDesk 600 G5 Mini Desktop Computer i5-9500T 8GB 256GB SSD W10 (new)",
+      "qty": "4,00",
+      "net_price": "599,00",
+      "net_worth": "2396,00",
+      "vat_rate": "10%",
+      "gross_worth": "2635,60"
+    }
+  ],
+  "totals": {
+    "total_net": "$6036,43",
+    "total_vat": "$ 603,64",
+    "total_gross": "$6640,07"
+  },
+  "label_fixes": [
+    "items.3.description"
+  ]
+}

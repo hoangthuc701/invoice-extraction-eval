@@ -1,0 +1,160 @@
+{
+ "doc_id": "photo3-006",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FS 1A1801/5155",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2018-06-15",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "ROGERIO PAIS, LDA FERRAGENS * FERRAMENTAS * MAQUINAS * UTILIDADES AVENIDA ALMIRANTE REIS, 9-E * 1150-007 LISBOA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500544000",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "0033 0000 01280286463 52",
+   "confidence": "medium",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Asa inox ALFA 2071.200m",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "10,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Tampa caixa aparelhagem",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "2",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "0,30",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "0,60",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Tampa caixa aplique",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "2",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "0,15",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "0,30",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "8,86",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "2,04",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "Eur 10,90",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 1904,
+ "latency_s": 11.97,
+ "route": "vision"
+}

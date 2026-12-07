@@ -1,0 +1,288 @@
+{
+ "doc_id": "test-016",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "97675851",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "05/25/2016",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Baird PLC, 11992 Katherine Centers, Hermanfort, WY 69336",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Smith, Reynolds and Dunn, 54702 Amanda Light Apt. 767, Bryantbury, UT 94774",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "927-99-1999",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "922-98-7164",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB36JVRT41596393361847",
+   "confidence": "medium",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Lives of the Artists, Vol. 2",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "4,49",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "17,96",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "19,76",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "A Woman of Substance",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "4,89",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "9,78",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "10,76",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "The Heart of Rock & Soul by Dave Marsh",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "4,49",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "8,98",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "9,88",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "The Epic of Gilgamesh",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "4,49",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "22,45",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "24,70",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "CCNA 200-301 50 GB AUG 2020 Cisco Video/Official Books/Exam Dumps/Licences",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "5,97",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "6,57",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Theodore Boone: The Activist by John Grisham",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "4,49",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "4,49",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "4,94",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Sasinowski M-Heir Of Ra BOOK NEW",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "17,76",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "71,04",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "78,14",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 140,67",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 14,07",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 154,74",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 1397,
+ "latency_s": 5.96,
+ "route": "vision"
+}

@@ -1,0 +1,256 @@
+{
+ "doc_id": "test-003",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "37959814",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "07/12/2013",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Moore, Wells and Wilson 98502 Walker Parkways Cassandraside, OR 96399",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Hopkins-Moreno 6832 Rice Mill Apt. 735 Carterfort, NV 04380",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "967-92-2894",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "970-94-8001",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB05XBMF67798318915337",
+   "confidence": "medium",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "10-Core Gaming Computer Desktop PC Tower HDMI 8GB DDR4 R7 Graphic CUSTOM BUILT",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "348,88",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1 395,52",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1 535,07",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Dell Desktop Computer 3020 Micro Tiny PC Intel i3 4GB 120GB SSD Windows 10 WiFi",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "134,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "674,75",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "742,23",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Custom Gaming Computer Ryzen 7 2700 32GB DDR4 Nvidia RTX 2060 RGB SSD 500GB HDD",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1 092,27",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2 184,54",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2 402,99",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "10-Core Gaming Computer Desktop PC Tower 500 GB Quad 8GB AMD R7 GRAPHICS NEW",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "501,32",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1 503,96",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1 654,36",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Dell Desktop Computer PC Optiplex 790 Quad Core i5 8GB 480GB SSD Windows 10 Wifi",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "144,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "724,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "797,45",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Dell Desktop Computer [Intel Core 2 Duo 8GB 1TB HD [Windows 10 PC 22\" LCD Wifi",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "69,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "139,90",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "153,89",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 6 623,62",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 662,36",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 7 285,98",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4012,
+ "output_tokens": 1443,
+ "latency_s": 7.01,
+ "route": "vision"
+}

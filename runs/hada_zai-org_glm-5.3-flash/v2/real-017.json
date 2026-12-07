@@ -1,0 +1,96 @@
+{
+ "doc_id": "real-017",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "FT 02114022019/0102/00008700",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-09-27",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Dia Portugal - Sup. Soc. Unip., Lda, DIA PONTE EDF. ALVARES CABRAL, 0270-190 PACO ARCOS",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "PT503003808",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "LIMAO",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.660",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1.79",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2,97",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "6.00%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2,97",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "2,80",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,17",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "2,97",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 4791,
+ "latency_s": 39.65,
+ "route": "vision"
+}

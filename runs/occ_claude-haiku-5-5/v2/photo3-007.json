@@ -1,0 +1,96 @@
+{
+ "doc_id": "photo3-007",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "19/703/000777",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "21/02/2019",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Parque Chão do Loureiro, EMEL Emp. M. Estacionamento Lisboa, Avenida de Berna nº1, 1050 Lisboa",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "Consumidor Final",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "503311332",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Estadia ** Cloureiro-Rot. ** Tarifa: Parque",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1,18 €",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1,45 €",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "1,18 €",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,27 €",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "1,45 €",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 466,
+ "latency_s": 7.43,
+ "route": "vision"
+}

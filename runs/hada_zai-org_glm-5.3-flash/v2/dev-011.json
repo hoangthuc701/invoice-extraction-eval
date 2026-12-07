@@ -1,0 +1,96 @@
+{
+ "doc_id": "dev-011",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "87428284",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "06/17/2015",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Grant and Sons\n9167 Holly Divide Apt. 414\nCombsside, MI 28094",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Meza, Harrison and Campbell\n8386 John Spurs\nLauraberg, HI 82777",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "990-75-0951",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "934-80-1178",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB78DQDN59792115898542",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "That Quail Robert",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "4.89",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "19,56",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "21,52",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 19,56",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 1,96",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 21,52",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3139,
+ "output_tokens": 3958,
+ "latency_s": 34.68,
+ "route": "vision"
+}

@@ -1,0 +1,60 @@
+{
+  "doc_id": "test-019",
+  "split": "test",
+  "file": "test-019.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#15",
+  "kind": "degraded",
+  "degradations": [
+    "blur r=1.6",
+    "sensor noise"
+  ],
+  "header": {
+    "invoice_no": "65095335",
+    "invoice_date": "02/15/2017",
+    "seller": "Payne-Davis 2065 Joshua Via Lake Chadmouth, TX 15224",
+    "client": "Flores LLC 45998 Lance Shores Martinchester, NH 74633",
+    "seller_tax_id": "963-77-0670",
+    "client_tax_id": "946-95-4678",
+    "iban": "GB82ORRJ16785128958323"
+  },
+  "items": [
+    {
+      "description": "15\"x15\" White Marble Chess Top Table Carnelian Inlay Art Black Friday Gift Deco",
+      "qty": "1,00",
+      "net_price": "600,00",
+      "net_worth": "600,00",
+      "vat_rate": "10%",
+      "gross_worth": "660,00"
+    },
+    {
+      "description": "Antique Vintage style hand carved table *Unique*",
+      "qty": "2,00",
+      "net_price": "13 000,00",
+      "net_worth": "26 000,00",
+      "vat_rate": "10%",
+      "gross_worth": "28 600,00"
+    },
+    {
+      "description": "15\"x15\" White Decorative Coffee Table Top Lapis Lazuli Marquetery Patio Décor",
+      "qty": "5,00",
+      "net_price": "645,77",
+      "net_worth": "3228,85",
+      "vat_rate": "10%",
+      "gross_worth": "3551,73"
+    },
+    {
+      "description": "6'x3' White Marble Dining Table Top Multi Inlay Floral Elephant Art Decor H4952",
+      "qty": "2,00",
+      "net_price": "6408,49",
+      "net_worth": "12 816,98",
+      "vat_rate": "10%",
+      "gross_worth": "14 098,68"
+    }
+  ],
+  "totals": {
+    "total_net": "$42 645,83",
+    "total_vat": "$4264,58",
+    "total_gross": "$46910,41"
+  },
+  "label_fixes": []
+}

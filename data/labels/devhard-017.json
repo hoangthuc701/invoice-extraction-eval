@@ -1,0 +1,84 @@
+{
+  "doc_id": "devhard-017",
+  "split": "dev_hard",
+  "file": "devhard-017.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 test#13",
+  "kind": "hard",
+  "degradations": [
+    "perspective (top squeeze 5%)",
+    "rotate 5.4 deg",
+    "downscale x0.34",
+    "blur r=1.7",
+    "strong shadow",
+    "sensor noise",
+    "jpeg q=30"
+  ],
+  "header": {
+    "invoice_no": "96051364",
+    "invoice_date": "04/28/2020",
+    "seller": "Jackson Ltd 134 Catherine Valley Apt. 756 Lake Jennifer, NE 09531",
+    "client": "Williams, Fowler and Phillips 115 Mccormick Knolls North Kevin, TN 27580",
+    "seller_tax_id": "914-85-0938",
+    "client_tax_id": "963-87-9620",
+    "iban": "GB61XXNT90578783067262"
+  },
+  "items": [
+    {
+      "description": "49\"x22\" Marble Top Center Table Carnelian Mosaic Italian Art Christmas Gift Arts",
+      "qty": "4,00",
+      "net_price": "2400,00",
+      "net_worth": "9600,00",
+      "vat_rate": "10%",
+      "gross_worth": "10 560,00"
+    },
+    {
+      "description": "6'x3' Marble Dining Center Table With Black Top Floral Collectible Inlaid E963",
+      "qty": "3,00",
+      "net_price": "6040,40",
+      "net_worth": "18 121,20",
+      "vat_rate": "10%",
+      "gross_worth": "19 933,32"
+    },
+    {
+      "description": "7'x4' Blue Random Marble Dining Hallway Table Top Lapis Lazuli Inlay Decor E947A",
+      "qty": "5,00",
+      "net_price": "8194,09",
+      "net_worth": "40970,45",
+      "vat_rate": "10%",
+      "gross_worth": "45 067,50"
+    },
+    {
+      "description": "36\" Marble White Top Counter Table Lapis Inlaid Pietradura Art Christmas Gifts",
+      "qty": "3,00",
+      "net_price": "3 200,00",
+      "net_worth": "9 600,00",
+      "vat_rate": "10%",
+      "gross_worth": "10 560,00"
+    },
+    {
+      "description": "6'x3' White Marble Dining Table Top Multi Inlay Floral Elephant Art Decor H4952",
+      "qty": "5,00",
+      "net_price": "6408,49",
+      "net_worth": "32042,45",
+      "vat_rate": "10%",
+      "gross_worth": "35 246,69"
+    },
+    {
+      "description": "6'x3' Marble Dining Center Table Marquetry Inlay Italian Mosaic Patio Arts H3112",
+      "qty": "5,00",
+      "net_price": "6647,61",
+      "net_worth": "33 238,05",
+      "vat_rate": "10%",
+      "gross_worth": "36 561,85"
+    }
+  ],
+  "totals": {
+    "total_net": "$143572,15",
+    "total_vat": "$ 14357,22",
+    "total_gross": "$ 157 929,37"
+  },
+  "label_fixes": [
+    "items.5.net_worth",
+    "totals.total_gross"
+  ]
+}

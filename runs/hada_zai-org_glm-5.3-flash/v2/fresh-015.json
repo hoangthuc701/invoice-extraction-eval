@@ -1,0 +1,96 @@
+{
+ "doc_id": "fresh-015",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "FT 04400011901010617/003055",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "11-07-2019",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Pingo Doce Distribuição Alimentar, S.A., R Actor António Silva, N7, 1649-033 Lisboa",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "Feels Like Home, AV DA LIBERDADE 36 1B 1250/145, Lisboa",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500829993",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "C 6% COMPAL LARANJA 1 LT",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "2",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "0,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1,98",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "6%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1,98",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "1,87",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,11",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "1,98",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 3132,
+ "latency_s": 26.54,
+ "route": "vision"
+}

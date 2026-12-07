@@ -1,0 +1,96 @@
+{
+ "doc_id": "real-014",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FT 021140320190102/00000033",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-01-04",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Dia Portugal - Sup. Com. Ltda, DIA FONTE EDF ALVARO CABRAL 02770-190 PAÇO ARCOS",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME, DIREÇAO CLIENTE: LISBOA, LOCALIDADE: CHIADO, COD. POST: null",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "PT500060508",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776514",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "36830 LARANJA DIA 2KG",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "4",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,98",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "7,47",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "6,00%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "7,92",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "7,47",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,45",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "7,92",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 501,
+ "latency_s": 5.1,
+ "route": "vision"
+}

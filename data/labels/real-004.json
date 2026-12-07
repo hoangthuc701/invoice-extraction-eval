@@ -1,0 +1,34 @@
+{
+  "doc_id": "real-004",
+  "split": "real_photo",
+  "file": "real-004.jpg",
+  "source": "Cruz & Castelli, Zenodo 10.5281/zenodo.6371710 (CC BY 4.0) 20210508_152416.jpg",
+  "kind": "real_photo",
+  "degradations": [],
+  "country": "PT",
+  "date_order": "dmy",
+  "scored_fields": [
+    "invoice_no",
+    "invoice_date",
+    "seller_tax_id",
+    "client_tax_id",
+    "total_vat",
+    "total_gross"
+  ],
+  "header": {
+    "invoice_no": "FR CTT2018FR881076502/10843",
+    "invoice_date": "2018-10-18",
+    "seller": "ctt - correios de portugal sa av d. joao ii n f 13 1999-001 lisboa",
+    "client": null,
+    "seller_tax_id": "500077568",
+    "client_tax_id": "510776914",
+    "iban": null
+  },
+  "items": null,
+  "totals": {
+    "total_net": null,
+    "total_vat": "0.00",
+    "total_gross": "2.03"
+  },
+  "label_fixes": []
+}

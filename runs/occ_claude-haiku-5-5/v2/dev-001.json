@@ -1,0 +1,256 @@
+{
+ "doc_id": "dev-001",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "36279024",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "08/18/2014",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Baker, Michael and Martin 288 Higgins Mission Suite 588 New Ryanfort, CA 65376",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Werner-Castillo 2139 Paul Ramp Suite 264 North Wanda, CT 58759",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "986-85-0797",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "990-96-7449",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB83KADG62149078164489",
+   "confidence": "medium",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Oomphies Boys Ankle Boots Shoes Gray Green Kids Size 2 EUC",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "11,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "35,97",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "39,57",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Adult Girl Version Hermione Granger Cosplay Costume Gryffindor Kid size In Stock",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "64,16",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "320,80",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "352,88",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Boys water/beach/pool black orange and blue hook and loop size 13-1 shoes",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,18",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "5,90",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "6,49",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "INC International Concepts Children Shoes nvyzc7, Black, Size Little Kid 2.5",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "73,48",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "220,44",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "242,48",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Nautica Kids Boys Navy & Red with White Rubber Sole Running Sneakers Shoes US 10",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "500,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "500,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "550,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Beyblade Burst B-163 Superking Brave Valkyrie.Ev' 2A Top /Launcher /Grip Kid Toy",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "11,59",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "57,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "63,75",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 1 141,06",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 114,11",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 1 255,17",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4012,
+ "output_tokens": 1354,
+ "latency_s": 7.38,
+ "route": "vision"
+}

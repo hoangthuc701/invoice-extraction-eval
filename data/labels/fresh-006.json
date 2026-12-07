@@ -1,0 +1,34 @@
+{
+  "doc_id": "fresh-006",
+  "split": "real_photo_fresh",
+  "file": "fresh-006.jpg",
+  "source": "Cruz & Castelli, Zenodo 10.5281/zenodo.6371710 (CC BY 4.0) 20210507_212923.jpg",
+  "kind": "real_photo",
+  "degradations": [],
+  "country": "PT",
+  "date_order": "dmy",
+  "scored_fields": [
+    "invoice_no",
+    "invoice_date",
+    "seller_tax_id",
+    "client_tax_id",
+    "total_vat",
+    "total_gross"
+  ],
+  "header": {
+    "invoice_no": "FS A/11564",
+    "invoice_date": "2017-11-14",
+    "seller": "siletrica rua da madalena 176 1100-324 lisboa",
+    "client": null,
+    "seller_tax_id": "500557721",
+    "client_tax_id": "510776914",
+    "iban": null
+  },
+  "items": null,
+  "totals": {
+    "total_net": null,
+    "total_vat": "0,00",
+    "total_gross": "9,84"
+  },
+  "label_fixes": []
+}

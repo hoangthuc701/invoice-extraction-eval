@@ -1,0 +1,128 @@
+{
+ "doc_id": "real-015",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "FS 1/5350",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-06-03",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller": {
+   "value": "O Forno do Fraser, João Carlos Barata Conceição &, Rua do Casino, Nº4 E/C, 8400-515 Carvoeiro",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "181528479",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "514407395",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Fraser 30cm",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "9.50",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "9.5",
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Cerveja",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "2.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2.0",
+     "confidence": "low",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "11.50 EUR",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 4568,
+ "latency_s": 40.26,
+ "route": "vision"
+}

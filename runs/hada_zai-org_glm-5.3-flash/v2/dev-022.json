@@ -1,0 +1,192 @@
+{
+ "doc_id": "dev-022",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "18531177",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "04/30/2015",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Adkins, Campbell and Butler, PSC 8125, Box 9401, APO AA 65326",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Bird, Bates and Johnston, 970 Rowe Street, Kristieton, CO 20645",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "948-87-7876",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "910-92-9312",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB66GZAK57253283036257",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Toddler Car Rain boots 5",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "9,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "27,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "29,70",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Skechers Kids' Snap Sprints Sneaker Size 4 Blue/Black 97546l",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "29,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "119,96",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "131,96",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Skechers Blue Athletic Shoes Kids Size 2 EUC",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "11,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "35,97",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "39,57",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Joma Youth Boy Supercopa 201 Soccer Cleats 4.5 Negro Verde Multitaco Black Green",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "19,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "39,98",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "43,98",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 222,91",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 22,29",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 245,20",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3081,
+ "output_tokens": 1572,
+ "latency_s": 15.23,
+ "route": "vision"
+}

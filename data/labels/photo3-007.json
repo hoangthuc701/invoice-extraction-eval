@@ -1,0 +1,34 @@
+{
+  "doc_id": "photo3-007",
+  "split": "real_photo_3",
+  "file": "photo3-007.jpg",
+  "source": "Cruz & Castelli, Zenodo 10.5281/zenodo.6371710 (CC BY 4.0) 20210428_151425.jpg",
+  "kind": "real_photo",
+  "degradations": [],
+  "country": "PT",
+  "date_order": "dmy",
+  "scored_fields": [
+    "invoice_no",
+    "invoice_date",
+    "seller_tax_id",
+    "client_tax_id",
+    "total_vat",
+    "total_gross"
+  ],
+  "header": {
+    "invoice_no": "19/703/000777",
+    "invoice_date": "21/02/2019",
+    "seller": "parque chão do loureiro avenida de berna n 1 1050 lisboa",
+    "client": null,
+    "seller_tax_id": "503311332",
+    "client_tax_id": null,
+    "iban": null
+  },
+  "items": null,
+  "totals": {
+    "total_net": null,
+    "total_vat": "0.27",
+    "total_gross": "1.45"
+  },
+  "label_fixes": []
+}

@@ -1,0 +1,96 @@
+{
+ "doc_id": "real-019",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FS 2/36726",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-03-13 09:14",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "DROGARIA SEMINO SOC.FERRAMENTAS E FERRAGENS SEMINO LDA MATERIAIS DE CONSTRUCAO - FERRAMENTAS SEMINO 8125-303 QUARTEIRA TEL.289 380 171 FAX 289388200 * EMAIL sffsemino@sapo.pt",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "JOAQUIM BATISTA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "502607300",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "FAMURA -PISTOLA SILICONE T/P",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "6,46",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "6,46",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "7,95",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "6,46",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "1,49",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "7,95 EUR",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 532,
+ "latency_s": 5.38,
+ "route": "vision"
+}

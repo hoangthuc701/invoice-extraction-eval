@@ -1,0 +1,256 @@
+{
+ "doc_id": "dev-010",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "17619666",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "03/09/2020",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Wilkerson Ltd 49006 Saunders Villages Suite 098 North Jennifer, TN 83320",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "English-Brown 56684 Tracey Ranch North Gabrielle, SC 15965",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "941-97-9699",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "937-79-7558",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB40JKGK45011938135603",
+   "confidence": "medium",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Used Couch Dark Blue",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "97,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "194,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "213,40",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Blue Shiny Stone Floral Art Dinning Table Top Marble Kitchen Table Top 48 Inches",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "3 960,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "11 880,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "13 068,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "24\" Sale Online Coffee Top Table Marquetry Inlay Floral Design Christmas Gift",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1 188,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "5 940,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "6 534,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "34\"x34\" Marble Round Top Coffee Table Elephant Floral Inlaid Art Christmas Gifts",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1 900,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "5 700,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "6 270,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "35'' Round Marble Coffee Top Table Floral Marquetry Inlay Furniture Decors B430",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1 259,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "5 036,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "5 539,60",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "54 Inches Marble Dinning Table Top Hand Crafted Reception Table Home Furniture",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "4 452,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "8 904,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "9 794,40",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 37 654,00",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 3 765,40",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 41 419,40",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4082,
+ "output_tokens": 1358,
+ "latency_s": 5.61,
+ "route": "vision"
+}

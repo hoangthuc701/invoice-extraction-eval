@@ -1,0 +1,128 @@
+{
+ "doc_id": "fresh-009",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "024/020191000000/099093",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019 10 18 19:15",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller": {
+   "value": "AUCHAN AMORE TRAS, AUCHAN RETAIL PORTUGAL, S.A., Sede: Trav. Teixeira Junior, 1, 1300-553 Lisboa",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FEELSLIKEHOME LDA, Morada: NAO COMUNICADO, C.P.: 0000000",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "502607920",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "12 SACO PLASTICO 80%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "0,10",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "12 FLUTE ACTUEL 17CL",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "2",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "1,71",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,39",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "2,10",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 1482,
+ "latency_s": 9.78,
+ "route": "vision"
+}

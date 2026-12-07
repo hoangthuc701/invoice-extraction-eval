@@ -1,0 +1,96 @@
+{
+ "doc_id": "photo3-002",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FS 05051021901/0045384",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-03-24 12:11:13",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "MCRC Cascais",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "502 790 024",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Classe: 1",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "0,35 €",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "0,35 €",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 385,
+ "latency_s": 7.88,
+ "route": "vision"
+}

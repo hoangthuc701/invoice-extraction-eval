@@ -1,0 +1,128 @@
+{
+ "doc_id": "photo3-009",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FS 03650101901010623/026987",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "08-03-2019",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Pingo Doce - Distribuição Alimentar, S.A. Sede: R Actor António Silva, N7, 1649-033 Lisboa",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500829993",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "514407395",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "C 6% BAGUETTE FRANCESA",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,000",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "0,39",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "0,39",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "6%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "0,39",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "C 6% PÃO C CHOURIÇO 120 G",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,000",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "0,85",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2,55",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "6%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2,55",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "1,97",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,12",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "2,09",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 597,
+ "latency_s": 6.93,
+ "route": "vision"
+}

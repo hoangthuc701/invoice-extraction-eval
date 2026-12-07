@@ -1,0 +1,34 @@
+{
+  "doc_id": "real-007",
+  "split": "real_photo",
+  "file": "real-007.jpg",
+  "source": "Cruz & Castelli, Zenodo 10.5281/zenodo.6371710 (CC BY 4.0) 20210507_165658.jpg",
+  "kind": "real_photo",
+  "degradations": [],
+  "country": "PT",
+  "date_order": "dmy",
+  "scored_fields": [
+    "invoice_no",
+    "invoice_date",
+    "seller_tax_id",
+    "client_tax_id",
+    "total_vat",
+    "total_gross"
+  ],
+  "header": {
+    "invoice_no": "FT 2019A182/121046",
+    "invoice_date": "2019-10-15",
+    "seller": "pollux lisboa rua fanqueiros, 276 1149-031 lisboa",
+    "client": null,
+    "seller_tax_id": "500267995",
+    "client_tax_id": "510776914",
+    "iban": null
+  },
+  "items": null,
+  "totals": {
+    "total_net": null,
+    "total_vat": "10.100",
+    "total_gross": "54,00"
+  },
+  "label_fixes": []
+}

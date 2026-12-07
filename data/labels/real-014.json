@@ -1,0 +1,34 @@
+{
+  "doc_id": "real-014",
+  "split": "real_photo",
+  "file": "real-014.jpg",
+  "source": "Cruz & Castelli, Zenodo 10.5281/zenodo.6371710 (CC BY 4.0) 20210318_201800.jpg",
+  "kind": "real_photo",
+  "degradations": [],
+  "country": "PT",
+  "date_order": "dmy",
+  "scored_fields": [
+    "invoice_no",
+    "invoice_date",
+    "seller_tax_id",
+    "client_tax_id",
+    "total_vat",
+    "total_gross"
+  ],
+  "header": {
+    "invoice_no": "021140420190102/00000033",
+    "invoice_date": "2019-01-04",
+    "seller": "dia portugal qta fonte edf alvares cabral 02770-190 paço arcos",
+    "client": null,
+    "seller_tax_id": "PT503003808",
+    "client_tax_id": "510776914",
+    "iban": null
+  },
+  "items": null,
+  "totals": {
+    "total_net": null,
+    "total_vat": "0,45",
+    "total_gross": "7,92"
+  },
+  "label_fixes": []
+}

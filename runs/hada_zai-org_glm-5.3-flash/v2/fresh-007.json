@@ -1,0 +1,96 @@
+{
+ "doc_id": "fresh-007",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "FR 001/12446",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-03 14 16:08",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller": {
+   "value": "DROGARIA S MARCAL LDA, R S MARCAL 110 RC",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "Flikehome",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500563381",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Dobradiça copo",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "2.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "€ 1.40",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "€ 2.80",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "€ 2.80",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "€ 2.28",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "€ 0.52",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "€ 2.80",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 4415,
+ "latency_s": 37.16,
+ "route": "vision"
+}

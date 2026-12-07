@@ -1,0 +1,81 @@
+{
+  "doc_id": "devhard-010",
+  "split": "dev_hard",
+  "file": "devhard-010.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 test#24",
+  "kind": "hard",
+  "degradations": [
+    "perspective (top squeeze 6%)",
+    "rotate 6.8 deg",
+    "downscale x0.33",
+    "blur r=1.6",
+    "strong shadow",
+    "sensor noise",
+    "jpeg q=30"
+  ],
+  "header": {
+    "invoice_no": "17619666",
+    "invoice_date": "03/09/2020",
+    "seller": "Wilkerson Ltd 49006 Saunders Villages Suite 098 North Jennifer, TN 83320",
+    "client": "English-Brown 56684 Tracey Ranch North Gabrielle, SC 15965",
+    "seller_tax_id": "941-97-9699",
+    "client_tax_id": "937-79-7558",
+    "iban": "GB40JKGK45011938135603"
+  },
+  "items": [
+    {
+      "description": "Used Couch Dark Blue",
+      "qty": "2,00",
+      "net_price": "97,00",
+      "net_worth": "194,00",
+      "vat_rate": "10%",
+      "gross_worth": "213,40"
+    },
+    {
+      "description": "Blue Shiny Stone Floral Art Dinning Table Top Marble Kitchen Table Top 48 Inches",
+      "qty": "3,00",
+      "net_price": "3960,00",
+      "net_worth": "11 880,00",
+      "vat_rate": "10%",
+      "gross_worth": "13 068,00"
+    },
+    {
+      "description": "24\" Sale Online Coffee Top Table Marquetry Inlay Floral Design Christmas Gift",
+      "qty": "5,00",
+      "net_price": "1188,00",
+      "net_worth": "5940,00",
+      "vat_rate": "10%",
+      "gross_worth": "6534,00"
+    },
+    {
+      "description": "34\"x34\" Marble Round Top Coffee Table Elephant Floral Inlaid Art Christmas Gifts",
+      "qty": "3,00",
+      "net_price": "1900,00",
+      "net_worth": "5 700,00",
+      "vat_rate": "10%",
+      "gross_worth": "6270,00"
+    },
+    {
+      "description": "35\" Round Marble Coffee Top Table Floral Marquetry Inlay Furniture Decors B430",
+      "qty": "4,00",
+      "net_price": "1259,00",
+      "net_worth": "5036,00",
+      "vat_rate": "10%",
+      "gross_worth": "5539,60"
+    },
+    {
+      "description": "54 Inches Marble Dinning Table Top Hand Crafted Reception Table Home Furniture",
+      "qty": "2,00",
+      "net_price": "4452,00",
+      "net_worth": "8904,00",
+      "vat_rate": "10%",
+      "gross_worth": "9 794,40"
+    }
+  ],
+  "totals": {
+    "total_net": "$37 654,00",
+    "total_vat": "$3765,40",
+    "total_gross": "$41419,40"
+  },
+  "label_fixes": []
+}

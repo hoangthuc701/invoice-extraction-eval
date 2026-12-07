@@ -1,0 +1,128 @@
+{
+ "doc_id": "test-002",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "58478169",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "07/04/2016",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Conley Ltd, 262 Jeffrey Underpass, Jamesview, WA 14945",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Wells-Avery, 7065 Alejandro Forks, Lake Jeffrey, ME 59849",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "919-79-8417",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "965-90-7208",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB23MPYI18052629547218",
+   "confidence": "medium",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "30 Inches Marble Patio Table Top Malachite Stone Inlaid Coffee Table Home Decor",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1 023,75",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "3 071,25",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "3 378,37",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "48 Inch Marble Restaurant Table Inlay with Lapis Lazuli Stone Dinning Table Top",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "2 692,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "8 076,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "8 883,60",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 11 147,25",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 1 114,73",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 12 261,98",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4012,
+ "output_tokens": 687,
+ "latency_s": 4.94,
+ "route": "vision"
+}

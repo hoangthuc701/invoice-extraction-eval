@@ -1,0 +1,96 @@
+{
+ "doc_id": "real-005",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "012010004335FAAA00000141902019/000005525",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "14-07-19",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "A.S DUARTE PACHECO (LIS/CAS) - 14190, GALPGESTE, S.A., RUA TOMAS DA FONSECA, TORRE C, 2°, 1600-209LISBOA, Tel. 963911779",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLH GO",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "PT503043745",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "514407395",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "GASOLINA SIMPLES 95",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "49.53 L",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1.589 EUR / L",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23.00 %",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "EUR 78.70",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "EUR 14.72",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "EUR 78.70",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 4038,
+ "latency_s": 30.0,
+ "route": "vision"
+}

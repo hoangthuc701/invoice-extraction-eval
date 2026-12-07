@@ -1,0 +1,96 @@
+{
+ "doc_id": "photo3-017",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FR 1117175201911F8x/224",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "01/03/2019 12:47",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "GALPGESTE SA, AS Alcacer do sal 11171, R Tomas Fonseca, Tel 265688040",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "Portugal",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "503043745",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "GASOLINA EVOLOGIC 95",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "9.63 L",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1.579 EUR/L",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23.00%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "EUR 15.21",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": null,
+   "confidence": "low",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "EUR 2.84",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "EUR 15.21",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 456,
+ "latency_s": 6.75,
+ "route": "vision"
+}

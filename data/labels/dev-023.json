@@ -1,0 +1,70 @@
+{
+  "doc_id": "dev-023",
+  "split": "dev",
+  "file": "dev-023.png",
+  "source": "katanaml-org/invoices-donut-data-v1 test#22",
+  "kind": "clean",
+  "degradations": [],
+  "header": {
+    "invoice_no": "32830026",
+    "invoice_date": "12/20/2014",
+    "seller": "George, Casey and Harris 0943 Justin Branch Apt. 233 Ingramberg, DE 59102",
+    "client": "Stewart, Fields and Scott 07095 Robert Cape Marquezburgh, DC 81706",
+    "seller_tax_id": "907-77-8965",
+    "client_tax_id": "995-83-6792",
+    "iban": "GB81OUZN44807763808287"
+  },
+  "items": [
+    {
+      "description": "SONY Playstation2 Console SCPH-50000 \" Peal Color \" / TESTED 11176",
+      "qty": "5,00",
+      "net_price": "45,00",
+      "net_worth": "225,00",
+      "vat_rate": "10%",
+      "gross_worth": "247,50"
+    },
+    {
+      "description": "Nintendo Switch Lite Gray CONSOLE ONLY No Accessories or Charger [B5-2]",
+      "qty": "1,00",
+      "net_price": "135,00",
+      "net_worth": "135,00",
+      "vat_rate": "10%",
+      "gross_worth": "148,50"
+    },
+    {
+      "description": "Nintendo Wii Console RVL-001 Complete Hookups W/ Mario&Sonic; Tested / Working",
+      "qty": "3,00",
+      "net_price": "78,88",
+      "net_worth": "236,64",
+      "vat_rate": "10%",
+      "gross_worth": "260,30"
+    },
+    {
+      "description": "B351 Nintendo new 3DS console White Japan w/stylus pen",
+      "qty": "4,00",
+      "net_price": "79,99",
+      "net_worth": "319,96",
+      "vat_rate": "10%",
+      "gross_worth": "351,96"
+    },
+    {
+      "description": "Sega Saturn Console Gray HST-3200 HST-3210 Japanese",
+      "qty": "1,00",
+      "net_price": "119,98",
+      "net_worth": "119,98",
+      "vat_rate": "10%",
+      "gross_worth": "131,98"
+    }
+  ],
+  "totals": {
+    "total_net": "$1036,58",
+    "total_vat": "$ 103,66",
+    "total_gross": "$1140,24"
+  },
+  "label_fixes": [
+    "header.iban",
+    "header.seller",
+    "header.seller_tax_id",
+    "items.0.description"
+  ]
+}

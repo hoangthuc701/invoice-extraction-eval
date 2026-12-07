@@ -1,0 +1,128 @@
+{
+ "doc_id": "devhard-029",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "76588527",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "11/21/2018",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller": {
+   "value": "Oliver and Sons\n49905 Anthony Loaf\nNorth Kristi, WA 43365",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "Kirby-Charles\n4159 Brown Valley Apt. 572\nBrownstad, MN 48794",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "991-79-5422",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "982-95-3864",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB27XROJ22702939702011",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Nintendo 64 Console with Box, Foam and extra oem controller",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "120.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "120.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "132.00",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Sony PlayStation 3 160GB Charcoal Black Console (Used)",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "4.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "139.99",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "559.96",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "615.96",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 679.96",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 68.00",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 747.96",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 1588,
+ "latency_s": 16.64,
+ "route": "vision"
+}

@@ -1,0 +1,256 @@
+{
+ "doc_id": "photo3-019",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FT 04400021001010617/903865",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-07-15",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "TOMAS RIBEIRO Tel.: 213136180 Pingo Doce - Distribuição Alimentar, S.A. Sede: R Actor Antonio Silva, N7, 1649-033 Lisboa",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME LDA AV DA LIBERDADE 56 1D 1250/145 Lisboa",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500829993",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "C 6% MELAO BRANCO",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,112",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,69",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "5,26",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "6%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": null,
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "C 6% LIMAS GAL 3/4",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "0,104",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,69",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "0,18",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "6%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": null,
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "C 6% BANANA DA MADEIRA",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "0,653",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1,30",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "6%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": null,
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "C 6% BANANA DA MADEIRA",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "0,618",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1,23",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "6%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": null,
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "E 23% DET LOICA SUP POP",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "3,19",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": null,
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "E 23% SACO PLAST RECICL PD",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "0,10",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": null,
+     "confidence": "low",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "7,69",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,74",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "8,61",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 1212,
+ "latency_s": 8.47,
+ "route": "vision"
+}

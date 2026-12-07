@@ -1,0 +1,160 @@
+{
+ "doc_id": "test-007",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "84777898",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "06/02/2017",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Byrd PLC\n5954 Stewart Isle Suite 748\nSouth Sarahshire, DC 77638",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Palmer LLC\n321 Sarah Forge\nNorth Elizabeth, KY 13557",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "991-72-8541",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "947-73-4805",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB55NFWY80188862802477",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Vintage Cobalt Blue Spiral Stemmed Wine Glasses - Pair",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "30,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "30,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "33,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "1PC Tricycle Shape Red Wine Rack Cocktail Holder Wine Display Rack for Home Bar",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "32,13",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "160,65",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "176,72",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Wine Glass European Style Wine Glass Rack for Home Kitchen Bar Restaurant",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "31,79",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "95,37",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "104,91",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 286,02",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 28,60",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 314,62",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3081,
+ "output_tokens": 1043,
+ "latency_s": 10.28,
+ "route": "vision"
+}

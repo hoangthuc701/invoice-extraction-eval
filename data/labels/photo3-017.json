@@ -1,0 +1,34 @@
+{
+  "doc_id": "photo3-017",
+  "split": "real_photo_3",
+  "file": "photo3-017.jpg",
+  "source": "Cruz & Castelli, Zenodo 10.5281/zenodo.6371710 (CC BY 4.0) 20210428_191552.jpg",
+  "kind": "real_photo",
+  "degradations": [],
+  "country": "PT",
+  "date_order": "dmy",
+  "scored_fields": [
+    "invoice_no",
+    "invoice_date",
+    "seller_tax_id",
+    "client_tax_id",
+    "total_vat",
+    "total_gross"
+  ],
+  "header": {
+    "invoice_no": "FR 1117175201911FBX/224",
+    "invoice_date": "2019/03/01",
+    "seller": "galp r tomas fonseca",
+    "client": null,
+    "seller_tax_id": "503043745",
+    "client_tax_id": "510776914",
+    "iban": null
+  },
+  "items": null,
+  "totals": {
+    "total_net": null,
+    "total_vat": "2.84",
+    "total_gross": "15.21"
+  },
+  "label_fixes": []
+}

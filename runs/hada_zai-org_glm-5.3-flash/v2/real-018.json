@@ -1,0 +1,10 @@
+{
+ "doc_id": "real-018",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": null,
+ "error": "RuntimeError: output cut at max_tokens=16000 before any answer; raise LLM_MAX_TOKENS",
+ "input_tokens": 0,
+ "output_tokens": 0,
+ "latency_s": 126.79,
+ "route": "vision"
+}

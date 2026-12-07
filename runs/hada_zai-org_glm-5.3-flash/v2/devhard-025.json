@@ -1,0 +1,224 @@
+{
+ "doc_id": "devhard-025",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "97511742",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "04/07/2016",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller": {
+   "value": "Decker PLC\nPSC 4781, Box 6245\nAPO AE 78725",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "Boyle Ltd\n42517 Laurie Passage Suite 826\nNorth Charleshaven, NC 09365",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "957-87-4031",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "993-86-3706",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB49WFLF18981790361495",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Nintendo Wii New Super Mario Bros Console System Bundle Gamecube Compatible",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "89.99",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "89.99",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "low",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "98.99",
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Sony PlayStation 5 Console - White - Disc Version - CONFIRMED PRE ORDER PS5",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "499.99",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "499.99",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "low",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "549.99",
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Microsoft Xbox One S 1TB Console - White",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "5.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "189.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "945.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "low",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1 039.50",
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Nintendo Wii Teal Blue Limited Edition Console with Mario Kart - MINT TESTED",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "2.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "114.99",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "229.98",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "low",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "252.98",
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Sony PlayStation 5 Console - PS5- PRESALE- Disc Version Pre Order Confirmed",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "3.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "849.99",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2 549.97",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "low",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2 804.97",
+     "confidence": "low",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 4 314.93",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 431.49",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 4 746.42",
+   "confidence": "low",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 6373,
+ "latency_s": 44.46,
+ "route": "vision"
+}

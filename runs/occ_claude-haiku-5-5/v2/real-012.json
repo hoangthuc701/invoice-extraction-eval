@@ -1,0 +1,256 @@
+{
+ "doc_id": "real-012",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "19114/199403",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-10-03 10:47",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller": {
+   "value": "TIGER PORTUGAL, SA. Rua Nova do Almada, 105 1200-219 Lisboa; Sede: R Quinta do Bom Retiro,7 Vale Fetal 2820-690 Charneca da Caparica",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "RAQUEL MENESES FALCAO R",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "510414850",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "BAG SHOP JAPANESE 2",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "GLITTER DECO KIT",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "6,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "PERMANENT MARKE",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "NOTEPAD OFFICE KIT 2",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "CALENDAR 2019 DESK V",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "NOTEBOOK SEQUENCE DE",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "13,82",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "3,18",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "17,00 EUR",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 2251,
+ "latency_s": 11.92,
+ "route": "vision"
+}

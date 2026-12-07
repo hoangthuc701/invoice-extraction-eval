@@ -1,0 +1,34 @@
+{
+  "doc_id": "photo3-001",
+  "split": "real_photo_3",
+  "file": "photo3-001.jpg",
+  "source": "Cruz & Castelli, Zenodo 10.5281/zenodo.6371710 (CC BY 4.0) 20210428_181336.jpg",
+  "kind": "real_photo",
+  "degradations": [],
+  "country": "PT",
+  "date_order": "dmy",
+  "scored_fields": [
+    "invoice_no",
+    "invoice_date",
+    "seller_tax_id",
+    "client_tax_id",
+    "total_vat",
+    "total_gross"
+  ],
+  "header": {
+    "invoice_no": "082057",
+    "invoice_date": "2019-03-28",
+    "seller": "esil parques de estacionamento s.a. av. conde valbom, 3b - piso 5 1050-068 lisboa",
+    "client": null,
+    "seller_tax_id": "503311685",
+    "client_tax_id": null,
+    "iban": null
+  },
+  "items": null,
+  "totals": {
+    "total_net": null,
+    "total_vat": null,
+    "total_gross": "2.40"
+  },
+  "label_fixes": []
+}

@@ -1,0 +1,224 @@
+{
+ "doc_id": "devhard-026",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "79128264",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "12/31/2014",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Rivera-Thompson 0115 Brown Drives Ryanside, NM 95662",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Pearson, Gibbs and Ayala 795 Brittany Points Suite 504 Riceland, AZ 55140",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "926-97-6956",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "991-70-8455",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB27DVYV74575286475604",
+   "confidence": "medium",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Of Red Wine Glasses Ball Mason Jar Fancy Rednecks Set of 2 New in Box",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "5.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "35.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "175.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "192.50",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Single Bottle Wine Holder Mini Bar Painted & Signed by Artist Alejandro Lopez",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "39.99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "39.99",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "43.99",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "a pair of wine glasses drawer 1 e",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "4.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "7.30",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "29.20",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "32.12",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Lolita \"Wine Bouquet\" Hand Painted and Decorated Wine Glass NIB",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "20.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "20.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "22.00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Lifefactory 17 oz Wine Glass 4 Pack with Silicone Sleeves, Grass Green",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "3.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "27.99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "83.97",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "92.37",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 348,16",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 34,82",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 382,98",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3972,
+ "output_tokens": 1162,
+ "latency_s": 6.18,
+ "route": "vision"
+}

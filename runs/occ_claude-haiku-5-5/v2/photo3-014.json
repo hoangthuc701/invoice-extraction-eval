@@ -1,0 +1,96 @@
+{
+ "doc_id": "photo3-014",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FS 02221061902/0009834",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-03-29 17:57:11",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Brisa - Concessão Rodoviária, S.A. Quinta da Torre da Aguilha - Edificio Brisa 2785-599 São Domingos de Rana MCRC Cascais",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "502 790 024",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Bem lido-Transito-",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "20,95 €",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "20,95 €",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 445,
+ "latency_s": 4.75,
+ "route": "vision"
+}

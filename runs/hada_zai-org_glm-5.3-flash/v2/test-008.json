@@ -1,0 +1,160 @@
+{
+ "doc_id": "test-008",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "25698672",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "08/01/2015",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Gordon, Alvarado and Jones\n943 Sean Park Suite 284\nNorth Derrick, OR 67536",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Manning-Ho\n92026 Michael Terrace Apt. 138\nWest Michael, IL 42693",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "936-79-2794",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "960-85-1578",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB47JKAT88391563723291",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "CCNA 200-301 50 GB AUG 2020 Cisco Video/Official Books/Exam Dumps/Licences",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "9,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "10,94",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Tales from the Buffalo Bills",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "5,50",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "27,50",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "30,25",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "A boy who grew up eating nightmare It's Okay to Not Be Okay Picturebook □□□□□□□",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "19,50",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "78,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "85,80",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 115,45",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 11,55",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 127,00",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3081,
+ "output_tokens": 1362,
+ "latency_s": 10.98,
+ "route": "vision"
+}

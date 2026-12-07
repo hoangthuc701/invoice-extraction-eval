@@ -1,0 +1,49 @@
+{
+  "doc_id": "test-020",
+  "split": "test",
+  "file": "test-020.png",
+  "source": "katanaml-org/invoices-donut-data-v1 test#14",
+  "kind": "clean",
+  "degradations": [],
+  "header": {
+    "invoice_no": "67856369",
+    "invoice_date": "05/27/2020",
+    "seller": "Pierce PLC 3454 Mcbride Ramp Apt. 312 New Judy, WI 36022",
+    "client": "Cochran-Alvarez 488 Kenneth Mission Port Caroltown, NY 43776",
+    "seller_tax_id": "959-99-4796",
+    "client_tax_id": "961-72-7276",
+    "iban": "GB68KEDC47196257123820"
+  },
+  "items": [
+    {
+      "description": "24 Inches Round Marble Coffee Table Top Inlay Sofa Table with Geometrical Design",
+      "qty": "4,00",
+      "net_price": "446,25",
+      "net_worth": "1785,00",
+      "vat_rate": "10%",
+      "gross_worth": "1963,50"
+    },
+    {
+      "description": "30\"x30\" Marble Black Top Table Semi Precious Bird Art Black Friday Gift Décor",
+      "qty": "1,00",
+      "net_price": "2399,00",
+      "net_worth": "2399,00",
+      "vat_rate": "10%",
+      "gross_worth": "2 638,90"
+    },
+    {
+      "description": "2 Industrial Live edge Legs 16\" Tall Cast Aluminum Cast Iron Coffee Table Bench",
+      "qty": "2,00",
+      "net_price": "159,28",
+      "net_worth": "318,56",
+      "vat_rate": "10%",
+      "gross_worth": "350,42"
+    }
+  ],
+  "totals": {
+    "total_net": "$4 502,56",
+    "total_vat": "$ 450,26",
+    "total_gross": "$4952,82"
+  },
+  "label_fixes": []
+}

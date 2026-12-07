@@ -1,0 +1,67 @@
+{
+  "doc_id": "devhard-022",
+  "split": "dev_hard",
+  "file": "devhard-022.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#14",
+  "kind": "hard",
+  "degradations": [
+    "perspective (top squeeze 3%)",
+    "rotate -7.0 deg",
+    "downscale x0.28",
+    "blur r=2.1",
+    "strong shadow",
+    "sensor noise",
+    "jpeg q=30"
+  ],
+  "header": {
+    "invoice_no": "18531177",
+    "invoice_date": "04/30/2015",
+    "seller": "Adkins, Campbell and Butler PSC 8125, Box 9401 APO AA 65326",
+    "client": "Bird, Bates and Johnston 970 Rowe Street Kristieton, CO 20645",
+    "seller_tax_id": "948-87-7876",
+    "client_tax_id": "910-92-9312",
+    "iban": "GB66GZAK57253283036257"
+  },
+  "items": [
+    {
+      "description": "Toddler Car Rain boots 5",
+      "qty": "3,00",
+      "net_price": "9,00",
+      "net_worth": "27,00",
+      "vat_rate": "10%",
+      "gross_worth": "29,70"
+    },
+    {
+      "description": "Skechers Kids' Snap Sprints Sneaker Size 4 Blue/Black 97546l",
+      "qty": "4,00",
+      "net_price": "29,99",
+      "net_worth": "119,96",
+      "vat_rate": "10%",
+      "gross_worth": "131,96"
+    },
+    {
+      "description": "Skechers Blue Athletic Shoes Kids Size 2 EUC",
+      "qty": "3,00",
+      "net_price": "11,99",
+      "net_worth": "35,97",
+      "vat_rate": "10%",
+      "gross_worth": "39,57"
+    },
+    {
+      "description": "Joma Youth Boy Supercopa 201 Soccer Cleats 4.5 Negro Verde Multitaco Black Green",
+      "qty": "2,00",
+      "net_price": "19,99",
+      "net_worth": "39,98",
+      "vat_rate": "10%",
+      "gross_worth": "43,98"
+    }
+  ],
+  "totals": {
+    "total_net": "$222,91",
+    "total_vat": "$22,29",
+    "total_gross": "$ 245,20"
+  },
+  "label_fixes": [
+    "items.1.description"
+  ]
+}

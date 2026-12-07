@@ -1,0 +1,288 @@
+{
+ "doc_id": "test-001",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "40949664",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "05/12/2020",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Smith, Johnson and Moore\n701 Timothy Rapids Suite 816\nLake Andres, KY 81497",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Taylor PLC\nUnit 8528 Box 8676\nDPO AE 62685",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "990-74-2646",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "998-75-7020",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB78APAP25463699014706",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "R&M; RICHARDS WOMAN'S BLUE DRESS With Rhinestone Accent Short Sleeves Sz 16W NWT",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "29,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "89,97",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "98,97",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "SCOTT McCINTOCK SIZE 12 BLACK PARTY DRESS WITH SPARKLIND TOP",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "25,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "125,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "137,50",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Vintage Gothic Lolita Dress Women Loose Puff Sleeve Pure Color Princess Dresses",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "22,77",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "68,31",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "75,14",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "NWOT Italian Dress Grey Black Size XS Made in Italy",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "44,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "44,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "49,49",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "14 Colors Women Spaghetti Strap Bodycon Mini Dress Sexy Party Club Wear Dresses",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "4,71",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "18,84",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "20,72",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "KAREN SCOTT 3X DRESS",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "5,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "5,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "6,59",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Adult Kids Pokemon Pikachu Kigurumi Pajama Cosplay Christmas Costume Sleepwear",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "9,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "29,85",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "32,83",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 382,95",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 38,30",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 421,25",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3081,
+ "output_tokens": 2237,
+ "latency_s": 15.0,
+ "route": "vision"
+}

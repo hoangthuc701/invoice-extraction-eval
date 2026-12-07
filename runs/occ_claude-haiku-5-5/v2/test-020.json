@@ -1,0 +1,160 @@
+{
+ "doc_id": "test-020",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "67856369",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "05/27/2020",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Pierce PLC 3454 Mcbride Ramp Apt. 312 New Judy, WI 36022",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Cochran-Alvarez 488 Kenneth Mission Port Caroltown, NY 43776",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "959-99-4796",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "961-72-7276",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB68KEDC47196257123820",
+   "confidence": "medium",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "24 Inches Round Marble Coffee Table Top Inlay Sofa Table with Geometrical Design",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "446,25",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1 785,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1 963,50",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "30\"x30\" Marble Black Top Table Semi Precious Bird Art Black Friday Gift Décor",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "2 399,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2 399,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2 638,90",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "2 Industrial Live edge Legs 16\" Tall Cast Aluminum Cast Iron Coffee Table Bench",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "159,28",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "318,56",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "350,42",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 4 502,56",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 450,26",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 4 952,82",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4012,
+ "output_tokens": 856,
+ "latency_s": 4.23,
+ "route": "vision"
+}

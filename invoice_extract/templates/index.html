@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block body %}
+{% if request.query_params.get('saved') %}
+<div class="notice ok">Approved document #{{ request.query_params.get('saved') }} ({{ request.query_params.get('hook') }}).</div>
+{% endif %}
+<p>
+  {% for s, n in counts.items() %}<a href="/?status={{ s }}" class="pill {{ s }}">{{ s }}: {{ n }}</a> {% endfor %}
+  {% if status %}<a href="/">show all</a>{% endif %}
+</p>
+<form action="/upload" method="post" enctype="multipart/form-data" style="margin: 12px 0">
+  <input type="file" name="file" accept=".pdf,.png,.jpg,.jpeg,.webp,.tif,.tiff" required>
+  <button>Upload and extract</button>
+</form>
+<table>
+  <tr><th>#</th><th>File</th><th>Source</th><th>Status</th><th>Flagged fields</th><th>Received</th></tr>
+  {% for r in rows %}
+  <tr>
+    <td><a href="/doc/{{ r['id'] }}">{{ r['id'] }}</a></td>
+    <td><a href="/doc/{{ r['id'] }}">{{ r['original_name'] }}</a></td>
+    <td>{{ r['source'] }}</td>
+    <td><span class="pill {{ r['status'] }}">{{ r['status'] }}</span></td>
+    <td>{{ flag_counts[r['id']] }}</td>
+    <td>{{ r['created_at'][:16] }}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="6">Nothing yet. Upload a file, or run <code>python -m invoice_extract process &lt;folder or .eml&gt;</code>.</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}

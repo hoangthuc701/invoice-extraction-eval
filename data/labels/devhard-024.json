@@ -1,0 +1,91 @@
+{
+  "doc_id": "devhard-024",
+  "split": "dev_hard",
+  "file": "devhard-024.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 test#17",
+  "kind": "hard",
+  "degradations": [
+    "perspective (top squeeze 5%)",
+    "rotate -3.2 deg",
+    "downscale x0.31",
+    "blur r=1.8",
+    "strong shadow",
+    "sensor noise",
+    "jpeg q=30"
+  ],
+  "header": {
+    "invoice_no": "14878236",
+    "invoice_date": "04/26/2015",
+    "seller": "Hernandez, Coleman and Alvarado 6080 Justin Fort Suite 152 Brownburgh, NC 87582",
+    "client": "Turner-Green 7245 Stephens Orchard Lake Mitchellview, MI 50388",
+    "seller_tax_id": "988-79-4495",
+    "client_tax_id": "950-70-5065",
+    "iban": "GB17VARZ09653710676977"
+  },
+  "items": [
+    {
+      "description": "Cabi 5610 Striped White Blue Launch Maxi Dress Womens Sz M",
+      "qty": "3,00",
+      "net_price": "48,99",
+      "net_worth": "146,97",
+      "vat_rate": "10%",
+      "gross_worth": "161,67"
+    },
+    {
+      "description": "Boden black blue floral short sleeve dress size 6",
+      "qty": "2,00",
+      "net_price": "36,99",
+      "net_worth": "73,98",
+      "vat_rate": "10%",
+      "gross_worth": "81,38"
+    },
+    {
+      "description": "Ann Taylor LOFT 3/4 Knit Sleeve Dress Size 0",
+      "qty": "4,00",
+      "net_price": "8,00",
+      "net_worth": "32,00",
+      "vat_rate": "10%",
+      "gross_worth": "35,20"
+    },
+    {
+      "description": "Divided Black Asymmetrical Dress size 8 NWT",
+      "qty": "2,00",
+      "net_price": "7,99",
+      "net_worth": "15,98",
+      "vat_rate": "10%",
+      "gross_worth": "17,58"
+    },
+    {
+      "description": "Women Elegant Fashion O-Neck Knee Length Short Sleeve Retro Floral Print Dress",
+      "qty": "4,00",
+      "net_price": "12,00",
+      "net_worth": "48,00",
+      "vat_rate": "10%",
+      "gross_worth": "52,80"
+    },
+    {
+      "description": "Vintage 90s Sostanza Plus Size Dress 22W Floral Cottagecore",
+      "qty": "3,00",
+      "net_price": "49,96",
+      "net_worth": "149,88",
+      "vat_rate": "10%",
+      "gross_worth": "164,87"
+    },
+    {
+      "description": "Matilda Jane Women's Light Rising High Low Green Floral Dress Size L Pockets",
+      "qty": "1,00",
+      "net_price": "50,00",
+      "net_worth": "50,00",
+      "vat_rate": "10%",
+      "gross_worth": "55,00"
+    }
+  ],
+  "totals": {
+    "total_net": "$ 516,81",
+    "total_vat": "$51,68",
+    "total_gross": "$ 568,49"
+  },
+  "label_fixes": [
+    "items.0.description"
+  ]
+}

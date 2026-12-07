@@ -1,0 +1,256 @@
+{
+ "doc_id": "devhard-009",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "77404624",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "10/20/2014",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Hayes-Mcdonald 6220 Hughes Isle East Charlesmouth, NM 82727",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "Sheppard, Guerrero and Castillo 8846 Bryan Turnpike Wallaceborough, WI 93615",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "906-99-8086",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "960-84-4731",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB91DIDO06197597108680",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "HP Desktop Computer 400 G1 Core i3 3.4GHz 8GB 256GB SSD 19\" LCD Windows 10 PC",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "139,95",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "279,90",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "307,89",
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Lenovo C20-00...all in one desktop computer ...with Wireless Mouse.....",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "277,64",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1 388,20",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1 527,02",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "AMD Quad Core Custom Built Gaming PC Computer Desktop 16GB 2TB Blue LED",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "509,99",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2 039,96",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2 243,96",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "CUSTOM BUILT AMD RYZEN THREADRIPPER GAMING COMPUTER., 32 GB RAM,",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1 400,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "4 200,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "4 620,00",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Dell Desktop Computer Optiplex 790 Tower PC Core i5 8GB 500GB Windows 10 Pro",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "149,95",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "749,75",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "824,73",
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Intel Compute Stick PC (32GB, 1.33GHz, 2GB) - BOXSTCK1A32WFC + Wireless Keyboard",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "29,99",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "29,99",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "32,99",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 8 687,80",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 868,78",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 9 556,58",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 1450,
+ "latency_s": 7.31,
+ "route": "vision"
+}

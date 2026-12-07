@@ -1,0 +1,128 @@
+{
+ "doc_id": "test-018",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "34528548",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "11/02/2015",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Garcia, Stewart and Payne USCGC Frank FPO AE 30049",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Huerta Ltd 74501 Andrea Streets Suite 854 Kaitlyntown, AL 90639",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "949-78-5411",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "972-74-2815",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB60LAOW81233191361598",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Dell Desktop Computers □ Core i5 16GB 2TB HD 512GB SSD □ Windows 10 PC 22\" LCD",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "139,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "279,90",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "307,89",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Dell Optiplex Desktop Computer with Dual 19\" LCD Monitors Windows 10 Pro",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "149,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "449,85",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "494,83",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 729,75",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 72,98",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 802,73",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3081,
+ "output_tokens": 1803,
+ "latency_s": 15.17,
+ "route": "vision"
+}

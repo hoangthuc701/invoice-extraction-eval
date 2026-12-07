@@ -1,0 +1,128 @@
+{
+ "doc_id": "real-007",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "182/121046",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019 10 15",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller": {
+   "value": "POLLUX LISBOA, Rua Fanqueiros, 276, 1149-031 LISBOA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKE HOME MEDIACAO IMOBILIARI, Morada: AV. DA LIBERDADE, 36 1B, Cod.Postal 1250-145 LISBOA",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500267995",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "FANELA C/ASAS 2",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,000",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "30,10",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "FRIGIDEIRA NATO",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,000",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "23,90",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "43,90",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "10,10",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "54,00",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 1555,
+ "latency_s": 8.56,
+ "route": "vision"
+}

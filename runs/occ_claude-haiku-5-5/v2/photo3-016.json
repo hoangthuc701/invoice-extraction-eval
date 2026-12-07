@@ -1,0 +1,96 @@
+{
+ "doc_id": "photo3-016",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FS 1A1901/1152",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-02-07",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "ROGERIO PAIS, LDA AVENIDA ALMIRANTE REIS, 9-E 1150-007 LISBOA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500544000",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": "0033 0000 01280286463 52",
+   "confidence": "medium",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "1 Spray Limpeza Juntas Az",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "4,31",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "4,31",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "5,30",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "4,31",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,99",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "Eur 5,30",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 455,
+ "latency_s": 5.36,
+ "route": "vision"
+}

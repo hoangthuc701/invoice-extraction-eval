@@ -1,0 +1,416 @@
+{
+ "doc_id": "real-018",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FR A191/890",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-03-25 20:37",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Restaurante Ramires Unipessoal,Lda Rua 25 de Abril, n 14 8200-433 Guia Albufeira",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME ALGARVE, LDA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "508870526",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "514407395",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Pudim Flan",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "€ 2.60",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "€ 2.60",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "13%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "€ 2.60",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Mousse Chocolate",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "€ 2.60",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "€ 2.60",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "13%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "€ 2.60",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Frango",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "€ 13.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "€ 13.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "13%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "€ 13.00",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Salada Pequena",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "€ 3.20",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "€ 3.20",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "13%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "€ 3.20",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Dose Arroz",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "€ 1.70",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "€ 1.70",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "13%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "€ 1.70",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Cola Zero",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "€ 1.80",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "€ 1.80",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "€ 1.80",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "IceTea Pessego",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "€ 1.80",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "€ 1.80",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "€ 1.80",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Agua s/Gas 25cl",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "€ 1.20",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "€ 1.20",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "13%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "€ 1.20",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Pão",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "€ 0.70",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "€ 0.70",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "13%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "€ 0.70",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Manteiga",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "€ 0.60",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "€ 1.20",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "13%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "€ 1.20",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Pate Sardinha",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "€ 1.20",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "€ 1.20",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "13%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "€ 1.20",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "€ 27.40",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "€ 3.17",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "€ 31.00",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 1986,
+ "latency_s": 9.79,
+ "route": "vision"
+}

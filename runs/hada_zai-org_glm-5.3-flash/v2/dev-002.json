@@ -1,0 +1,288 @@
+{
+ "doc_id": "dev-002",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "64281058",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "11/08/2019",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Zuniga, Short and Jensen\n3742 Stephanie Haven Apt. 492\nPort Davidfurt, NY 66413",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "Wells Ltd\n0691 Adam Brook\nSouth Brittany, WA 02993",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "984-91-8764",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "951-97-2583",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB67BNED14756248228264",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Gaming PC Desktop Computer HDMI RGB Intel i7 RTX 2060, HDD+SSD, Windows 10, Wifi",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "999,50",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "4 997,50",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "5 497,25",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Ryzen Gaming Computer",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "752,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "3 008,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "3 308,80",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Custom Built Windows 98 Retro Gaming Industrial PC Computer P2 B Montego II 5GB",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "409,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "409,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "450,99",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Dell Optiplex Desktop Computer 790 Core i7 8GB RAM 1TB HD DVD Windows 10 PC Wifi",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "159,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "799,75",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "879,73",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "HP Windows 10 Pro Desktop Computer Intel QUAD CORE i5 Wifi, Keyboard & Mouse",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "169,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "339,90",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "373,89",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Dell Optiplex Desktop Computer PC Quad Core i5 16GB 1TB HD Wifi Windows 10 Pro",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "169,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "509,85",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "560,83",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Fast i7 RGB Gaming Desktop PC Computer VR-Ready WiFi AAA Fortnite GTAV PUBG IG3",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "790,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "3 950,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "4 345,00",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 14 014,99",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 1 401,50",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 15 416,49",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3081,
+ "output_tokens": 8728,
+ "latency_s": 64.62,
+ "route": "vision"
+}

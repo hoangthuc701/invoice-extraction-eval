@@ -1,0 +1,34 @@
+{
+  "doc_id": "real-005",
+  "split": "real_photo",
+  "file": "real-005.jpg",
+  "source": "Cruz & Castelli, Zenodo 10.5281/zenodo.6371710 (CC BY 4.0) 20210320_164226.jpg",
+  "kind": "real_photo",
+  "degradations": [],
+  "country": "PT",
+  "date_order": "dmy",
+  "scored_fields": [
+    "invoice_no",
+    "invoice_date",
+    "seller_tax_id",
+    "client_tax_id",
+    "total_vat",
+    "total_gross"
+  ],
+  "header": {
+    "invoice_no": "012010004335FAAA00000141902019/000005525",
+    "invoice_date": "14-07-19",
+    "seller": "galp rua tomas da fonseca, torre c,2º 1600-209lisboa",
+    "client": null,
+    "seller_tax_id": "PT503043745",
+    "client_tax_id": "514407395",
+    "iban": null
+  },
+  "items": null,
+  "totals": {
+    "total_net": null,
+    "total_vat": "14,72",
+    "total_gross": "78,70"
+  },
+  "label_fixes": []
+}

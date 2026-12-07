@@ -1,0 +1,96 @@
+{
+ "doc_id": "fresh-004",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FS 04400021901010617/100072",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "15-08-2019",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller": {
+   "value": null,
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "510776914",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "E 23% AÇUCAR SIDUL 125 SAQ",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": null,
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "E 23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1,59",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "1,29",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,30",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "1,59",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 387,
+ "latency_s": 5.07,
+ "route": "vision"
+}

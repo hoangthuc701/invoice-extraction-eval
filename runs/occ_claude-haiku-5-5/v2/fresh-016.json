@@ -1,0 +1,96 @@
+{
+ "doc_id": "fresh-016",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FT 63376100012019/00001440",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "01/03/2019",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "PROPEL, Produtos de Petroleo, Lda. Capital Social 224.459,05 Euros C.R.C de Lisboa Sob 500223840 P.A. ALMODOVAR II (nascente) A2 - Km 193/Sub-Lanco Castro Verde 7701 Almodovar",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME MEDIACAO IMOBIL. LD, MORADA:",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500223840",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "13.12 023574 03 S-CH 95",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1.549",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "16.52",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23.0%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "20.32",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "16.52",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "3.80",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "20.32",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 528,
+ "latency_s": 4.52,
+ "route": "vision"
+}

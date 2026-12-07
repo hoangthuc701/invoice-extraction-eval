@@ -1,0 +1,96 @@
+{
+ "doc_id": "real-016",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "K2190105707",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "24.09.19",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "BRAGAPARQUES, S.A. Cap.Soc.10.000.000 4700 BRAGA Nr.Contr.503208426 Pq.Estacionamento Martim Moniz Lisboa",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "503208426",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Tempo parq. 0:01:10 (entrada 24.09.19 16:32, saída 24.09.19 17:42)",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "EUR 2.90",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "EUR 2.90",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "Taxa Normal",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "EUR 2.90",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "EUR 2.90",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 492,
+ "latency_s": 4.7,
+ "route": "vision"
+}

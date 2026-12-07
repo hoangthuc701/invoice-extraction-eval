@@ -1,0 +1,96 @@
+{
+ "doc_id": "fresh-018",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FT OEAA061219/134",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019/06/20",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "INTERMARCHE ARMACAO PERA SODIALPORCHINHOS SUPERMERCADOS, LDA",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME ALGARVE MORADA 1",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "CNT: 508162794",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "PT 514407395",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "MAQUINA DE CAFE FILT",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "20,32",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "20,32",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "24,99",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "20,32",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "4,67",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "24,99",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 461,
+ "latency_s": 4.35,
+ "route": "vision"
+}

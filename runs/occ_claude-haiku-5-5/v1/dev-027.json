@@ -1,0 +1,256 @@
+{
+ "doc_id": "dev-027",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "81384146",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "01/24/2015",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Long, Craig and Ford 0825 Nathan Garden Apt. 573 Briannaside, GA 63563",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Golden PLC 51414 Jennifer Drive Suite 090 Brandystad, WI 43381",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "919-96-0967",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "975-88-0557",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB85FXWI03764269520259",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Hot Toys COSB748 Mandalorian & The Child COSBABY Mini Figure Model Collection",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "32,89",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "131,56",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "144,72",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "All Mattel Disney Pixar Model Cars McQueen 1:55 Diecast Lot Choose Loose Kid Toy",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "12,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "64,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "71,45",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Skechers Shoes Kids Size 2",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "10,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "20,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "22,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "foamposite Size 6c",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "22,40",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "44,80",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "49,28",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Lakai Select Skate Shoe - Little Boy's 11 - Black",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "0,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2,97",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "3,27",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Joma Boys Youth Gol-102 Soccer Cleats Shoes Size 1.5 White Red 1.5Y NEW",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "19,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "59,97",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "65,97",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 324,25",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 32,43",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 356,68",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3764,
+ "output_tokens": 1301,
+ "latency_s": 5.35,
+ "route": "vision"
+}

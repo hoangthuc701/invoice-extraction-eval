@@ -1,0 +1,34 @@
+{
+  "doc_id": "fresh-017",
+  "split": "real_photo_fresh",
+  "file": "fresh-017.jpg",
+  "source": "Cruz & Castelli, Zenodo 10.5281/zenodo.6371710 (CC BY 4.0) 20210323_183112.jpg",
+  "kind": "real_photo",
+  "degradations": [],
+  "country": "PT",
+  "date_order": "dmy",
+  "scored_fields": [
+    "invoice_no",
+    "invoice_date",
+    "seller_tax_id",
+    "client_tax_id",
+    "total_vat",
+    "total_gross"
+  ],
+  "header": {
+    "invoice_no": "FS 12131101902/0000361",
+    "invoice_date": "2019-01-01",
+    "seller": "brisa - concessão rodoviária s.a. quinta da torre da aguilha 2785-599 são domingos de rana",
+    "client": null,
+    "seller_tax_id": "502 790 024",
+    "client_tax_id": null,
+    "iban": null
+  },
+  "items": null,
+  "totals": {
+    "total_net": null,
+    "total_vat": null,
+    "total_gross": "15,25"
+  },
+  "label_fixes": []
+}

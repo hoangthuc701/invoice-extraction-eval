@@ -1,0 +1,128 @@
+{
+ "doc_id": "fresh-008",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FT 04510051901010617/000417",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "10-02-2019",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Pingo Doce Distribuição Alimentar, S.A. Sede: R Actor Antônio Silva N7, 1649-033 Lisboa",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "Feels Like Home Morada: Lisboa Localidade: Lisboa",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500829993",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "BEBIDAS D 13% V.AL. SOSSEGO TTO Poupança Imediata",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": null,
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "3,31",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "13%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "3,74",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "DETERG. E PROD. LIMPEZA E 23% SACO PLAST RECICL PD",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": null,
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "0,08",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "0,10",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "3,39",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,45",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "3,84",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 644,
+ "latency_s": 7.49,
+ "route": "vision"
+}

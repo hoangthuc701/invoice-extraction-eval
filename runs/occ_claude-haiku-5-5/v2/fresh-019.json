@@ -1,0 +1,96 @@
+{
+ "doc_id": "fresh-019",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "012010004707FAAA00000118332019/000035828",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "31-10-19",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "SEQUEIRA PINTO - COM. COMB. LDA - 11833, SEQUEIRA PINTO-COM.COMB., LDA, LOTEAMENTO CASAL TROCA, LOTE 2, 2675-626ODIVELAS",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME LDA",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "PT508799589",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "GAS B13",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1 x",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "24.25",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "24.25",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23.00%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "24.25",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "19.72",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "4.53",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "24.25",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 489,
+ "latency_s": 3.77,
+ "route": "vision"
+}

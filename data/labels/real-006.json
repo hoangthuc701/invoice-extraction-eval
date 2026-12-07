@@ -1,0 +1,34 @@
+{
+  "doc_id": "real-006",
+  "split": "real_photo",
+  "file": "real-006.jpg",
+  "source": "Cruz & Castelli, Zenodo 10.5281/zenodo.6371710 (CC BY 4.0) 20210322_123434.jpg",
+  "kind": "real_photo",
+  "degradations": [],
+  "country": "PT",
+  "date_order": "dmy",
+  "scored_fields": [
+    "invoice_no",
+    "invoice_date",
+    "seller_tax_id",
+    "client_tax_id",
+    "total_vat",
+    "total_gross"
+  ],
+  "header": {
+    "invoice_no": "014/6892",
+    "invoice_date": "2019-03-27",
+    "seller": "pastelaria mourapão ii av da marina loja 5 e 6 8125-468",
+    "client": null,
+    "seller_tax_id": "509875645",
+    "client_tax_id": "514407395",
+    "iban": null
+  },
+  "items": null,
+  "totals": {
+    "total_net": null,
+    "total_vat": "0.51",
+    "total_gross": "4.5"
+  },
+  "label_fixes": []
+}

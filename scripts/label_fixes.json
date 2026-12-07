@@ -1,0 +1,80 @@
+{
+  "_note": "Corrections to the upstream labels, each checked by eye against the printed invoice. Found three ways: the label failed its own arithmetic (qty x price, sum of items, net + VAT); the label's IBAN failed the ISO 13616 checksum (upstream OCR confused O/0, S/5, I/1); or a model reading disagreed with the label on dev and the image showed the label was wrong. Glyphs the invoice font cannot render (empty boxes) are dropped. Keyed by upstream split#row. Paths: header.<field>, items.<index>.<field> or totals.<field>.",
+  "test#13": {
+    "items.5.net_worth": "33 238,05",
+    "totals.total_gross": "$ 157 929,37"
+  },
+  "validation#6": {
+    "items.2.net_worth": "29,20"
+  },
+  "validation#47": {
+    "items.0.net_price": "2 800,00",
+    "items.0.net_worth": "8 400,00",
+    "items.1.net_price": "8 400,00",
+    "header.iban": "GB49OKCD66731511692442"
+  },
+  "validation#30": {
+    "items.0.description": "Oomphies Boys Ankle Boots Shoes Gray Green Kids Size 2 EUC",
+    "items.2.description": "Boys water/beach/pool black orange and blue hook and loop size 13-1 shoes"
+  },
+  "test#21": {
+    "items.5.description": "Intel Compute Stick PC (32GB, 1.33GHz, 2GB) - BOXSTCK1A32WFC + Wireless Keyboard"
+  },
+  "validation#22": {
+    "items.3.description": "Gaming PC Desktop Computer i5 8GB 120GB SSD+1TB Win10 WIFI +Keyboard"
+  },
+  "validation#9": {
+    "items.2.description": "Lenovo i5 | 32GB | 2TB | SSD Windows 10 Pro Desktop Computer PC WiFi Bluetooth"
+  },
+  "test#10": {
+    "items.0.description": "PlayStation 5 Console Disc Version **PREORDER**",
+    "items.4.description": "SONY Playstation2 Slim Console set \" SCPH-90000 / White \" / TESTED Working 11194"
+  },
+  "validation#13": {
+    "items.2.description": "SONY Playstation2 Console SCPH-39000 \" Aqua Color \" / TESTED 11180",
+    "items.5.description": "Sega V Saturn Victor Console RG-JX1 Gray Tested Working Japan"
+  },
+  "test#1": {
+    "header.iban": "GB31LZXS20242755934691",
+    "items.1.description": "Jams World Hawaiian Dress Rayon sz.L"
+  },
+  "validation#14": {
+    "items.1.description": "Skechers Kids' Snap Sprints Sneaker Size 4 Blue/Black 97546l"
+  },
+  "test#22": {
+    "header.seller": "George, Casey and Harris 0943 Justin Branch Apt. 233 Ingramberg, DE 59102",
+    "header.seller_tax_id": "907-77-8965",
+    "header.iban": "GB81OUZN44807763808287",
+    "items.0.description": "SONY Playstation2 Console SCPH-50000 \" Peal Color \" / TESTED 11176"
+  },
+  "test#17": {
+    "items.0.description": "Cabi 5610 Striped White Blue Launch Maxi Dress Womens Sz M"
+  },
+  "test#20": {
+    "items.3.description": "Sony SCPH-30001R PlayStation 2 Fat Console System w/ Network Adapter"
+  },
+  "validation#4": {
+    "header.iban": "GB27XROJ22702939702011"
+  },
+  "test#11": {
+    "header.iban": "GB23MPYI18052629547218"
+  },
+  "validation#45": {
+    "header.iban": "GB02ONNL63005814637467"
+  },
+  "validation#35": {
+    "header.iban": "GB50QASL35790297004591"
+  },
+  "validation#38": {
+    "header.iban": "GB89DNYK55635059269556"
+  },
+  "test#25": {
+    "header.iban": "GB20IFBT89821062114124"
+  },
+  "validation#42": {
+    "header.iban": "GB53QIPA71313865022785"
+  },
+  "validation#23": {
+    "header.iban": "GB60LAOW81233191361598"
+  }
+}

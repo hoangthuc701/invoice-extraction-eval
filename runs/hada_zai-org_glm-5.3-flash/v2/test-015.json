@@ -1,0 +1,224 @@
+{
+ "doc_id": "test-015",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "29086575",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "07/08/2020",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Booth, Weber and Wall, 91921 Avila Mission, New Danieltown, OK 99850",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Randolph and Sons, PSC 9264, Box 3187, APO AP 94569",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "972-70-4421",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "904-85-2535",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB59LKWU13192608143866",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "16\" Marble Coffee Table Top Mother of Peral Peacock Inlay Restaurant Decors W366",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "318,71",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1 274,84",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1 402,32",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "48 Inch Marble Restaurant Table Inlay with Lapis Lazuli Stone Dinning Table Top",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "2 692,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "8 076,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "8 883,60",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Nugget Play Couch - Dew Drop",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "550,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2 750,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "3 025,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "18\" White Marble Coffee Table Top Carnelian Floral Inlay Art Furniture Gift W541",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "394,64",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1 578,56",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1 736,42",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "18\" Black Marble Coffee Table Top Mother of Pearl Inlay Furniture Decors H1883B",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "377,65",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1 888,25",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2 077,08",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 15 567,65",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 1 556,77",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 17 124,42",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3081,
+ "output_tokens": 1426,
+ "latency_s": 11.9,
+ "route": "vision"
+}

@@ -1,0 +1,67 @@
+{
+  "doc_id": "test-013",
+  "split": "test",
+  "file": "test-013.png",
+  "source": "katanaml-org/invoices-donut-data-v1 test#25",
+  "kind": "clean",
+  "degradations": [],
+  "header": {
+    "invoice_no": "12681565",
+    "invoice_date": "09/07/2015",
+    "seller": "Clay-Koch 2467 John Knolls Apt. 099 Markside, MT 79068",
+    "client": "Thompson-Baker USNV Kennedy FPO AA 01185",
+    "seller_tax_id": "915-72-3800",
+    "client_tax_id": "971-96-6933",
+    "iban": "GB20IFBT89821062114124"
+  },
+  "items": [
+    {
+      "description": "N64 Nintendo System Console Lot Bundle W/ 2 Games 1 Controller Tested Working",
+      "qty": "5,00",
+      "net_price": "95,99",
+      "net_worth": "479,95",
+      "vat_rate": "10%",
+      "gross_worth": "527,95"
+    },
+    {
+      "description": "Original Nintendo Gaming Console with Robot, 9 games & extras",
+      "qty": "5,00",
+      "net_price": "475,00",
+      "net_worth": "2375,00",
+      "vat_rate": "10%",
+      "gross_worth": "2 612,50"
+    },
+    {
+      "description": "Nintendo BLUE Wii System Game Console Complete with 2 Motion Remotes Tested Work",
+      "qty": "2,00",
+      "net_price": "99,98",
+      "net_worth": "199,96",
+      "vat_rate": "10%",
+      "gross_worth": "219,96"
+    },
+    {
+      "description": "Nintendo Gameboy Pocket Console Clear Purple with Box MGB-001 Japan Tested 53",
+      "qty": "4,00",
+      "net_price": "85,00",
+      "net_worth": "340,00",
+      "vat_rate": "10%",
+      "gross_worth": "374,00"
+    },
+    {
+      "description": "Playstation 2 Slim console white SCPH-90000 boxed Japan PS2",
+      "qty": "3,00",
+      "net_price": "199,00",
+      "net_worth": "597,00",
+      "vat_rate": "10%",
+      "gross_worth": "656,70"
+    }
+  ],
+  "totals": {
+    "total_net": "$3991,91",
+    "total_vat": "$ 399,19",
+    "total_gross": "$4391,10"
+  },
+  "label_fixes": [
+    "header.iban"
+  ]
+}

@@ -1,0 +1,15 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# downloaded source data (re-download, see README)
+data/raw/
+
+# local app state: uploaded files and the review database
+var/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

@@ -1,0 +1,128 @@
+{
+ "doc_id": "photo3-013",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "102 A19/7922",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "18/03/2019",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "DECK BAR by Adelino Shou de. Marcelo da Silveira Shou VILAMOURA 8125",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "999 LIKE HOME ALGARVE",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "260389846",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "51440/395",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Pregos",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "5.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "5.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "13%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "5.00",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "IMPERIAL 20cl",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3.00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1.50",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "4.50",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "4.50",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "8.00",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "1.42",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "9.50",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 575,
+ "latency_s": 5.49,
+ "route": "vision"
+}

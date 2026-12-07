@@ -1,0 +1,192 @@
+{
+ "doc_id": "dev-028",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "54394190",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "02/23/2021",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Nelson, Bird and Mendoza\n48426 John Village Suite 517\nBoydstad, ID 55416",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Allen Inc\nUSS Smith\nFPO AP 40020",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "976-76-5964",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "925-90-1124",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB63GDHN20059173458044",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Microsoft Xbox One S 1TB Console System Model 1681 w/ One Controller & Cables",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "219,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "219,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "241,99",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Nintendo 64 N64 Console Complete in Box Mint Beautiful! From Japan!",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "269,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "269,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "296,99",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Pre Order New Sony PlayStation 5 Console Disk Version Ships Fast 11/12 Confirmed",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "850,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2 550,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2 805,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Sony SCPH-30001R PlayStation 2 Fat Console System w/ Network Adapter",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "79,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "319,96",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "351,96",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 3 359,94",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 335,99",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 3 695,93",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3081,
+ "output_tokens": 1443,
+ "latency_s": 10.89,
+ "route": "vision"
+}

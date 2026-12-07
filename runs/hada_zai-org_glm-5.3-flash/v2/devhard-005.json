@@ -1,0 +1,160 @@
+{
+ "doc_id": "devhard-005",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "64125453",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "03/25/2013",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller": {
+   "value": "Soto and Sons\n733 Walker Wells\nSouth Grace, AL 58131",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "Campos PLC\n021 Ramirez Springs Apt. 983\nBradleyville, IN 84303",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "953-83-6829",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "942-98-6009",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB58PNWL56187666639321",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "New Fully Automatic Red Wine Bottle Opener Electric Red Wine Opener Corkscrew",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "3.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "25.99",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "77.97",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "low",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "85.77",
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "NEW Wall Mounted Metal Relax Glass and Bottle Holder Wine Cork Storage 4 Rack",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "5.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "35.99",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "179.95",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "low",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "197.95",
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Wine Glasses Goblets Pair Clear Glass",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "12.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "12.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "low",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "13.20",
+     "confidence": "low",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 269.92",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 26.99",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 296.91",
+   "confidence": "low",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3255,
+ "output_tokens": 1340,
+ "latency_s": 13.24,
+ "route": "vision"
+}

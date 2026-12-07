@@ -1,0 +1,128 @@
+{
+ "doc_id": "real-004",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FR CTT2018FR881076502/10843",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2018-10-18 10:28",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller": {
+   "value": "CTT - Correios de Portugal, SA - Soc. Aberta Av. D. Joao II, n.f 13 1999-001 LISBOA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLH LISBOA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500077568",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Correio Normal",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1,50",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "1)",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1,50",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Correio Normal",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "0,53",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "1)",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "0,53",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "2,03 Eur",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,00 Eur",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "2,03 Eur",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 1373,
+ "latency_s": 9.43,
+ "route": "vision"
+}

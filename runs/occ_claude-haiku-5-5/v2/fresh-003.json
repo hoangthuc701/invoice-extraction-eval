@@ -1,0 +1,96 @@
+{
+ "doc_id": "fresh-003",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "012010012812FAAA00000111742019/000019341",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "19-11-19 17:23",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "PETROSALSA - DISTRIBUIÇÃO COMB, LD AV. ELIAS GARCIA, 76 - 3º - E 1049-055 LISBOA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKE HOME",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "PT505341549",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "GASOLINA SIMPLES 95",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "25.74 L",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1.554 EUR / L",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "40.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23.00%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "40.00",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "32.52",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "7.48",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "40.00",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 481,
+ "latency_s": 4.9,
+ "route": "vision"
+}

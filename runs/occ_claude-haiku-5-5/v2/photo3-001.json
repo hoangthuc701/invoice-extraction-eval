@@ -1,0 +1,96 @@
+{
+ "doc_id": "photo3-001",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "882057",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-03-28",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller": {
+   "value": "Parques de Estacionamento S.A., Av. Conde Valbom, 38 - Piso 5, 1050-068 Lisboa",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "Consumidor Final",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "503311685",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "Consumidor Final",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Parque Camões - Estacionamento",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "2,40 EUR",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2,40 EUR",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2,40 EUR",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": null,
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": null,
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "2,40 EUR",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 447,
+ "latency_s": 6.92,
+ "route": "vision"
+}

@@ -1,0 +1,75 @@
+{
+  "doc_id": "devhard-014",
+  "split": "dev_hard",
+  "file": "devhard-014.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#9",
+  "kind": "hard",
+  "degradations": [
+    "perspective (top squeeze 2%)",
+    "rotate 3.9 deg",
+    "downscale x0.32",
+    "blur r=1.9",
+    "strong shadow",
+    "sensor noise",
+    "jpeg q=30"
+  ],
+  "header": {
+    "invoice_no": "56513760",
+    "invoice_date": "10/25/2011",
+    "seller": "Lyons-Murphy 178 Mann Shoals Apt. 732 West Johnview, WI 44188",
+    "client": "Lawrence LLC 2959 Marquez Junction Suite 826 Michaelchester, CA 10095",
+    "seller_tax_id": "975-78-1218",
+    "client_tax_id": "987-70-6179",
+    "iban": "GB22WVAZ26078980173503"
+  },
+  "items": [
+    {
+      "description": "Nexlink DG41RQ Desktop Computer Windows 10 w/DVD/CD Rom Drive",
+      "qty": "2,00",
+      "net_price": "11,95",
+      "net_worth": "23,90",
+      "vat_rate": "10%",
+      "gross_worth": "26,29"
+    },
+    {
+      "description": "Gaming PC Desktop Computer HDMI RGB Intel i7 RTX 2060, HDD+SSD, Windows 10, Wifi",
+      "qty": "5,00",
+      "net_price": "999,50",
+      "net_worth": "4997,50",
+      "vat_rate": "10%",
+      "gross_worth": "5497,25"
+    },
+    {
+      "description": "Lenovo i5 | 32GB | 2TB | SSD Windows 10 Pro Desktop Computer PC WiFi Bluetooth",
+      "qty": "1,00",
+      "net_price": "139,00",
+      "net_worth": "139,00",
+      "vat_rate": "10%",
+      "gross_worth": "152,90"
+    },
+    {
+      "description": "Gaming PC Desktop Computer RGB Intel i7, RTX 2060, 16GB RAM, 240GB SSD, 2TB HDD",
+      "qty": "1,00",
+      "net_price": "903,80",
+      "net_worth": "903,80",
+      "vat_rate": "10%",
+      "gross_worth": "994,18"
+    },
+    {
+      "description": "HP 8200 USFF Desktop Computer PC Core i5 4GB 500GB Windows 10 Pro DisplayPort",
+      "qty": "4,00",
+      "net_price": "99,95",
+      "net_worth": "399,80",
+      "vat_rate": "10%",
+      "gross_worth": "439,78"
+    }
+  ],
+  "totals": {
+    "total_net": "$6464,00",
+    "total_vat": "$ 646,40",
+    "total_gross": "$7110,40"
+  },
+  "label_fixes": [
+    "items.2.description"
+  ]
+}

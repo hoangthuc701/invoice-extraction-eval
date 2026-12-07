@@ -1,0 +1,84 @@
+{
+  "doc_id": "test-001",
+  "split": "test",
+  "file": "test-001.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#49",
+  "kind": "degraded",
+  "degradations": [
+    "sensor noise",
+    "downscale x0.48"
+  ],
+  "header": {
+    "invoice_no": "40949664",
+    "invoice_date": "05/12/2020",
+    "seller": "Smith, Johnson and Moore 701 Timothy Rapids Suite 816 Lake Andres, KY 81497",
+    "client": "Taylor PLC Unit 8528 Box 8676 DPO AE 62685",
+    "seller_tax_id": "990-74-2646",
+    "client_tax_id": "998-75-7020",
+    "iban": "GB78APAP25463699014706"
+  },
+  "items": [
+    {
+      "description": "R&M; RICHARDS WOMAN'S BLUE DRESS With Rhinestone Accent Short Sleeves Sz 16W",
+      "qty": "3,00",
+      "net_price": "29,99",
+      "net_worth": "89,97",
+      "vat_rate": "10%",
+      "gross_worth": "98,97"
+    },
+    {
+      "description": "SCOTT MCCINTOCK SIZE 12 BLACK PARTY DRESS WITH SPARKLIND TOP",
+      "qty": "5,00",
+      "net_price": "25,00",
+      "net_worth": "125,00",
+      "vat_rate": "10%",
+      "gross_worth": "137,50"
+    },
+    {
+      "description": "Vintage Gothic Lolita Dress Women Loose Puff Sleeve Pure Color Princess Dresses",
+      "qty": "3,00",
+      "net_price": "22,77",
+      "net_worth": "68,31",
+      "vat_rate": "10%",
+      "gross_worth": "75,14"
+    },
+    {
+      "description": "NWOT Italian Dress Grey Black Size XS Made in Italy",
+      "qty": "1,00",
+      "net_price": "44,99",
+      "net_worth": "44,99",
+      "vat_rate": "10%",
+      "gross_worth": "49,49"
+    },
+    {
+      "description": "14 Colors Women Spaghetti Strap Bodycon Mini Dress Sexy Party Club Wear Dresses",
+      "qty": "4,00",
+      "net_price": "4,71",
+      "net_worth": "18,84",
+      "vat_rate": "10%",
+      "gross_worth": "20,72"
+    },
+    {
+      "description": "KAREN SCOTT 3X DRESS",
+      "qty": "1,00",
+      "net_price": "5,99",
+      "net_worth": "5,99",
+      "vat_rate": "10%",
+      "gross_worth": "6,59"
+    },
+    {
+      "description": "Adult Kids Pokemon Pikachu Kigurumi Pajama Cosplay Christmas Costume Sleepwear",
+      "qty": "3,00",
+      "net_price": "9,95",
+      "net_worth": "29,85",
+      "vat_rate": "10%",
+      "gross_worth": "32,83"
+    }
+  ],
+  "totals": {
+    "total_net": "$ 382,95",
+    "total_vat": "$38,30",
+    "total_gross": "$ 421,25"
+  },
+  "label_fixes": []
+}

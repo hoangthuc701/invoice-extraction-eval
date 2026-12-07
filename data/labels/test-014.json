@@ -1,0 +1,51 @@
+{
+  "doc_id": "test-014",
+  "split": "test",
+  "file": "test-014.png",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#42",
+  "kind": "clean",
+  "degradations": [],
+  "header": {
+    "invoice_no": "61874671",
+    "invoice_date": "07/26/2018",
+    "seller": "Gonzales-Faulkner 2532 lan Springs Suite 638 Williamshire, NE 03882",
+    "client": "Garcia-jones 0715 Vasquez Ford East Jeanette, MD 91592",
+    "seller_tax_id": "992-82-8738",
+    "client_tax_id": "918-90-3872",
+    "iban": "GB53QIPA71313865022785"
+  },
+  "items": [
+    {
+      "description": "fire los angeles dress Medium",
+      "qty": "3,00",
+      "net_price": "6,50",
+      "net_worth": "19,50",
+      "vat_rate": "10%",
+      "gross_worth": "21,45"
+    },
+    {
+      "description": "Tommy Bahama Women's V Neck Linen Floral Dress Size M Beige Short Sleeve Tan",
+      "qty": "2,00",
+      "net_price": "34,99",
+      "net_worth": "69,98",
+      "vat_rate": "10%",
+      "gross_worth": "76,98"
+    },
+    {
+      "description": "Jams World Hawaiian 0 Dress Rayon SZ.L",
+      "qty": "3,00",
+      "net_price": "65,00",
+      "net_worth": "195,00",
+      "vat_rate": "10%",
+      "gross_worth": "214,50"
+    }
+  ],
+  "totals": {
+    "total_net": "$ 284,48",
+    "total_vat": "$28,45",
+    "total_gross": "$ 312,93"
+  },
+  "label_fixes": [
+    "header.iban"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+ "doc_id": "photo3-012",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "A/29649",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "07/03/2019",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "JMTD-FERRAGENS DO COMBRO LDA, Calçada do Combro Nº3, 1200-110 LISBOA",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "FLKEHOME Lda, Morada:",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "513 350 535",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Chave Pontos",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1 Un",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "9,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "9,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "9,00",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Chave Universal Especial",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1 Un",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,50",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1,50",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1,50",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "8,54",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "1,96",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "10,50",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 584,
+ "latency_s": 7.51,
+ "route": "vision"
+}

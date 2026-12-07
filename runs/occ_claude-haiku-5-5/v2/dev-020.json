@@ -1,0 +1,256 @@
+{
+ "doc_id": "dev-020",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "13194726",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "05/29/2021",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Hopkins and Sons 62283 Flores Tunnel North Luis, IA 69983",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Sims PLC USS Kramer FPO AA 81651",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "952-73-7223",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "995-88-9495",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB31LZXS20242755934691",
+   "confidence": "medium",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Beach Lunch Lounge Striped Shirt Dress Large Navy Blue White Long Sleeve Causal",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "16,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "16,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "18,69",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Jams World Hawaiian [?] Dress Rayon sz.L",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "65,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "325,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "357,50",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "LuLaRoe Nicole Dress Size Large 26",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "3,98",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "4,38",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Johnny Was Medium Linen Wrap Dress Dessert Rose Embroiderd Bohemian",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "89,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "179,98",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "197,98",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Eileen Fisher Women's Long Sleeve Fleece Lined Front Pockets Dress XS Gray",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "15,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "31,98",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "35,18",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Hanna Anderson Women's L Large Coral Short Sleeve Casual Fall Tee Shirt Dress",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "24,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "24,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "26,40",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 581,93",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 58,19",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 640,12",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4012,
+ "output_tokens": 1301,
+ "latency_s": 6.19,
+ "route": "vision"
+}

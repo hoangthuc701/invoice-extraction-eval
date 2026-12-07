@@ -1,0 +1,128 @@
+{
+ "doc_id": "photo3-015",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FTR 6/14661",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-09-15",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "botaminuto AMOREIRAS Contribuinte 506175502 Conserto Rapidos das Amoreiras, Conserto de Calçado e Copias Chaves, Lda R Alfredo Silva, Lt18 Arm1 2785-656 S.D.R C.Com Amoreiras, Lj5041 1070 Lisboa Cap.Soc 5.000EUR CRC Cascais N.9955/2007",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME LISBOA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "506175502",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "CHAVE PLANA UL050 / U-5D",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "3.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "2.600",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "7.80",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "9.59",
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "CHAVE 2 ENT SOF1 / SOF-2",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "3.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "9.200",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "27.60",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "33.95",
+     "confidence": "low",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "28.78",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "6.62",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "35.40",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 713,
+ "latency_s": 7.07,
+ "route": "vision"
+}

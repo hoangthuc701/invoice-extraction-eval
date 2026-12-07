@@ -1,0 +1,96 @@
+{
+ "doc_id": "photo3-018",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "005-000043-005",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "18/01/2019",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "BCM - BRICOLAGE S.A., LEROY MERLIN ALFRAGIDE, TEL: 214 252 200, CARNAXIDE",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "[cardholder name removed], MONTEPIO",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "COMPRA",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "119,22U MB",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "119,22U MB",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 436,
+ "latency_s": 7.04,
+ "route": "vision"
+}

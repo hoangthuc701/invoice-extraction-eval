@@ -1,0 +1,96 @@
+{
+ "doc_id": "real-009",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "FS 1A1901/3940",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-05-17",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller": {
+   "value": "ROGERIO PAIS, LDA, FERRAGENS * FERRAMENTAS * MAQUINAS * UTILIDADES, AVENIDA ALMIRANTE REIS, 9-E * 1150-007 LISBOA",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500544000",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": "0033 0000 01280286463 52",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Cartucho p\\ monocomando",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "2",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "5,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "8,13",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "10,00",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "8,13",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "1,87",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "Eur 10,00",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 5716,
+ "latency_s": 47.74,
+ "route": "vision"
+}

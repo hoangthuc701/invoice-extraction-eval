@@ -1,0 +1,49 @@
+{
+  "doc_id": "test-007",
+  "split": "test",
+  "file": "test-007.png",
+  "source": "katanaml-org/invoices-donut-data-v1 test#18",
+  "kind": "clean",
+  "degradations": [],
+  "header": {
+    "invoice_no": "84777898",
+    "invoice_date": "06/02/2017",
+    "seller": "Byrd PLC 5954 Stewart Isle Suite 748 South Sarahshire, DC 77638",
+    "client": "Palmer LLC 321 Sarah Forge North Elizabeth, KY 13557",
+    "seller_tax_id": "991-72-8541",
+    "client_tax_id": "947-73-4805",
+    "iban": "GB55NFWY80188862802477"
+  },
+  "items": [
+    {
+      "description": "Vintage Cobalt Blue Spiral Stemmed Wine Glasses Pair",
+      "qty": "1,00",
+      "net_price": "30,00",
+      "net_worth": "30,00",
+      "vat_rate": "10%",
+      "gross_worth": "33,00"
+    },
+    {
+      "description": "1PC Tricycle Shape Red Wine Rack Cocktail Holder Wine Display Rack for Home Bar",
+      "qty": "5,00",
+      "net_price": "32,13",
+      "net_worth": "160,65",
+      "vat_rate": "10%",
+      "gross_worth": "176,72"
+    },
+    {
+      "description": "Wine Glass European Style Wine Glass Rack for Home Kitchen Bar Restaurant",
+      "qty": "3,00",
+      "net_price": "31,79",
+      "net_worth": "95,37",
+      "vat_rate": "10%",
+      "gross_worth": "104,91"
+    }
+  ],
+  "totals": {
+    "total_net": "$ 286,02",
+    "total_vat": "$28,60",
+    "total_gross": "$ 314,62"
+  },
+  "label_fixes": []
+}

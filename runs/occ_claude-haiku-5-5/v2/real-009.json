@@ -1,0 +1,96 @@
+{
+ "doc_id": "real-009",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FS 1A1901/3940",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-05-17",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "ROGERIO PAIS, LDA AVENIDA ALMIRANTE REIS, 9-E 1150-007 LISBOA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500544000",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Cartucho p\\ monocomando",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "2",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "8,13",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "10,00",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "8,13",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "1,87",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "Eur 10,00",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 435,
+ "latency_s": 4.47,
+ "route": "vision"
+}

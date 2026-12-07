@@ -1,0 +1,96 @@
+{
+ "doc_id": "fresh-006",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "FS A/11564",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2017-11-14",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "SILÉTRICA-Soc.Electr Portuguesa Lda Armazem de material eléctrico Rua da Madalena, 176 1100-324 Lisboa",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500557721",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "PT50 0033 0000 45433594388 05",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "LÂMPADA HALOLINE ECO 48W 74,9 977595",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "2",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "6.15",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "9.84 €",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "8,00 €",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "1,84 €",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "9,84 €",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 9406,
+ "latency_s": 77.33,
+ "route": "vision"
+}

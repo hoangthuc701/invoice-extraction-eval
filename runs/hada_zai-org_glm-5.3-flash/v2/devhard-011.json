@@ -1,0 +1,96 @@
+{
+ "doc_id": "devhard-011",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "87428284",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "06/17/2015",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller": {
+   "value": "Grant and Sons, 9167 Holly Divide Apt. 414, Combsside, MI 28094",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "Meza, Harrison and Campbell, 8386 John Spurs, Lauraberg, HI 82777",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "990-75-0951",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "934-80-1178",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB78DQON59792115898542",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "That Quai Robert",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "4,89",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "19,56",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "21,52",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 19,56",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 1,96",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 21,52",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 1487,
+ "latency_s": 16.83,
+ "route": "vision"
+}

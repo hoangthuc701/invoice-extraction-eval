@@ -1,0 +1,96 @@
+{
+ "doc_id": "real-014",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "FT 0211403/20190102/000000033",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019 01 04",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller": {
+   "value": "MINIPRECO LOJA N 2114 1200-086 LISBOA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "ELITEHOME LISBOA CHIADO",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "510780835",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "LARANJA DIA 2KG",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,98",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "7,47",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "6,00%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "7,92",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "7,47",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,45",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "7,92",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 5349,
+ "latency_s": 41.3,
+ "route": "vision"
+}

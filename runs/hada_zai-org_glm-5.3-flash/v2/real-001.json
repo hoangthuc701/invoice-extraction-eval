@@ -1,0 +1,96 @@
+{
+ "doc_id": "real-001",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "EI 04420051901010621/001251",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "14-04-2019",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Pingo Doce - Distribuição Alimentar, S.A., Sede: R Actor António Silva, N7, 1649-033 Lisboa",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "Feels Like Home, Lisboa, Lisboa",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500820993",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "CAPS. CAFÉ ROSSIO NI",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "2,59",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "4,21",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "5,18",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "4,21",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,97",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "5,18",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 3614,
+ "latency_s": 30.87,
+ "route": "vision"
+}

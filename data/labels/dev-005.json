@@ -1,0 +1,54 @@
+{
+  "doc_id": "dev-005",
+  "split": "dev",
+  "file": "dev-005.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#18",
+  "kind": "degraded",
+  "degradations": [
+    "blur r=0.9",
+    "uneven lighting",
+    "sensor noise",
+    "downscale x0.37"
+  ],
+  "header": {
+    "invoice_no": "64125453",
+    "invoice_date": "03/25/2013",
+    "seller": "Soto and Sons 733 Walker Wells South Grace, AL 58131",
+    "client": "Campos PLC 021 Ramirez Springs Apt. 983 Bradleyville, IN 84303",
+    "seller_tax_id": "953-83-6829",
+    "client_tax_id": "942-98-6009",
+    "iban": "GB58PNWL56187666639321"
+  },
+  "items": [
+    {
+      "description": "New Fully Automatic Red Wine Bottle Opener Electric Red Wine Opener Corkscrew",
+      "qty": "3,00",
+      "net_price": "25,99",
+      "net_worth": "77,97",
+      "vat_rate": "10%",
+      "gross_worth": "85,77"
+    },
+    {
+      "description": "NEW Wall Mounted Metal Relax Glass and Bottle Holder Wine Cork Storage 4 Rack",
+      "qty": "5,00",
+      "net_price": "35,99",
+      "net_worth": "179,95",
+      "vat_rate": "10%",
+      "gross_worth": "197,95"
+    },
+    {
+      "description": "Wine Glasses Goblets Pair Clear Glass",
+      "qty": "1,00",
+      "net_price": "12,00",
+      "net_worth": "12,00",
+      "vat_rate": "10%",
+      "gross_worth": "13,20"
+    }
+  ],
+  "totals": {
+    "total_net": "$ 269,92",
+    "total_vat": "$26,99",
+    "total_gross": "$ 296,91"
+  },
+  "label_fixes": []
+}

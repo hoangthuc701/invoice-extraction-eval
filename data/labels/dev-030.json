@@ -1,0 +1,33 @@
+{
+  "doc_id": "dev-030",
+  "split": "dev",
+  "file": "dev-030.png",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#19",
+  "kind": "clean",
+  "degradations": [],
+  "header": {
+    "invoice_no": "84635791",
+    "invoice_date": "04/17/2020",
+    "seller": "Jimenez, Cummings and Ross 5907 Amanda Hills Apt. 227 Rachelburgh, ME 69330",
+    "client": "Jones Ltd 915 Brian Prairie Suite 967 Norrischester, WY 77144",
+    "seller_tax_id": "929-71-2703",
+    "client_tax_id": "977-91-8574",
+    "iban": "GB68BGUP70302879698237"
+  },
+  "items": [
+    {
+      "description": "Sony PlayStation 2 Console Black (SCPH-39001) w/ 2 Controllers and 5 Games",
+      "qty": "4,00",
+      "net_price": "79,99",
+      "net_worth": "319,96",
+      "vat_rate": "10%",
+      "gross_worth": "351,96"
+    }
+  ],
+  "totals": {
+    "total_net": "$ 319,96",
+    "total_vat": "$ 32,00",
+    "total_gross": "$ 351,96"
+  },
+  "label_fixes": []
+}

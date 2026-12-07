@@ -1,0 +1,160 @@
+{
+ "doc_id": "real-011",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "FT 06470071901010617/000174",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "30-03-2019",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Pingo Doce - Distribuição Alimentar, S.A., Sede: R Actor António Silva,N7, 1649-033 Lisboa",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKENONE ALGARVE LDA, LISBOA",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500829993",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "514407995",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "E 23% REC. ESFREGONA H7 MF",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "4",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "7,96",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "7,96",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "E 23% SACO LIXO PD A130L",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "2",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "0,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1,90",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1,90",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "E 23% PANO VILEDA STYLE",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "4,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "9,98",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "9,98",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "13,28",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "3,06",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "16,34",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 8322,
+ "latency_s": 67.28,
+ "route": "vision"
+}

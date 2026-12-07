@@ -1,0 +1,96 @@
+{
+ "doc_id": "devhard-012",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "61942465",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "08/27/2012",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Jones Ltd USNV Rush FPO AP 95885",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "Williams, Kelley and Watts 441 David Mews Port Sharifurt, ID 47380",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "936-72-2389",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "963-78-9800",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB60ZVVK77498620703333",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "DESIGNER MICHAEL KORS DRESS SIZE S",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "20,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "40,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "44,00",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 40,00",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 4,00",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 44,00",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 481,
+ "latency_s": 3.8,
+ "route": "vision"
+}

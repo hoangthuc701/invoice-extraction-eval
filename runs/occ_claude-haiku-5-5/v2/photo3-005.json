@@ -1,0 +1,128 @@
+{
+ "doc_id": "photo3-005",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "A/23694",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019/03/04 - 17:18",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "CASA MAGANE HEMAL VINODLAL CONTRIBUINTE 220378541 TEL 213975314 TELF.MOVEL 966536578 RUA SÃO JOÃO DA MATA NRº 25 E 27 1200-847 LISBOA NIB:0010 0000 501 8878 000 176",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME Morada.: Cont.Nº: 510776914",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "220378541",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": "0010 0000 501 8878 000 176",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "TORNEIRA 23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1 Un",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "5,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "5,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "5,95",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "TEFLON 23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1 Un",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,25",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1,25",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1,25",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "5,85",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "1,35",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "7,20",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 674,
+ "latency_s": 7.15,
+ "route": "vision"
+}

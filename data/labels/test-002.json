@@ -1,0 +1,43 @@
+{
+  "doc_id": "test-002",
+  "split": "test",
+  "file": "test-002.png",
+  "source": "katanaml-org/invoices-donut-data-v1 test#11",
+  "kind": "clean",
+  "degradations": [],
+  "header": {
+    "invoice_no": "58478169",
+    "invoice_date": "07/04/2016",
+    "seller": "Conley Ltd 262 Jeffrey Underpass Jamesview, WA 14945",
+    "client": "Wells-Avery 7065 Alejandro Forks Lake Jeffrey, ME 59849",
+    "seller_tax_id": "919-79-8417",
+    "client_tax_id": "965-90-7208",
+    "iban": "GB23MPYI18052629547218"
+  },
+  "items": [
+    {
+      "description": "30 Inches Marble Patio Table Top Malachite Stone Inlaid Coffee Table Home Decor",
+      "qty": "3,00",
+      "net_price": "1023,75",
+      "net_worth": "3071,25",
+      "vat_rate": "10%",
+      "gross_worth": "3378,37"
+    },
+    {
+      "description": "48 Inch Marble Restaurant Table Inlay with Lapis Lazuli Stone Dinning Table Top",
+      "qty": "3,00",
+      "net_price": "2692,00",
+      "net_worth": "8076,00",
+      "vat_rate": "10%",
+      "gross_worth": "8883,60"
+    }
+  ],
+  "totals": {
+    "total_net": "$11 147,25",
+    "total_vat": "$1114,73",
+    "total_gross": "$12 261,98"
+  },
+  "label_fixes": [
+    "header.iban"
+  ]
+}

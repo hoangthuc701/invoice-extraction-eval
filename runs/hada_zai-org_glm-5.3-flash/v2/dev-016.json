@@ -1,0 +1,256 @@
+{
+ "doc_id": "dev-016",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "72455228",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "05/11/2021",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Potts, Reed and Miller USCGC Weeks FPO AA 06868",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Brady LLC 26039 Anita Stravenue North Peter, WA 22187",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "913-82-5781",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "953-75-0545",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB54RDGK95400103726634",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "PlayStation 5 Console Disc Version **PREORDER**□□□□",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "899,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "899,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "989,99",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Sony PlayStation 4 Slim 1TB (Upgraded to SSD) Black Game Console",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "150,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "300,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "330,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Nintendo Gameboy Pocket Console Clear Purple with Box MGB-001 Japan Tested 53",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "85,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "85,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "93,50",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "NEC PC Engine INTERFACE UNIT IFU-30 CD ROM Console PI-TG001 Tested Japan",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "159,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "159,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "175,99",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "SONY Playstation2 Slim Console set \" SCPH-90000 / White \" / TESTED Working 11194",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "90,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "360,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "396,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Magnavox Odyssey 2 Microprocessor Console System w Joy Sticks & 15 Games - 1978",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "155,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "155,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "170,50",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 1 959,98",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 196,00",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 2 155,98",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3081,
+ "output_tokens": 2082,
+ "latency_s": 15.02,
+ "route": "vision"
+}

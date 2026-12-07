@@ -1,0 +1,34 @@
+{
+  "doc_id": "fresh-012",
+  "split": "real_photo_fresh",
+  "file": "fresh-012.jpg",
+  "source": "Cruz & Castelli, Zenodo 10.5281/zenodo.6371710 (CC BY 4.0) 20210507_220010.jpg",
+  "kind": "real_photo",
+  "degradations": [],
+  "country": "PT",
+  "date_order": "dmy",
+  "scored_fields": [
+    "invoice_no",
+    "invoice_date",
+    "seller_tax_id",
+    "client_tax_id",
+    "total_vat",
+    "total_gross"
+  ],
+  "header": {
+    "invoice_no": "FTR 03/5254",
+    "invoice_date": "10-11-2017",
+    "seller": "terra nostra garden hotel largo vasco bensaude 9500-103 ponta delgada",
+    "client": null,
+    "seller_tax_id": "512 012 210",
+    "client_tax_id": "510776914",
+    "iban": null
+  },
+  "items": null,
+  "totals": {
+    "total_net": null,
+    "total_vat": "9.5",
+    "total_gross": "155.00"
+  },
+  "label_fixes": []
+}

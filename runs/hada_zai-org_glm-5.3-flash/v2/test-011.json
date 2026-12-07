@@ -1,0 +1,96 @@
+{
+ "doc_id": "test-011",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "12007995",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "04/08/2012",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Jones and Sons, 416 Taylor Lights Apt. 799, Lake Brendaville, NV 53065",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Jenkins, Cobb and Woods, 04886 Hansen Meadows Suite 324, South Alisonstad, CO 58240",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "964-77-0583",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "951-94-9050",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB74BGTZ67025096260248",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Vintage 80s All That Jazz Blue Velvet Dress Small/Medium",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "10,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "20,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "22,00",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 20,00",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 2,00",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 22,00",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3139,
+ "output_tokens": 1008,
+ "latency_s": 10.44,
+ "route": "vision"
+}

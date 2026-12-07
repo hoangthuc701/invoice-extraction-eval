@@ -1,0 +1,96 @@
+{
+ "doc_id": "photo3-003",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "022010003856FAAA00000168972018/000011424",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "22-07-18",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "BOTELHOS II, LDA, POSTO GALP E. N. 390 KM. 0.39400, 7645-000 VILA NOVA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME, Nº Contribuinte: 51077691",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "PT508018870",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "GASOLEO SIMPLES",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "10.42 L",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1.439 EUR / L",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23.00 %",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "15.00 A",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": null,
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "2.80",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "15.00",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 477,
+ "latency_s": 8.44,
+ "route": "vision"
+}

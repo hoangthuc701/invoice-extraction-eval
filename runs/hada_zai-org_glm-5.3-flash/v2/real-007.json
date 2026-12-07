@@ -1,0 +1,128 @@
+{
+ "doc_id": "real-007",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "182/121046",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019 10 15",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "POLLUX LISBOA, Rua dos Farqueiros, 276, 1149-031 LISBOA",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKE HOME MEDIARAO IMOBILIARI, AV. DA LIBERDADE, 30 1N B, 1250-145 LISBOA",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500267995",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510770914",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "PANELA C/ASAS 2",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,000",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "30,10",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "30,10",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "30,10",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "FRIGIDEIRA NATU",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,000",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "23,90",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "23,90",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "23,90",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "43,90",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "10,10",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "54,00",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 10749,
+ "latency_s": 90.47,
+ "route": "vision"
+}

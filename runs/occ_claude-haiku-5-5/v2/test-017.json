@@ -1,0 +1,288 @@
+{
+ "doc_id": "test-017",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "75367021",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "11/12/2018",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Martinez-Ramirez, 358 Tiffany Prairie, Jerryland, AZ 91504",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Lawrence, Stevens and Robinson, Unit 4195 Box 3361, DPO AP 86918",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "937-84-3596",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "912-77-9229",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB48JUXI42713843742192",
+   "confidence": "medium",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "6'x3' Marble Restaurant Dining Table Top Marquetry Inlay Occasional Decor H5017B",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "5 138,07",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "15 414,21",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "16 955,63",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Carnelian Stone Floral Pattern Dinette Table Top Marble Coffee Table 30 Inches",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "993,75",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "4 968,75",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "5 465,63",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "15\"x15\" White Marble Chess Top Table Carnelian Inlay Art Black Friday Gift Deco",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "600,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "600,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "660,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "36 Inches Marble Dinning Table Top Inlay Kitchen Table with Blue Elephant Design",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1 515,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "7 575,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "8 332,50",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "25 Inches Black Marble Center Table Top with Multi Stones Coffee Table for Home",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "731,25",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2 925,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "3 217,50",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "12\" White Marble Center Coffee Table Top Lapis Random Inlay Cafeteria Decor W294",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "248,78",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "248,78",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "273,66",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "27\"x27\" Black Marble Top Coffee Table Floral Inlay Art Black Friday Gift Décor",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1 588,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1 588,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1 746,80",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 33 319,74",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 3 331,97",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 36 651,71",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4012,
+ "output_tokens": 1559,
+ "latency_s": 6.17,
+ "route": "vision"
+}

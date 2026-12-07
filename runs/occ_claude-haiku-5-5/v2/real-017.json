@@ -1,0 +1,96 @@
+{
+ "doc_id": "real-017",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FT 021140220190102/00008700",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-09-27",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Dia Portugal - Sup. Soc. Unip., Lda QTA FONTE DE ALVARES CABRAL 02770-190 PACO ARCOS",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "PT503003808",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "LIMAO",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,660",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,79",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2,80",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "6,00%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2,97",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "2,80",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,17",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "2,97",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 449,
+ "latency_s": 4.32,
+ "route": "vision"
+}

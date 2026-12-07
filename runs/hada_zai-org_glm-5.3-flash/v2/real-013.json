@@ -1,0 +1,96 @@
+{
+ "doc_id": "real-013",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "0240092019020000/022592",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-02-05 14:41",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "JUMBO AMOREIRAS, AUCHAN RETAIL PORTUGAL, S.A., Sede: Trav. Teixeira Junior, 1, 1300-553 Lisboa",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKE HOME LDA, NAO COMUNICADO, C.P.: 0000000",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "502507920",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776314",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "I2 AMBIENTADOR AIRWICK",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2,84",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23,00%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "3,49",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "2,84",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,65",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "3,49",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 8399,
+ "latency_s": 66.53,
+ "route": "vision"
+}

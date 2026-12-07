@@ -1,0 +1,57 @@
+{
+  "doc_id": "devhard-021",
+  "split": "dev_hard",
+  "file": "devhard-021.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#3",
+  "kind": "hard",
+  "degradations": [
+    "perspective (top squeeze 5%)",
+    "rotate 4.0 deg",
+    "downscale x0.3",
+    "blur r=1.7",
+    "strong shadow",
+    "sensor noise",
+    "jpeg q=30"
+  ],
+  "header": {
+    "invoice_no": "53339803",
+    "invoice_date": "09/11/2018",
+    "seller": "Evans LLC 507 Young Parks Suite 231 Robinsonside, WV 82205",
+    "client": "Ball, Smith and Rhodes 472 Marcus Courts Kristinatown, AK 01280",
+    "seller_tax_id": "968-83-7054",
+    "client_tax_id": "991-83-1943",
+    "iban": "GB94JWPV41308802932072"
+  },
+  "items": [
+    {
+      "description": "Yilong 5.5'x8' Handwoven Silk Area Rugs Red Living Room Classic Carpets 1696",
+      "qty": "1,00",
+      "net_price": "3 300,00",
+      "net_worth": "3 300,00",
+      "vat_rate": "10%",
+      "gross_worth": "3 630,00"
+    },
+    {
+      "description": "YILONG 4'x6' Golden Handmade Area Carpet Tribal Hand Knotted Silk Rugs 074B",
+      "qty": "1,00",
+      "net_price": "3 600,00",
+      "net_worth": "3 600,00",
+      "vat_rate": "10%",
+      "gross_worth": "3960,00"
+    },
+    {
+      "description": "Yilong 5'x7' Handknotted Silk Carpet Home Interior Classic Luxury Area Rug 1047",
+      "qty": "1,00",
+      "net_price": "8400,00",
+      "net_worth": "8400,00",
+      "vat_rate": "10%",
+      "gross_worth": "9240,00"
+    }
+  ],
+  "totals": {
+    "total_net": "$ 15 300,00",
+    "total_vat": "$1530,00",
+    "total_gross": "$ 16 830,00"
+  },
+  "label_fixes": []
+}

@@ -1,0 +1,33 @@
+{
+  "doc_id": "dev-012",
+  "split": "dev",
+  "file": "dev-012.png",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#32",
+  "kind": "clean",
+  "degradations": [],
+  "header": {
+    "invoice_no": "61942465",
+    "invoice_date": "08/27/2012",
+    "seller": "Jones Ltd USNV Rush FPO AP 95885",
+    "client": "Williams, Kelley and Watts 441 David Mews Port Sharifurt, ID 47380",
+    "seller_tax_id": "936-72-2389",
+    "client_tax_id": "963-78-9800",
+    "iban": "GB60ZVVK77498620703333"
+  },
+  "items": [
+    {
+      "description": "DESIGNER MICHAEL KORS DRESS SIZE S",
+      "qty": "2,00",
+      "net_price": "20,00",
+      "net_worth": "40,00",
+      "vat_rate": "10%",
+      "gross_worth": "44,00"
+    }
+  ],
+  "totals": {
+    "total_net": "$ 40,00",
+    "total_vat": "$ 4,00",
+    "total_gross": "$44,00"
+  },
+  "label_fixes": []
+}

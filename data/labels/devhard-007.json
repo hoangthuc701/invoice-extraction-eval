@@ -1,0 +1,41 @@
+{
+  "doc_id": "devhard-007",
+  "split": "dev_hard",
+  "file": "devhard-007.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 test#0",
+  "kind": "hard",
+  "degradations": [
+    "perspective (top squeeze 5%)",
+    "rotate 5.4 deg",
+    "downscale x0.29",
+    "blur r=1.9",
+    "strong shadow",
+    "sensor noise",
+    "jpeg q=30"
+  ],
+  "header": {
+    "invoice_no": "97159829",
+    "invoice_date": "09/18/2015",
+    "seller": "Bradley-Andrade 9879 Elizabeth Common Lake Jonathan, RI 12335",
+    "client": "Castro PLC Unit 9678 Box 9664 DPO AP 69387",
+    "seller_tax_id": "985-73-8194",
+    "client_tax_id": "994-72-1270",
+    "iban": "GB81LZWO32519172531418"
+  },
+  "items": [
+    {
+      "description": "12\" Marble Lapis Inlay Chess Table Top With 2\" Pieces & 15\" Wooden Stand W537",
+      "qty": "2,00",
+      "net_price": "444,60",
+      "net_worth": "889,20",
+      "vat_rate": "10%",
+      "gross_worth": "978,12"
+    }
+  ],
+  "totals": {
+    "total_net": "$ 889,20",
+    "total_vat": "$ 88,92",
+    "total_gross": "$ 978,12"
+  },
+  "label_fixes": []
+}

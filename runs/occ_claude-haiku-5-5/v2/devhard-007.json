@@ -1,0 +1,96 @@
+{
+ "doc_id": "devhard-007",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "97159829",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "09/18/2015",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Bradley-Andrade 9879 Elizabeth Common Lake Jonathan, RI 12335",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "Castro PLC Unit 9678 Box 9664 DPO AP 69387",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "985-73-8194",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "994-72-1270",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB81LZWO32519172531418",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "12\" Marble Lapis Inlay Chess Table Top With 2\" Pieces & 15\" Wooden Stand W537",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "444,60",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "889,20",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "978,12",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 889,20",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 88,92",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 978,12",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 507,
+ "latency_s": 4.46,
+ "route": "vision"
+}

@@ -1,0 +1,160 @@
+{
+ "doc_id": "test-006",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "75299595",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "06/03/2011",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Cox, Bell and Rodriguez 2621 Osborn Walk Suite 041 East Sheila, NJ 06414",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Jackson Group 88641 Patrick Ports Suite 993 Erinfort, TX 62441",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "999-83-6062",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "942-80-8954",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB50QASL35790297004591",
+   "confidence": "medium",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Chef Wine Bottle Holder",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "65,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "131,90",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "145,09",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "9.5 Inch Dinosaur Bones Wine Bottle Holder",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "24,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "24,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "26,40",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "mDesign Metal Wine Rack Storage Organizer, 6 Bottles - Chrome",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "22,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "91,96",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "101,16",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 247,86",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 24,79",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 272,65",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 802,
+ "latency_s": 4.87,
+ "route": "vision"
+}

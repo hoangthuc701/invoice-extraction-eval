@@ -1,0 +1,160 @@
+{
+ "doc_id": "test-009",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "64770456",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "10/13/2011",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller": {
+   "value": "Adams-johnson\n71584 Lynn Lock Apt. 469\nPort Andrew, ME 57092",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "Boyer, Wilson and Ortiz\n319 Teresa Squares\nLowerystad, NH 98363",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "960-74-2081",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "944-84-0139",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB11WTOP88031017604276",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "European Colour Sunflower Pattern Mats Hallway Carpets Doormat Bedroom Area Rugs",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "13,66",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "54,64",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "60,10",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Fioral Style Vintage SX7 Handmade Bidjar Foyer Rug Oriental Home Decor Carpet",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "889,62",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1 779,24",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1 957,16",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Happy Christmas Home Decoration Rug Mat Carpet Bedroom Rugs Bedside Area Rug New",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "60,32",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "301,60",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "331,76",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 2 135,48",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 213,55",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 2 349,03",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3081,
+ "output_tokens": 5486,
+ "latency_s": 43.19,
+ "route": "vision"
+}

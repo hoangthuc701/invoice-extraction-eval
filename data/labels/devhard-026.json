@@ -1,0 +1,75 @@
+{
+  "doc_id": "devhard-026",
+  "split": "dev_hard",
+  "file": "devhard-026.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#6",
+  "kind": "hard",
+  "degradations": [
+    "perspective (top squeeze 6%)",
+    "rotate -6.4 deg",
+    "downscale x0.29",
+    "blur r=1.7",
+    "strong shadow",
+    "sensor noise",
+    "jpeg q=30"
+  ],
+  "header": {
+    "invoice_no": "79128264",
+    "invoice_date": "12/31/2014",
+    "seller": "Rivera-Thompson 0115 Brown Drives Ryanside, NM 95662",
+    "client": "Pearson, Gibbs and Ayala 795 Brittany Points Suite 504 Riceland, AZ 55140",
+    "seller_tax_id": "926-97-6956",
+    "client_tax_id": "991-70-8455",
+    "iban": "GB27DVYV74575286475604"
+  },
+  "items": [
+    {
+      "description": "Ol Red Wine Glasses Ball Mason Jar Fancy Rednecks Set of 2 New in Box",
+      "qty": "5,00",
+      "net_price": "35,00",
+      "net_worth": "175,00",
+      "vat_rate": "10%",
+      "gross_worth": "192,50"
+    },
+    {
+      "description": "Single Bottle Wine Holder Mini Bar Painted & Signed by Artist Alejandro Lopez",
+      "qty": "1,00",
+      "net_price": "39,99",
+      "net_worth": "39,99",
+      "vat_rate": "10%",
+      "gross_worth": "43,99"
+    },
+    {
+      "description": "a pair of wine glasses drawer 1 e",
+      "qty": "4,00",
+      "net_price": "7,30",
+      "net_worth": "29,20",
+      "vat_rate": "10%",
+      "gross_worth": "32,12"
+    },
+    {
+      "description": "Lolita \"Wine Bouquet\" Hand Painted and Decorated Wine Glass NIB",
+      "qty": "1,00",
+      "net_price": "20,00",
+      "net_worth": "20,00",
+      "vat_rate": "10%",
+      "gross_worth": "22,00"
+    },
+    {
+      "description": "Lifefactory 17 OZ Wine Glass 4 Pack with Silicone Sleeves, Grass Green",
+      "qty": "3,00",
+      "net_price": "27,99",
+      "net_worth": "83,97",
+      "vat_rate": "10%",
+      "gross_worth": "92,37"
+    }
+  ],
+  "totals": {
+    "total_net": "$ 348,16",
+    "total_vat": "$ 34,82",
+    "total_gross": "$ 382,98"
+  },
+  "label_fixes": [
+    "items.2.net_worth"
+  ]
+}

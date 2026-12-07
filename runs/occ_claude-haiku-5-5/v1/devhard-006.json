@@ -1,0 +1,256 @@
+{
+ "doc_id": "devhard-006",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "71748307",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "12/24/2011",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Velasquez, Ward and Ballard 87336 Payne Way Suite 716 Parkerton, FL 76330",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Lewis Group 537 Wilson Parkways North Mary, AL 69775",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "950-74-4484",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "996-86-8087",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB48EAPO46997886926034",
+   "confidence": "medium",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "2pcs baby boys clothes cotton hoodied top+pants baby boys Outfits gentleman",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "10,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "54,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "60,45",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "fire los angeles dress Medium",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "6,50",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "13,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "14,30",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "PAS DE CALAIS DRESS WOMENS SIZE 36",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "9,95",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "29,85",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "32,83",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Zara Yellow Shift Dress XS",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "24,75",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "123,75",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "136,13",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "miley cyrus Bubble Dress",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "16,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "32,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "35,20",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "NWT $1200 J.Crew Silk Chiffon Ivory Wedding Dress with Beading",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "295,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1 180,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1 298,00",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 1 433,55",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 143,35",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 1 576,90",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3972,
+ "output_tokens": 1264,
+ "latency_s": 10.24,
+ "route": "vision"
+}

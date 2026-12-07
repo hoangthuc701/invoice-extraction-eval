@@ -1,0 +1,63 @@
+{
+ "doc_id": "real-016",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "K2190106707",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "24.09.19",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "BRAGAPARQUES, S.A., Cap.Soc.10.000.000, 4700 BRAGA, Nr.Contr.503209426, Pq.Estacionamento Martim Moniz, Lisboa",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "503209426",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [],
+  "total_net": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "EUR 2.90",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 7356,
+ "latency_s": 66.09,
+ "route": "vision"
+}

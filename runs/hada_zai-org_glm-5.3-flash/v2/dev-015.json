@@ -1,0 +1,160 @@
+{
+ "doc_id": "dev-015",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "18001573",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "12/30/2012",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Mcgrath-Ruiz\n96052 Arnold Mountain\nEast Sara, SD 80652",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Chavez, Burke and Jones\n469 Mcdonald Mountains Apt. 860\nLake Jason, MI 93514",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "911-76-9645",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "976-73-2435",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB37ARTN37168057473190",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "mDesign Metal Wine Rack Storage Organizer, 6 Bottles - Chrome",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "22,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "68,97",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "75,87",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "New Never Used CROFTON CHEFS COLLECTION WINE COOLING STICK IN PACKAGE",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "3,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "12,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "13,20",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Refinery Wine Opener",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "10,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "20,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "22,00",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 100,97",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 10,10",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 111,07",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3081,
+ "output_tokens": 1053,
+ "latency_s": 9.35,
+ "route": "vision"
+}

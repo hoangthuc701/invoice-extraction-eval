@@ -1,0 +1,84 @@
+{
+  "doc_id": "dev-019",
+  "split": "dev",
+  "file": "dev-019.png",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#13",
+  "kind": "clean",
+  "degradations": [],
+  "header": {
+    "invoice_no": "76903393",
+    "invoice_date": "07/24/2012",
+    "seller": "Young, Owens and Hall PSC 2231, Box 3989 APO AP 45024",
+    "client": "King-Wells 014 Julia Locks Johnbury, KY 64775",
+    "seller_tax_id": "964-86-1473",
+    "client_tax_id": "993-82-3637",
+    "iban": "GB75SYCE31934427988296"
+  },
+  "items": [
+    {
+      "description": "Sony PlayStation 5 Digital Edition 825GB Video Game Console White",
+      "qty": "1,00",
+      "net_price": "550,00",
+      "net_worth": "550,00",
+      "vat_rate": "10%",
+      "gross_worth": "605,00"
+    },
+    {
+      "description": "Nintendo Switch Lite Yellow CONSOLE ONLY No Accessories or Charger [B1-1]",
+      "qty": "5,00",
+      "net_price": "135,00",
+      "net_worth": "675,00",
+      "vat_rate": "10%",
+      "gross_worth": "742,50"
+    },
+    {
+      "description": "SONY Playstation2 Console SCPH-39000 \" Aqua Color \" / TESTED 11180",
+      "qty": "1,00",
+      "net_price": "60,00",
+      "net_worth": "60,00",
+      "vat_rate": "10%",
+      "gross_worth": "66,00"
+    },
+    {
+      "description": "Nintendo 64 N64 Console Black Japan Tested Working NUSHA",
+      "qty": "3,00",
+      "net_price": "49,99",
+      "net_worth": "149,97",
+      "vat_rate": "10%",
+      "gross_worth": "164,97"
+    },
+    {
+      "description": "Sony PlayStation 5 Console - White Disc Version CONFIRMED PRE ORDER PS5",
+      "qty": "5,00",
+      "net_price": "499,99",
+      "net_worth": "2 499,95",
+      "vat_rate": "10%",
+      "gross_worth": "2 749,95"
+    },
+    {
+      "description": "Sega V Saturn Victor Console RG-JX1 Gray Tested Working Japan",
+      "qty": "1,00",
+      "net_price": "119,99",
+      "net_worth": "119,99",
+      "vat_rate": "10%",
+      "gross_worth": "131,99"
+    },
+    {
+      "description": "Nintendo Gameboy Original Console Gray with Box Manual DMB-01 Japan Tested 67",
+      "qty": "5,00",
+      "net_price": "140,00",
+      "net_worth": "700,00",
+      "vat_rate": "10%",
+      "gross_worth": "770,00"
+    }
+  ],
+  "totals": {
+    "total_net": "$4754,91",
+    "total_vat": "$ 475,49",
+    "total_gross": "$5230,40"
+  },
+  "label_fixes": [
+    "items.2.description",
+    "items.5.description"
+  ]
+}

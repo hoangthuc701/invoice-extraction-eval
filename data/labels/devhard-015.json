@@ -1,0 +1,57 @@
+{
+  "doc_id": "devhard-015",
+  "split": "dev_hard",
+  "file": "devhard-015.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#8",
+  "kind": "hard",
+  "degradations": [
+    "perspective (top squeeze 4%)",
+    "rotate 3.7 deg",
+    "downscale x0.34",
+    "blur r=1.8",
+    "strong shadow",
+    "sensor noise",
+    "jpeg q=30"
+  ],
+  "header": {
+    "invoice_no": "18001573",
+    "invoice_date": "12/30/2012",
+    "seller": "Mcgrath-Ruiz 96052 Arnold Mountain East Sara, SD 80652",
+    "client": "Chavez, Burke and Jones 469 Mcdonald Mountains Apt. 860 Lake Jason, MI 93514",
+    "seller_tax_id": "911-76-9645",
+    "client_tax_id": "976-73-2435",
+    "iban": "GB37ARTN37168057473190"
+  },
+  "items": [
+    {
+      "description": "mDesign Metal Wine Rack Storage Organizer, 6 Bottles Chrome",
+      "qty": "3,00",
+      "net_price": "22,99",
+      "net_worth": "68,97",
+      "vat_rate": "10%",
+      "gross_worth": "75,87"
+    },
+    {
+      "description": "New Never Used CROFTON CHEFS COLLECTION WINE COOLING STICK IN PACKAGE",
+      "qty": "4,00",
+      "net_price": "3,00",
+      "net_worth": "12,00",
+      "vat_rate": "10%",
+      "gross_worth": "13,20"
+    },
+    {
+      "description": "Refinery Wine Opener",
+      "qty": "2,00",
+      "net_price": "10,00",
+      "net_worth": "20,00",
+      "vat_rate": "10%",
+      "gross_worth": "22,00"
+    }
+  ],
+  "totals": {
+    "total_net": "$ 100,97",
+    "total_vat": "$ 10,10",
+    "total_gross": "$ 111,07"
+  },
+  "label_fixes": []
+}

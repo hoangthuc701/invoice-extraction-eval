@@ -1,0 +1,160 @@
+{
+ "doc_id": "real-003",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "FAC 3D/0/2019/09/05/289",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-09-02",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "IKEA Portugal. Móveis e Decoração de Produtor REE Nº PT000 642. 135 C 0 EN250, R 28 Setembro 2660 001 Freilas",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "Flikehome Mediação Imobiliária Avenida da Liberdade 36, 1ºB , PT 1250-145 Lisboa",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "505416654",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Art/EAN 70323600 BILLSBRO puxad 120 mm cor de aco",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "20,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "20,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Art/EAN 20335120 LYSEKIL pl pd 119.6x55 dupla fac",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "3",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "30,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "90,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "90,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Art/EAN 80335117 LYSEKIL clh phl pd 120 alumínio",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "3",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "15,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "45,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "45,00",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "126,02",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "28,98",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "155,00",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 13199,
+ "latency_s": 105.48,
+ "route": "vision"
+}

@@ -1,0 +1,34 @@
+{
+  "doc_id": "fresh-001",
+  "split": "real_photo_fresh",
+  "file": "fresh-001.jpg",
+  "source": "Cruz & Castelli, Zenodo 10.5281/zenodo.6371710 (CC BY 4.0) 20210429_202207.jpg",
+  "kind": "real_photo",
+  "degradations": [],
+  "country": "PT",
+  "date_order": "dmy",
+  "scored_fields": [
+    "invoice_no",
+    "invoice_date",
+    "seller_tax_id",
+    "client_tax_id",
+    "total_vat",
+    "total_gross"
+  ],
+  "header": {
+    "invoice_no": "FT 04400031907201225/000124",
+    "invoice_date": "2019-08-05",
+    "seller": "pingo doce r actor antonio silva, n7, 1649-033 lisboa",
+    "client": null,
+    "seller_tax_id": "500829993",
+    "client_tax_id": "510776914",
+    "iban": null
+  },
+  "items": null,
+  "totals": {
+    "total_net": null,
+    "total_vat": "2.03",
+    "total_gross": "10.88"
+  },
+  "label_fixes": []
+}

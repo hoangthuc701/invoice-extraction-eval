@@ -1,0 +1,79 @@
+{
+  "doc_id": "dev-016",
+  "split": "dev",
+  "file": "dev-016.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 test#10",
+  "kind": "degraded",
+  "degradations": [
+    "blur r=0.9",
+    "uneven lighting"
+  ],
+  "header": {
+    "invoice_no": "72455228",
+    "invoice_date": "05/11/2021",
+    "seller": "Potts, Reed and Miller USCGC Weeks FPO AA 06868",
+    "client": "Brady LLC 26039 Anita Stravenue North Peter, WA 22187",
+    "seller_tax_id": "913-82-5781",
+    "client_tax_id": "953-75-0545",
+    "iban": "GB54RDGK95400103726634"
+  },
+  "items": [
+    {
+      "description": "PlayStation 5 Console Disc Version **PREORDER**",
+      "qty": "1,00",
+      "net_price": "899,99",
+      "net_worth": "899,99",
+      "vat_rate": "10%",
+      "gross_worth": "989,99"
+    },
+    {
+      "description": "Sony PlayStation 4 Slim 1TB (Upgraded to SSD) Black Game Console",
+      "qty": "2,00",
+      "net_price": "150,00",
+      "net_worth": "300,00",
+      "vat_rate": "10%",
+      "gross_worth": "330,00"
+    },
+    {
+      "description": "Nintendo Gameboy Pocket Console Clear Purple with Box MGB-001 Japan Tested 53",
+      "qty": "1,00",
+      "net_price": "85,00",
+      "net_worth": "85,00",
+      "vat_rate": "10%",
+      "gross_worth": "93,50"
+    },
+    {
+      "description": "NEC PC Engine INTERFACE UNIT IFU-30 CD ROM Console PI-TG001 Tested Japan",
+      "qty": "1,00",
+      "net_price": "159,99",
+      "net_worth": "159,99",
+      "vat_rate": "10%",
+      "gross_worth": "175,99"
+    },
+    {
+      "description": "SONY Playstation2 Slim Console set \" SCPH-90000 / White \" / TESTED Working 11194",
+      "qty": "4,00",
+      "net_price": "90,00",
+      "net_worth": "360,00",
+      "vat_rate": "10%",
+      "gross_worth": "396,00"
+    },
+    {
+      "description": "Magnavox Odyssey 2 Microprocessor Console System w Joy Sticks & 15 Games - 1978",
+      "qty": "1,00",
+      "net_price": "155,00",
+      "net_worth": "155,00",
+      "vat_rate": "10%",
+      "gross_worth": "170,50"
+    }
+  ],
+  "totals": {
+    "total_net": "$1959,98",
+    "total_vat": "$ 196,00",
+    "total_gross": "$2155,98"
+  },
+  "label_fixes": [
+    "items.0.description",
+    "items.4.description"
+  ]
+}

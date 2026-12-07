@@ -1,0 +1,96 @@
+{
+ "doc_id": "dev-030",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "84635791",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "04/17/2020",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Jimenez, Cummings and Ross 5907 Amanda Hills Apt. 227 Rachelburgh, ME 69330",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Jones Ltd 915 Brian Prairie Suite 967 Norrischester, WY 77144",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "929-71-2703",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "977-91-8574",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB68BGUP70302879698237",
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Sony PlayStation 2 Console - Black (SCPH-39001) w/ 2 Controllers and 5 Games",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "79,99",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "319,96",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "351,96",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 319,96",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 32,00",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 351,96",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4012,
+ "output_tokens": 509,
+ "latency_s": 4.04,
+ "route": "vision"
+}

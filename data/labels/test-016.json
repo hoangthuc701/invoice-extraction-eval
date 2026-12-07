@@ -1,0 +1,86 @@
+{
+  "doc_id": "test-016",
+  "split": "test",
+  "file": "test-016.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#28",
+  "kind": "degraded",
+  "degradations": [
+    "rotate -3.4 deg",
+    "uneven lighting",
+    "downscale x0.47",
+    "blur r=1.4"
+  ],
+  "header": {
+    "invoice_no": "97675851",
+    "invoice_date": "05/25/2016",
+    "seller": "Baird PLC 11992 Katherine Centers Hermanfort, WY 69336",
+    "client": "Smith, Reynolds and Dunn 54702 Amanda Light Apt. 767 Bryantbury, UT 94774",
+    "seller_tax_id": "927-99-1999",
+    "client_tax_id": "922-98-7164",
+    "iban": "GB36JVRT41596393361847"
+  },
+  "items": [
+    {
+      "description": "Lives of the Artists, Vol. 2",
+      "qty": "4,00",
+      "net_price": "4,49",
+      "net_worth": "17,96",
+      "vat_rate": "10%",
+      "gross_worth": "19,76"
+    },
+    {
+      "description": "A Woman of Substance",
+      "qty": "2,00",
+      "net_price": "4,89",
+      "net_worth": "9,78",
+      "vat_rate": "10%",
+      "gross_worth": "10,76"
+    },
+    {
+      "description": "The Heart of Rock & Soul by Dave Marsh",
+      "qty": "2,00",
+      "net_price": "4,49",
+      "net_worth": "8,98",
+      "vat_rate": "10%",
+      "gross_worth": "9,88"
+    },
+    {
+      "description": "The Epic of Gilgamesh",
+      "qty": "5,00",
+      "net_price": "4,49",
+      "net_worth": "22,45",
+      "vat_rate": "10%",
+      "gross_worth": "24,70"
+    },
+    {
+      "description": "CCNA 200-301 50GB AUG 2020 Cisco Video/Official Books/Exam Dumps/Licences",
+      "qty": "3,00",
+      "net_price": "1,99",
+      "net_worth": "5,97",
+      "vat_rate": "10%",
+      "gross_worth": "6,57"
+    },
+    {
+      "description": "Theodore Boone: The Activist by John Grisham",
+      "qty": "1,00",
+      "net_price": "4,49",
+      "net_worth": "4,49",
+      "vat_rate": "10%",
+      "gross_worth": "4,94"
+    },
+    {
+      "description": "Sasinowski M-Heir Of Ra BOOK NEW",
+      "qty": "4,00",
+      "net_price": "17,76",
+      "net_worth": "71,04",
+      "vat_rate": "10%",
+      "gross_worth": "78,14"
+    }
+  ],
+  "totals": {
+    "total_net": "$ 140,67",
+    "total_vat": "$ 14,07",
+    "total_gross": "$ 154,74"
+  },
+  "label_fixes": []
+}

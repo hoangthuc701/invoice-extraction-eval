@@ -1,0 +1,96 @@
+{
+ "doc_id": "fresh-013",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "FR 270652001/042320",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019 02-24 18:29:54",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "BP DOMINGOS SEQUEIRA, PETROCONDE COMBUSTIVEIS, LDA., Rua Domingos Sequeira, n.20 Tel:213900866, 1350-122 Lisboa",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME - MEDIAÇÃO IMOBILIARIA, LDA., R. SARAIVA DE CARVALHO, N.º 244, 3.º DTO, 1350-302 LISBOA",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "508359333",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "PT510776914",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "ULTIMATE DIESEL BOMBA NR: 2",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "6,46 Lit",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,549 EUR/Lit",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "8,13",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "10,00 EUR",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "8,13",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "1,87",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "10,00 EUR",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 3648,
+ "latency_s": 28.58,
+ "route": "vision"
+}

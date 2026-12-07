@@ -1,0 +1,96 @@
+{
+ "doc_id": "real-008",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "02614/91001EA",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "20-06-2019 14:50:49",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "EVA Av. da Republica,5 8001 Faro Codex",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "flikehone algarve",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "502.536.021",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "PT 514407395",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "1 INTEIRO",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "18,87",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "18,87",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "6,00%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "20,00",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "18,87",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "1,13",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "20,00",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 416,
+ "latency_s": 3.84,
+ "route": "vision"
+}

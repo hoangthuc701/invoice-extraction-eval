@@ -1,0 +1,83 @@
+{
+  "doc_id": "devhard-009",
+  "split": "dev_hard",
+  "file": "devhard-009.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 test#21",
+  "kind": "hard",
+  "degradations": [
+    "perspective (top squeeze 3%)",
+    "rotate -4.4 deg",
+    "downscale x0.31",
+    "blur r=1.8",
+    "strong shadow",
+    "sensor noise",
+    "jpeg q=30"
+  ],
+  "header": {
+    "invoice_no": "77404624",
+    "invoice_date": "10/20/2014",
+    "seller": "Hayes-Mcdonald 6220 Hughes Isle East Charlesmouth, NM 82727",
+    "client": "Sheppard, Guerrero and Castillo 8846 Bryan Turnpike Wallaceborough, WI 93615",
+    "seller_tax_id": "906-99-8086",
+    "client_tax_id": "960-84-4731",
+    "iban": "GB91DIDO06197597108680"
+  },
+  "items": [
+    {
+      "description": "HP Desktop Computer 400 G1 Core i3 3.4GHz 8GB 256GB SSD 19\" LCD Windows 10 PC",
+      "qty": "2,00",
+      "net_price": "139,95",
+      "net_worth": "279,90",
+      "vat_rate": "10%",
+      "gross_worth": "307,89"
+    },
+    {
+      "description": "Lenovo C20-00...all in one desktop computer ..with Wireless Mouse....",
+      "qty": "5,00",
+      "net_price": "277,64",
+      "net_worth": "1388,20",
+      "vat_rate": "10%",
+      "gross_worth": "1527,02"
+    },
+    {
+      "description": "AMD Quad Core Custom Built Gaming PC Computer Desktop 16GB 2TB Blue LED",
+      "qty": "4,00",
+      "net_price": "509,99",
+      "net_worth": "2039,96",
+      "vat_rate": "10%",
+      "gross_worth": "2 243,96"
+    },
+    {
+      "description": "CUSTOM BUILT AMD RYZEN THREADRIPPER GAMING COMPUTER , 32 GB RAM,",
+      "qty": "3,00",
+      "net_price": "1 400,00",
+      "net_worth": "4200,00",
+      "vat_rate": "10%",
+      "gross_worth": "4 620,00"
+    },
+    {
+      "description": "Dell Desktop Computer Optiplex 790 Tower PC Core i5 8GB 500GB Windows 10 Pro",
+      "qty": "5,00",
+      "net_price": "149,95",
+      "net_worth": "749,75",
+      "vat_rate": "10%",
+      "gross_worth": "824,73"
+    },
+    {
+      "description": "Intel Compute Stick PC (32GB, 1.33GHz, 2GB) - BOXSTCK1A32WFC + Wireless Keyboard",
+      "qty": "1,00",
+      "net_price": "29,99",
+      "net_worth": "29,99",
+      "vat_rate": "10%",
+      "gross_worth": "32,99"
+    }
+  ],
+  "totals": {
+    "total_net": "$8687,80",
+    "total_vat": "$ 868,78",
+    "total_gross": "$9556,58"
+  },
+  "label_fixes": [
+    "items.5.description"
+  ]
+}

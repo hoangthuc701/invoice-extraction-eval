@@ -1,0 +1,192 @@
+{
+ "doc_id": "test-019",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "65095335",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "02/15/2017",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Payne-Davis, 2065 Joshua Via, Lake Chadmouth, TX 15224",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Flores LLC, 45998 Lance Shores, Martinchester, NH 74633",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "963-77-0670",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "946-95-4678",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB82ORRJ16785128958323",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "15\"x15\" White Marble Chess Top Table Carnelian Inlay Art Black Friday Gift Deco",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "600,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "600,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "660,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Antique Vintage style hand carved table \"Unique\"",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "13 000,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "26 000,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "28 600,00",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "15\"x15\" White Decorative Coffee Table Top Lapis Lazuli Marquetry Patio Décor",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "645,77",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "3 228,85",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "3 551,73",
+     "confidence": "high",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "6'x3' White Marble Dining Table Top Multi Inlay Floral Elephant Art Decor H4952",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "6 408,49",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "12 816,98",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "14 098,68",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 42 645,83",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 4 264,58",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 46 910,41",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3081,
+ "output_tokens": 3212,
+ "latency_s": 25.05,
+ "route": "vision"
+}

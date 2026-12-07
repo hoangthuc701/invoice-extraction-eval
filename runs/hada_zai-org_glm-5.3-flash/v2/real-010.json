@@ -1,0 +1,96 @@
+{
+ "doc_id": "real-010",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "PD 001/1709679",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "10/11/2017",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "…, Lda., 1100-391 Lisboa",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME LISBOA",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "501 470 492",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "GASOLINA SP 95",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "5.04",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1.264",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "6.37",
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23.0",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "7.83",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "6.37",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "1.46",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "7.83",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 5260,
+ "latency_s": 53.4,
+ "route": "vision"
+}

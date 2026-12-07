@@ -1,0 +1,96 @@
+{
+ "doc_id": "fresh-003",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "012010012812FAAA00000111742019/000019341",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "19-11-19",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Petrosalsa,Lda. - 11174, PETROSALSA - DISTRIBUICAO COMB., LD, AV ELIAS GARCIA, 76 - 3° - E, 1049-055LISBOA Tel.:219470260",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKE HOME",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "PT505341549",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "GASOLINA SIMPLES 95",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "25.74 L",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1.554 EUR / L",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23.00 %",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "40.00",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "7.48",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "40.00",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 8444,
+ "latency_s": 62.23,
+ "route": "vision"
+}

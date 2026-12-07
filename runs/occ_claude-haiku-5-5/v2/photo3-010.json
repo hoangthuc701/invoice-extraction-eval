@@ -1,0 +1,160 @@
+{
+ "doc_id": "photo3-010",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "A/29567",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "04/03/2019",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "JMTD-FERRAGENS DO COMBRO LDA, Calçada do Combro Nº3, 1200-110 LISBOA",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "FLKEHOME Lda, Morada.:",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "513 350 535",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Chave Universal Especial",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "9 Un",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,50",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "13,50",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "13,50",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Chave Pontos",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "6 Un",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "9,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "54,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "54,00",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "1Cx. Buchas de Plastico",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "2 Un",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "7,00",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "14,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "14,00",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "66,26",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "15,24",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "81,50",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 731,
+ "latency_s": 7.42,
+ "route": "vision"
+}

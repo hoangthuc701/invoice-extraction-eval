@@ -1,0 +1,34 @@
+{
+  "doc_id": "photo3-004",
+  "split": "real_photo_3",
+  "file": "photo3-004.jpg",
+  "source": "Cruz & Castelli, Zenodo 10.5281/zenodo.6371710 (CC BY 4.0) 20210508_204541.jpg",
+  "kind": "real_photo",
+  "degradations": [],
+  "country": "PT",
+  "date_order": "dmy",
+  "scored_fields": [
+    "invoice_no",
+    "invoice_date",
+    "seller_tax_id",
+    "client_tax_id",
+    "total_vat",
+    "total_gross"
+  ],
+  "header": {
+    "invoice_no": "012010004110F AAB00000112722018/000007688",
+    "invoice_date": "27-07-18",
+    "seller": "galp rua correia teles 20 b 1350-099lisboa",
+    "client": null,
+    "seller_tax_id": "PT500119406",
+    "client_tax_id": "510776914",
+    "iban": null
+  },
+  "items": null,
+  "totals": {
+    "total_net": null,
+    "total_vat": "8.31",
+    "total_gross": "44.13"
+  },
+  "label_fixes": []
+}

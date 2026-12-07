@@ -1,0 +1,76 @@
+{
+  "doc_id": "dev-001",
+  "split": "dev",
+  "file": "dev-001.png",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#30",
+  "kind": "clean",
+  "degradations": [],
+  "header": {
+    "invoice_no": "36279024",
+    "invoice_date": "08/18/2014",
+    "seller": "Baker, Michael and Martin 288 Higgins Mission Suite 588 New Ryanfort, CA 65376",
+    "client": "Werner-Castillo 2139 Paul Ramp Suite 264 North Wanda, CT 58759",
+    "seller_tax_id": "986-85-0797",
+    "client_tax_id": "990-96-7449",
+    "iban": "GB83KADG62149078164489"
+  },
+  "items": [
+    {
+      "description": "Oomphies Boys Ankle Boots Shoes Gray Green Kids Size 2 EUC",
+      "qty": "3,00",
+      "net_price": "11,99",
+      "net_worth": "35,97",
+      "vat_rate": "10%",
+      "gross_worth": "39,57"
+    },
+    {
+      "description": "Adult Girl Version Hermione Granger Cosplay Costume Gryffindor Kid size In Stock",
+      "qty": "5,00",
+      "net_price": "64,16",
+      "net_worth": "320,80",
+      "vat_rate": "10%",
+      "gross_worth": "352,88"
+    },
+    {
+      "description": "Boys water/beach/pool black orange and blue hook and loop size 13-1 shoes",
+      "qty": "5,00",
+      "net_price": "1,18",
+      "net_worth": "5,90",
+      "vat_rate": "10%",
+      "gross_worth": "6,49"
+    },
+    {
+      "description": "INC International Concepts Children Shoes nvyzc7, Black, Size Little Kid 2.5",
+      "qty": "3,00",
+      "net_price": "73,48",
+      "net_worth": "220,44",
+      "vat_rate": "10%",
+      "gross_worth": "242,48"
+    },
+    {
+      "description": "Nautica Kids Boys Navy & Red with White Rubber Sole Running Sneakers Shoes US 10",
+      "qty": "1,00",
+      "net_price": "500,00",
+      "net_worth": "500,00",
+      "vat_rate": "10%",
+      "gross_worth": "550,00"
+    },
+    {
+      "description": "Beyblade Burst B-163 Superking Brave Valkyrie.Ev' 2A Top /Launcher /Grip Kid Toy",
+      "qty": "5,00",
+      "net_price": "11,59",
+      "net_worth": "57,95",
+      "vat_rate": "10%",
+      "gross_worth": "63,75"
+    }
+  ],
+  "totals": {
+    "total_net": "$1141,06",
+    "total_vat": "$ 114,11",
+    "total_gross": "$1255,17"
+  },
+  "label_fixes": [
+    "items.0.description",
+    "items.2.description"
+  ]
+}

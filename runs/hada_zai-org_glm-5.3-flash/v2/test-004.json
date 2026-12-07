@@ -1,0 +1,192 @@
+{
+ "doc_id": "test-004",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "42760323",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "09/23/2020",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller": {
+   "value": "Martin-Butler\n1654 Jeremy Garden\nSouth Alexandriaville, VA 71760",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "Patterson, Garza and Adkins\n6224 Arellano Pines\nDavidburgh, SC 86433",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "965-86-2430",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "979-98-4396",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB49OKCD6731511692442",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "YILONG 5'x7.5' Handknotted Silk Carpet Whirlwind Home Decor Classic Rug 0807",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "2 800,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "8 400,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "9 240,00",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Yilong 5'x7' Handknotted Silk Carpet Home Interior Classic Luxury Area Rug 1047",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "8 400,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "16 800,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "18 480,00",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Fluffy Rugs Anti-slip Area Rug Dining Room Carpet Floor Mat Home Bedroom Decor !",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "4,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "4,99",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "19,96",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "21,96",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Turkish Kayseri Small Kilim Rug, Doormat, Bathmat, Decor Area Rug Carpet 41\"x74\"",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "2,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "55,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "110,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "121,00",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 25 329,96",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 2 533,00",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 27 862,96",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3139,
+ "output_tokens": 3256,
+ "latency_s": 23.92,
+ "route": "vision"
+}

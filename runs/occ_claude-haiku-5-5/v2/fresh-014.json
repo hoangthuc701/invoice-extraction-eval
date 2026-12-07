@@ -1,0 +1,96 @@
+{
+ "doc_id": "fresh-014",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "012010004335FAAA00000115032019/000004454",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "08-06-19",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "GALPGESTE, S.A. RUA TOMAS DA FONSECA, TORRE C 2º 1600-209 LISBOA. A.S. LOULE (FARO/LOULE) - 11503",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "Flikehome Algarve Lda",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "PT503043745",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "514407395",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "GASOLEO SIMPLES",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "51.41 L",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1.459 EUR / L",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23.00 %",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "75.00",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "60.98",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "14.02",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "75.00",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 482,
+ "latency_s": 5.49,
+ "route": "vision"
+}

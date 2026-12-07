@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{% block title %}Invoice review{% endblock %}</title>
+<style>
+  body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1d2329; background: #f6f7f9; }
+  header { background: #1d2329; color: #fff; padding: 10px 20px; display: flex; gap: 20px; align-items: center; }
+  header a { color: #fff; text-decoration: none; }
+  main { padding: 16px 20px; }
+  table { border-collapse: collapse; background: #fff; }
+  th, td { border-bottom: 1px solid #e3e6ea; padding: 6px 8px; text-align: left; vertical-align: top; }
+  .pill { padding: 1px 8px; border-radius: 10px; font-size: 12px; background: #e3e6ea; }
+  .needs_review, .failed { background: #ffe2b3; } .approved, .auto_approved { background: #cdeccd; }
+  .flag input, .flag textarea { background: #fff3d6; border-color: #e08a00; }
+  .reasons { color: #a35a00; font-size: 12px; }
+  .conf-low { color: #b00020; } .conf-medium { color: #a35a00; } .conf-high { color: #2e7d32; }
+  .notice { background: #fff3d6; border: 1px solid #e08a00; padding: 8px 12px; margin-bottom: 12px; }
+  .ok { background: #e6f4e6; border-color: #2e7d32; }
+  input[type=text], textarea { width: 100%; box-sizing: border-box; padding: 4px; border: 1px solid #c5cbd3; font: inherit; }
+  button { padding: 6px 14px; font: inherit; cursor: pointer; }
+</style>
+</head>
+<body>
+<header><a href="/"><strong>Invoice review</strong></a>
+  <a href="/?status=needs_review">Needs review</a><a href="/export.csv">Export CSV</a></header>
+<main>{% block body %}{% endblock %}</main>
+</body>
+</html>

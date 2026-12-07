@@ -1,0 +1,288 @@
+{
+ "doc_id": "devhard-019",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "76903393",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "07/24/2012",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Young, Owens and Hall PSC 2231, Box 3989 APO AP 45024",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "King-Wells 014 Julia Locks Johnbury, KY 64775",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "964-86-1473",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "993-82-3637",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB75SYCE31934427988296",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Sony PlayStation 5 Digital Edition 825GB Video Game Console - White",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "550,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "550,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "605,00",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Nintendo Switch Lite Yellow CONSOLE ONLY - No Accessories or Charger [81-1]",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "135,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "675,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "742,50",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "SONY Playstation2 Console SCPH-39000 * Aqua Color * / TESTED 11180",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "60,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "60,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "66,00",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Nintendo 64 N64 Console Black Japan Tested Working NUSHA",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "3,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "49,99",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "149,97",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "164,97",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Sony PlayStation 5 Console - White - Disc Version - CONFIRMED PRE ORDER PS5",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "499,99",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2 499,95",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2 749,95",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Sega V Saturn Victor Console RG-JX1 Gray Tested Working Japan",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "1,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "119,99",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "119,99",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "131,99",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Nintendo Gameboy Original Console Gray with Box Manual DMG-01 Japan Tested 67",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "140,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "700,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "770,00",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 4 754,91",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 475,49",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 5 230,40",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4221,
+ "output_tokens": 1531,
+ "latency_s": 6.5,
+ "route": "vision"
+}

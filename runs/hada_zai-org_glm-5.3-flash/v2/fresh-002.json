@@ -1,0 +1,96 @@
+{
+ "doc_id": "fresh-002",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "1213P1T00A9C900805B03/6673",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "29-08-2019",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "A-SUPERMERCADOS,LDA, MOGENES DA SILVA MARQUES, N. 1, 2530-320 LOURINHA",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "F. LIKE HOME, LISBOA",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "503 957 119",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "0776914",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "GASOLEO SIMPLES",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "15.63 L",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1.279 Eur/L",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23 %",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "20.00 Eur",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "3.74 Eur",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "20.00 Eur",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 3951,
+ "latency_s": 30.13,
+ "route": "vision"
+}

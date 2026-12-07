@@ -1,0 +1,75 @@
+{
+  "doc_id": "test-005",
+  "split": "test",
+  "file": "test-005.pdf",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#45",
+  "kind": "clean",
+  "degradations": [],
+  "header": {
+    "invoice_no": "30885203",
+    "invoice_date": "03/28/2020",
+    "seller": "Shepard PLC 38754 Lisa Grove Lake Billyton, ID 54381",
+    "client": "Mays and Sons 4681 Warner Mountains Gillmouth, NY 78497",
+    "seller_tax_id": "929-84-1184",
+    "client_tax_id": "937-72-6142",
+    "iban": "GB02ONNL63005814637467"
+  },
+  "items": [
+    {
+      "description": "CORK POPS Black WINE OPENER and Foil Remover",
+      "qty": "3,00",
+      "net_price": "8,00",
+      "net_worth": "24,00",
+      "vat_rate": "10%",
+      "gross_worth": "26,40"
+    },
+    {
+      "description": "Stemware Rack Display Kitchen Wine Glass Holder Bottle Carbon Steel Free Punch",
+      "qty": "3,00",
+      "net_price": "42,32",
+      "net_worth": "126,96",
+      "vat_rate": "10%",
+      "gross_worth": "139,66"
+    },
+    {
+      "description": "Bicycle Wine Bottle Holder/Excellent Condition",
+      "qty": "4,00",
+      "net_price": "4,99",
+      "net_worth": "19,96",
+      "vat_rate": "10%",
+      "gross_worth": "21,96"
+    },
+    {
+      "description": "Vintage Anjou Water Goblets/Wine Glass New Set by Leonard Silver MFG 4 Piece Set",
+      "qty": "3,00",
+      "net_price": "9,00",
+      "net_worth": "27,00",
+      "vat_rate": "10%",
+      "gross_worth": "29,70"
+    },
+    {
+      "description": "Wine Things Unlimited - Tipsy Wine Elf Pewter Wine Bottle Stopper/Cork",
+      "qty": "5,00",
+      "net_price": "8,99",
+      "net_worth": "44,95",
+      "vat_rate": "10%",
+      "gross_worth": "49,45"
+    },
+    {
+      "description": "Waterford Elegance Chardonnay Wine Glass, Pair - 40001097 New In Box",
+      "qty": "4,00",
+      "net_price": "19,98",
+      "net_worth": "79,92",
+      "vat_rate": "10%",
+      "gross_worth": "87,91"
+    }
+  ],
+  "totals": {
+    "total_net": "$322,79",
+    "total_vat": "$32,28",
+    "total_gross": "$ 355,07"
+  },
+  "label_fixes": [
+    "header.iban"
+  ]
+}

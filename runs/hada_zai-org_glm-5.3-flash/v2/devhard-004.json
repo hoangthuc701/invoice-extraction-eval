@@ -1,0 +1,96 @@
+{
+ "doc_id": "devhard-004",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "62256280",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "11/08/2020",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller": {
+   "value": "Myers Inc\n41819 Garrett Pass Suite 517\nNew Bryan, NC 40626",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "Cook-Smith\n88740 Tyler Meadow Suite 201\nGarciamouth, KY 01739",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "989-81-3221",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "912-76-2889",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB76VXWW63968024546133",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Yilong 3'x1.5' 400Lines Area Rug High Density Hand Knotted Silk Carpet 221M",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "540,00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2 700,00",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "low",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2 970,00",
+     "confidence": "low",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 2 700,00",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 270,00",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 2 970,00",
+   "confidence": "low",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 1026,
+ "latency_s": 11.36,
+ "route": "vision"
+}

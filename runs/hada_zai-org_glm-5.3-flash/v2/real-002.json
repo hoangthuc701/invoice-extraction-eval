@@ -1,0 +1,96 @@
+{
+ "doc_id": "real-002",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "RB 160104/3538572",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019/01/06-16:17:16",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Infraestruturas de Portugal, S.A., Praça da Portagem, 2809-013 Almada",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "503 933 813",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Portagem.: Sao Pedro",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "net_worth": {
+     "value": null,
+     "confidence": "high",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1.05 EUR",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "1.05 EUR",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 5615,
+ "latency_s": 45.43,
+ "route": "vision"
+}

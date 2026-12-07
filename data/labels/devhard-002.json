@@ -1,0 +1,89 @@
+{
+  "doc_id": "devhard-002",
+  "split": "dev_hard",
+  "file": "devhard-002.jpg",
+  "source": "katanaml-org/invoices-donut-data-v1 validation#17",
+  "kind": "hard",
+  "degradations": [
+    "perspective (top squeeze 3%)",
+    "rotate -4.2 deg",
+    "downscale x0.3",
+    "blur r=1.8",
+    "strong shadow",
+    "sensor noise",
+    "jpeg q=30"
+  ],
+  "header": {
+    "invoice_no": "64281058",
+    "invoice_date": "11/08/2019",
+    "seller": "Zuniga, Short and Jensen 3742 Stephanie Haven Apt. 492 Port Davidfurt, NY 66413",
+    "client": "Wells Ltd 0691 Adam Brook South Brittany, WA 02993",
+    "seller_tax_id": "984-91-8764",
+    "client_tax_id": "951-97-2583",
+    "iban": "GB67BNED14756248228264"
+  },
+  "items": [
+    {
+      "description": "Gaming PC Desktop Computer HDMI RGB Intel i7 RTX 2060, HDD+SSD, Windows 10, Wifi",
+      "qty": "5,00",
+      "net_price": "999,50",
+      "net_worth": "4997,50",
+      "vat_rate": "10%",
+      "gross_worth": "5 497,25"
+    },
+    {
+      "description": "Ryzen Gaming Computer",
+      "qty": "4,00",
+      "net_price": "752,00",
+      "net_worth": "3008,00",
+      "vat_rate": "10%",
+      "gross_worth": "3 308,80"
+    },
+    {
+      "description": "Custom Built Windows 98 Retro Gaming Industrial PC Computer P2 B Montego II 5GB",
+      "qty": "1,00",
+      "net_price": "409,99",
+      "net_worth": "409,99",
+      "vat_rate": "10%",
+      "gross_worth": "450,99"
+    },
+    {
+      "description": "Dell Optiplex Desktop Computer 790 Core i7 8GB RAM 1TB HD DVD Windows 10 PC Wifi",
+      "qty": "5,00",
+      "net_price": "159,95",
+      "net_worth": "799,75",
+      "vat_rate": "10%",
+      "gross_worth": "879,73"
+    },
+    {
+      "description": "HP Windows 10 Pro Desktop Computer Intel QUAD CORE i5 Wifi, Keyboard & Mouse",
+      "qty": "2,00",
+      "net_price": "169,95",
+      "net_worth": "339,90",
+      "vat_rate": "10%",
+      "gross_worth": "373,89"
+    },
+    {
+      "description": "Dell Optiplex Desktop Computer PC Quad Core i5 16GB 1TB HD Wifi Windows 10 Pro",
+      "qty": "3,00",
+      "net_price": "169,95",
+      "net_worth": "509,85",
+      "vat_rate": "10%",
+      "gross_worth": "560,83"
+    },
+    {
+      "description": "Fast i7 RGB Gaming Desktop PC Computer VR-Ready WiFi AAA Fortnite GTAV PUBG IG3",
+      "qty": "5,00",
+      "net_price": "790,00",
+      "net_worth": "3950,00",
+      "vat_rate": "10%",
+      "gross_worth": "4 345,00"
+    }
+  ],
+  "totals": {
+    "total_net": "$ 14 014,99",
+    "total_vat": "$1401,50",
+    "total_gross": "$ 15 416,49"
+  },
+  "label_fixes": []
+}

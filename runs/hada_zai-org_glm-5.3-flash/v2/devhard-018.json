@@ -1,0 +1,160 @@
+{
+ "doc_id": "devhard-018",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "62788012",
+   "confidence": "low",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "03/12/2013",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller": {
+   "value": "Barker-Fletcher, 4689 Pamela Court Suite 384, Courtneychester, UT 24853",
+   "confidence": "low",
+   "flags": []
+  },
+  "client": {
+   "value": "Anderson, Webb and Perkins, 4124 Ray Via, South Elizabeth, HI 42034",
+   "confidence": "low",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "977-94-1841",
+   "confidence": "low",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "999-97-8734",
+   "confidence": "low",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB44TFDA45632987322948",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "VINTAGE ANTIQUE BRASS TABLE TOP WINE BOTTLE OPENER /WOOD HANDLE",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "2.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "60.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "120.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "low",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "132.00",
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Wall Mounted Upside Down Wine Bottle Rack Goblet Glass Holder Storage Organizer",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "5.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "14.98",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "74.90",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "low",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "82.39",
+     "confidence": "low",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Wine spoon",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": "5.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "5.00",
+     "confidence": "low",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "low",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "5.50",
+     "confidence": "low",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 199.90",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 19.99",
+   "confidence": "low",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 219.89",
+   "confidence": "low",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3255,
+ "output_tokens": 1311,
+ "latency_s": 13.65,
+ "route": "vision"
+}

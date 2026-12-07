@@ -1,0 +1,10 @@
+{
+ "doc_id": "fresh-017",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": null,
+ "error": "RuntimeError: HTTP 503: {\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"failed to resolve provider\",\"type\":\"api_error\"}}",
+ "input_tokens": 0,
+ "output_tokens": 0,
+ "latency_s": 19.49,
+ "route": "vision"
+}

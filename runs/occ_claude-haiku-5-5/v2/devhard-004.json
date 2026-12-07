@@ -1,0 +1,96 @@
+{
+ "doc_id": "devhard-004",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "62256280",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "11/08/2020",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Myers Inc 41819 Garrett Pass Suite 517 New Bryan, NC 40626",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "Cook-Smith 88740 Tyler Meadow Suite 201 Garciamouth, KY 01739",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "989-81-3221",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "912-76-2889",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB76VXWW63968024546133",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Vitong 1'x1.5' 400Lines Area Rug High Density Hand knotted Silk Carpet 221H",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "5,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "540,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2 700,00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2 970,00",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 2 700,00",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 270,00",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 2 970,00",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 518,
+ "latency_s": 6.12,
+ "route": "vision"
+}

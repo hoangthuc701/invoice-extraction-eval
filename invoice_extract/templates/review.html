@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% macro cell(name, f, label=None, area=False) -%}
+  <div class="{{ 'flag' if f.flags }}">
+    {% if label %}<label>{{ label }} <span class="conf-{{ f.confidence }}" title="model confidence">{{ f.confidence if f.value }}</span></label>{% endif %}
+    {% if area %}<textarea name="{{ name }}" rows="2">{{ f.value or '' }}</textarea>
+    {% else %}<input type="text" name="{{ name }}" value="{{ f.value or '' }}">{% endif %}
+    {% if f.flags %}<div class="reasons">{{ f.flags | join('; ') }}</div>{% endif %}
+  </div>
+{%- endmacro %}
+{% block title %}#{{ row['id'] }} {{ row['original_name'] }}{% endblock %}
+{% block body %}
+{% if request.query_params.get('saved') %}
+<div class="notice ok">Approved #{{ request.query_params.get('saved') }} ({{ request.query_params.get('hook') }}). Next in queue:</div>
+{% endif %}
+{% if message %}<div class="notice">{{ message }}</div>{% endif %}
+<h2 style="margin-top:0">#{{ row['id'] }} {{ row['original_name'] }} <span class="pill {{ row['status'] }}">{{ row['status'] }}</span></h2>
+<p style="color:#5b6670">{{ row['source'] }} · read via {{ run.route or '?' }} · {{ run.model }} · {{ run.latency_s }}s
+  · {{ run.input_tokens }}/{{ run.output_tokens }} tokens</p>
+{% if run.error %}<div class="notice">Extraction failed: {{ run.error }}. Enter the values by hand.</div>{% endif %}
+{% for f in inv.doc_flags %}<div class="notice">{{ f }}</div>{% endfor %}
+<div style="display:grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start">
+  <div style="position: sticky; top: 8px; max-height: 95vh; overflow: auto; background: #fff">
+    <img src="/doc/{{ row['id'] }}/image" style="width: 100%" alt="document">
+  </div>
+  <form method="post">
+    <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 8px">
+      {% for n in header_fields %}{{ cell(n, inv[n], labels[n], area=n in ('seller', 'client')) }}{% endfor %}
+    </div>
+    <h3>Line items</h3>
+    <table style="width:100%">
+      <tr>{% for n in item_fields %}<th>{{ labels[n] }}</th>{% endfor %}</tr>
+      {% for it in items %}{% set i = loop.index0 %}
+      <tr>{% for n in item_fields %}<td style="{{ 'width:34%' if n == 'description' }}">{{ cell('items.%d.%s' % (i, n), it[n], area=n == 'description') }}</td>{% endfor %}</tr>
+      {% endfor %}
+    </table>
+    <p style="color:#5b6670; font-size:12px">The last row is blank for adding a missed item. Clear every cell of a row to delete it.</p>
+    <h3>Totals</h3>
+    <div style="display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px">
+      {% for n in total_fields %}{{ cell(n, inv[n], labels[n]) }}{% endfor %}
+    </div>
+    <p><label><input type="checkbox" name="force" value="1"> approve anyway (the document itself is inconsistent)</label></p>
+    <button>Approve</button>
+  </form>
+</div>
+{% endblock %}

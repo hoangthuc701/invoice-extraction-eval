@@ -1,0 +1,96 @@
+{
+ "doc_id": "fresh-011",
+ "model": "hada/zai-org/glm-5.3-flash",
+ "invoice": {
+  "invoice_no": {
+   "value": "F U009/14995",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "10-09-2018 18:39:24",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "FARMACIA CENTRAL DE TELHEIRAS, DC - DOSE CERTA, LDA, RUA PROF. EDUARDO ARAQJO COELHO, 5-A, 1600-235 LISBOA, 11061",
+   "confidence": "high",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME, LX",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "514170689",
+   "confidence": "high",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "510776914",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "Ben-U-Ron, 1000 mg x 18 comp",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "high",
+     "flags": []
+    },
+    "net_price": {
+     "value": "2,79",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2,79",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "6%",
+     "confidence": "high",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "2,79",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "2,63",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,16",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "2,79",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 3197,
+ "output_tokens": 6890,
+ "latency_s": 62.78,
+ "route": "vision"
+}

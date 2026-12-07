@@ -1,0 +1,59 @@
+{
+  "doc_id": "dev-028",
+  "split": "dev",
+  "file": "dev-028.png",
+  "source": "katanaml-org/invoices-donut-data-v1 test#20",
+  "kind": "clean",
+  "degradations": [],
+  "header": {
+    "invoice_no": "54394190",
+    "invoice_date": "02/23/2021",
+    "seller": "Nelson, Bird and Mendoza 48426 John Village Suite 517 Boydstad, ID 55416",
+    "client": "Allen Inc USS Smith FPO AP 40020",
+    "seller_tax_id": "976-76-5964",
+    "client_tax_id": "925-90-1124",
+    "iban": "GB63GDHN20059173458044"
+  },
+  "items": [
+    {
+      "description": "Microsoft Xbox One S 1TB Console System Model 1681 w/ One Controller & Cables",
+      "qty": "1,00",
+      "net_price": "219,99",
+      "net_worth": "219,99",
+      "vat_rate": "10%",
+      "gross_worth": "241,99"
+    },
+    {
+      "description": "Nintendo 64 N64 Console Complete in Box Mint Beautiful! From Japan!",
+      "qty": "1,00",
+      "net_price": "269,99",
+      "net_worth": "269,99",
+      "vat_rate": "10%",
+      "gross_worth": "296,99"
+    },
+    {
+      "description": "Pre Order New Sony PlayStation 5 Console Disk Version Ships Fast 11/12 Confirmed",
+      "qty": "3,00",
+      "net_price": "850,00",
+      "net_worth": "2550,00",
+      "vat_rate": "10%",
+      "gross_worth": "2 805,00"
+    },
+    {
+      "description": "Sony SCPH-30001R PlayStation 2 Fat Console System w/ Network Adapter",
+      "qty": "4,00",
+      "net_price": "79,99",
+      "net_worth": "319,96",
+      "vat_rate": "10%",
+      "gross_worth": "351,96"
+    }
+  ],
+  "totals": {
+    "total_net": "$3 359,94",
+    "total_vat": "$ 335,99",
+    "total_gross": "$3695,93"
+  },
+  "label_fixes": [
+    "items.3.description"
+  ]
+}

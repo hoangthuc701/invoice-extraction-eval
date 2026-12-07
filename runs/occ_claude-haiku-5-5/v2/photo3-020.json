@@ -1,0 +1,160 @@
+{
+ "doc_id": "photo3-020",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "2 20190075004/00004992",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "22-05-2019",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "ALDI PORTUGAL Supermerc.,Lda Rua Ponte dos Cavalos 155 2870-674 MONTIJO",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "514407395",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "PAPEL HIG.2 FOLHAS 12X162",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,99 E",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1,99 E",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23,00%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1,99 E",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "PAPEL HIG.2 FOLHAS 12X162",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,99 E",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1,99 E",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23,00%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1,99 E",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "PAPEL HIG.2 FOLHAS 12X162",
+     "confidence": "high",
+     "flags": []
+    },
+    "qty": {
+     "value": "1",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "1,99 E",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "1,99 E",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23,00%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "1,99 E",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "4,85",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "1,12",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "5,97",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 778,
+ "latency_s": 8.14,
+ "route": "vision"
+}

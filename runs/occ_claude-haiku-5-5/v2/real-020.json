@@ -1,0 +1,96 @@
+{
+ "doc_id": "real-020",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "FT 07610071901111752/000125",
+   "confidence": "medium",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "2019-06-20",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "Pingo Doce - Distribuição Alimentar, S.A. Sede: R Actor Antonio Silva,N7,1649-033 Lisboa",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "FLIKEHOME ALGARVE LISBOA LISBOA",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "500829993",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "514407395",
+   "confidence": "high",
+   "flags": []
+  },
+  "iban": {
+   "value": null,
+   "confidence": "high",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "MERCEARIA + PET FOOD E 23% CAFE PD DESCOB.16X8G",
+     "confidence": "medium",
+     "flags": []
+    },
+    "qty": {
+     "value": null,
+     "confidence": "low",
+     "flags": []
+    },
+    "net_price": {
+     "value": null,
+     "confidence": "low",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "2,86",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "23%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "3,52",
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "2,86",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "0,66",
+   "confidence": "high",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "3,52",
+   "confidence": "high",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4151,
+ "output_tokens": 482,
+ "latency_s": 5.42,
+ "route": "vision"
+}

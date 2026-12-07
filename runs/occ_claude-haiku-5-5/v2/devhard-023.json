@@ -1,0 +1,224 @@
+{
+ "doc_id": "devhard-023",
+ "model": "occ/claude-haiku-5-5",
+ "invoice": {
+  "invoice_no": {
+   "value": "32830026",
+   "confidence": "high",
+   "flags": []
+  },
+  "invoice_date": {
+   "value": "12/20/2014",
+   "confidence": "high",
+   "flags": []
+  },
+  "seller": {
+   "value": "George, Casey and Harris 0943 Justin Branch Apt. 233 Ingramberg, DE 59102",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client": {
+   "value": "Stewart, Fields and Scott 07095 Robert Cape Marquezburgh, DC 81706",
+   "confidence": "medium",
+   "flags": []
+  },
+  "seller_tax_id": {
+   "value": "907-77-8965",
+   "confidence": "medium",
+   "flags": []
+  },
+  "client_tax_id": {
+   "value": "995-83-6792",
+   "confidence": "medium",
+   "flags": []
+  },
+  "iban": {
+   "value": "GB81OUZN44807763808287",
+   "confidence": "low",
+   "flags": []
+  },
+  "items": [
+   {
+    "description": {
+     "value": "SONY Playstation2 Console SCPH-50000 \" Peal Color \" / TESTED 11176",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "5.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "45.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "225.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "247.50",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Nintendo Switch Lite Gray CONSOLE ONLY - No Accessories or Charger [85-2]",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "135.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "135.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "148.50",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Nintendo Wii Console RVL-001 Complete Hookups W/ Mario&Sonic: Tested / Working",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "3.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "78.88",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "236.64",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "260.30",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "B351 Nintendo new 3DS console White Japan w/stylus pen",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "4.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "79.99",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "319.96",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "351.96",
+     "confidence": "medium",
+     "flags": []
+    }
+   },
+   {
+    "description": {
+     "value": "Sega Saturn Console Gray HST-3200 HST-3210 Japanese",
+     "confidence": "low",
+     "flags": []
+    },
+    "qty": {
+     "value": "1.00",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_price": {
+     "value": "119.98",
+     "confidence": "medium",
+     "flags": []
+    },
+    "net_worth": {
+     "value": "119.98",
+     "confidence": "medium",
+     "flags": []
+    },
+    "vat_rate": {
+     "value": "10%",
+     "confidence": "medium",
+     "flags": []
+    },
+    "gross_worth": {
+     "value": "131.98",
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  ],
+  "total_net": {
+   "value": "$ 1 036,58",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_vat": {
+   "value": "$ 103,66",
+   "confidence": "medium",
+   "flags": []
+  },
+  "total_gross": {
+   "value": "$ 1 140,24",
+   "confidence": "medium",
+   "flags": []
+  },
+  "doc_flags": []
+ },
+ "error": null,
+ "input_tokens": 4221,
+ "output_tokens": 1195,
+ "latency_s": 6.58,
+ "route": "vision"
+}
