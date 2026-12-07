@@ -1,29 +1,67 @@
 {% extends "base.html" %}
+{% block style %}
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 20px; }
+  .stat { padding: 14px 16px; color: var(--text); display: block; }
+  .stat:hover { text-decoration: none; border-color: var(--border-strong); }
+  .stat.on { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .stat .n { font-size: 26px; font-weight: 700; line-height: 1.2; margin-top: 6px; }
+  .upload { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .upload input[type=file] { flex: 1; min-width: 240px; padding: 14px; border: 1.5px dashed var(--border-strong);
+                             border-radius: 8px; background: var(--bg); color: var(--muted); cursor: pointer; }
+  .docs tr:hover td { background: #fafbfc; }
+  .docs td { vertical-align: middle; }
+  .file { font-weight: 550; color: var(--text); }
+  .flags { display: inline-block; min-width: 24px; text-align: center; padding: 1px 8px; border-radius: 6px; font-weight: 600;
+           font-size: 12px; background: var(--warn-soft); color: var(--warn); }
+  .flags.zero { background: transparent; color: var(--muted); font-weight: 400; }
+  .empty { text-align: center; padding: 40px 12px; color: var(--muted); }
+{% endblock %}
 {% block body %}
 {% if request.query_params.get('saved') %}
-<div class="notice ok">Approved document #{{ request.query_params.get('saved') }} ({{ request.query_params.get('hook') }}).</div>
+<div class="notice ok">&#10003; Approved document #{{ request.query_params.get('saved') }} ({{ request.query_params.get('hook') }}).</div>
 {% endif %}
-<p>
-  {% for s, n in counts.items() %}<a href="/?status={{ s }}" class="pill {{ s }}">{{ s }}: {{ n }}</a> {% endfor %}
-  {% if status %}<a href="/">show all</a>{% endif %}
-</p>
-<form action="/upload" method="post" enctype="multipart/form-data" style="margin: 12px 0">
-  <input type="file" name="file" accept=".pdf,.png,.jpg,.jpeg,.webp,.tif,.tiff" required>
-  <button>Upload and extract</button>
-</form>
-<table>
-  <tr><th>#</th><th>File</th><th>Source</th><th>Status</th><th>Flagged fields</th><th>Received</th></tr>
-  {% for r in rows %}
-  <tr>
-    <td><a href="/doc/{{ r['id'] }}">{{ r['id'] }}</a></td>
-    <td><a href="/doc/{{ r['id'] }}">{{ r['original_name'] }}</a></td>
-    <td>{{ r['source'] }}</td>
-    <td><span class="pill {{ r['status'] }}">{{ r['status'] }}</span></td>
-    <td>{{ flag_counts[r['id']] }}</td>
-    <td>{{ r['created_at'][:16] }}</td>
-  </tr>
-  {% else %}
-  <tr><td colspan="6">Nothing yet. Upload a file, or run <code>python -m invoice_extract process &lt;folder or .eml&gt;</code>.</td></tr>
+
+<div class="stats">
+  <a class="card stat {{ 'on' if not status }}" href="/">
+    <span class="muted">All documents</span><div class="n">{{ counts.values() | sum }}</div>
+  </a>
+  {% for s, n in counts.items() %}
+  <a class="card stat {{ 'on' if status == s }}" href="/?status={{ s }}">
+    <span class="badge {{ s }}">{{ s | replace('_', ' ') | capitalize }}</span><div class="n">{{ n }}</div>
+  </a>
   {% endfor %}
-</table>
+</div>
+
+<div class="card" style="margin-bottom: 20px">
+  <div class="card-body">
+    <form class="upload" action="/upload" method="post" enctype="multipart/form-data">
+      <input type="file" name="file" accept=".pdf,.png,.jpg,.jpeg,.webp,.tif,.tiff" required>
+      <button class="btn primary">Upload and extract</button>
+      <span class="muted">PDF, scan or phone photo. The same file twice is skipped.</span>
+    </form>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head">
+    <h2>{{ (status | replace('_', ' ') | capitalize) if status else 'All documents' }}</h2>
+    {% if status %}<a href="/">Show all</a>{% endif %}
+  </div>
+  <table class="docs">
+    <tr><th style="width:56px">#</th><th>File</th><th>Source</th><th>Status</th><th>Flagged fields</th><th>Received</th></tr>
+    {% for r in rows %}{% set nf = flag_counts[r['id']] %}
+    <tr>
+      <td class="muted">{{ r['id'] }}</td>
+      <td><a class="file" href="/doc/{{ r['id'] }}">{{ r['original_name'] }}</a></td>
+      <td class="muted">{{ r['source'] }}</td>
+      <td><span class="badge {{ r['status'] }}">{{ r['status'] | replace('_', ' ') | capitalize }}</span></td>
+      <td><span class="flags {{ 'zero' if not nf }}">{{ nf }}</span></td>
+      <td class="muted">{{ r['created_at'][:16] | replace('T', ' ') }}</td>
+    </tr>
+    {% else %}
+    <tr><td colspan="6" class="empty">Nothing here yet. Upload a file above, or run
+      <code>python -m invoice_extract process &lt;folder or .eml&gt;</code>.</td></tr>
+    {% endfor %}
+  </table>
+</div>
 {% endblock %}

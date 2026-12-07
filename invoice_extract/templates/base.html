@@ -2,28 +2,77 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}Invoice review{% endblock %}</title>
 <style>
-  body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1d2329; background: #f6f7f9; }
-  header { background: #1d2329; color: #fff; padding: 10px 20px; display: flex; gap: 20px; align-items: center; }
-  header a { color: #fff; text-decoration: none; }
-  main { padding: 16px 20px; }
-  table { border-collapse: collapse; background: #fff; }
-  th, td { border-bottom: 1px solid #e3e6ea; padding: 6px 8px; text-align: left; vertical-align: top; }
-  .pill { padding: 1px 8px; border-radius: 10px; font-size: 12px; background: #e3e6ea; }
-  .needs_review, .failed { background: #ffe2b3; } .approved, .auto_approved { background: #cdeccd; }
-  .flag input, .flag textarea { background: #fff3d6; border-color: #e08a00; }
-  .reasons { color: #a35a00; font-size: 12px; }
-  .conf-low { color: #b00020; } .conf-medium { color: #a35a00; } .conf-high { color: #2e7d32; }
-  .notice { background: #fff3d6; border: 1px solid #e08a00; padding: 8px 12px; margin-bottom: 12px; }
-  .ok { background: #e6f4e6; border-color: #2e7d32; }
-  input[type=text], textarea { width: 100%; box-sizing: border-box; padding: 4px; border: 1px solid #c5cbd3; font: inherit; }
-  button { padding: 6px 14px; font: inherit; cursor: pointer; }
+  :root {
+    --bg: #f4f5f7; --surface: #fff; --border: #e2e5ea; --border-strong: #c9ced6;
+    --text: #1a1f26; --muted: #66707c; --accent: #2f5bea; --accent-soft: #eaf0ff;
+    --warn: #b45309; --warn-soft: #fff7e8; --warn-line: #f0b55a;
+    --ok: #157347; --ok-soft: #e8f6ee; --bad: #c0262d; --bad-soft: #fdecec;
+    --radius: 10px; --shadow: 0 1px 2px rgba(16, 24, 40, .06);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         color: var(--text); background: var(--bg); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { font: 12.5px ui-monospace, "Cascadia Code", Consolas, monospace; background: #eef0f3; padding: 1px 5px; border-radius: 4px; }
+
+  /* top bar */
+  .topbar { position: sticky; top: 0; z-index: 10; background: var(--surface); border-bottom: 1px solid var(--border);
+            display: flex; align-items: center; gap: 24px; padding: 0 24px; height: 56px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 650; color: var(--text); }
+  .brand:hover { text-decoration: none; }
+  .logo { width: 28px; height: 28px; border-radius: 7px; background: var(--accent); color: #fff;
+          display: grid; place-items: center; font-size: 15px; }
+  .nav { display: flex; gap: 4px; }
+  .nav a { color: var(--muted); padding: 6px 10px; border-radius: 7px; font-weight: 500; }
+  .nav a:hover { background: var(--bg); color: var(--text); text-decoration: none; }
+  .nav a.active { background: var(--accent-soft); color: var(--accent); }
+  main { max-width: 1440px; margin: 0 auto; padding: 24px; }
+
+  /* shared pieces */
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
+  .card-head { padding: 14px 18px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .card-head h2, .card-head h3 { margin: 0; font-size: 15px; }
+  .card-body { padding: 16px 18px; }
+  .muted { color: var(--muted); }
+  .badge { display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px; border-radius: 999px;
+           font-size: 12px; font-weight: 600; white-space: nowrap; background: #eef0f3; color: var(--muted); }
+  .badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+  .badge.needs_review { background: var(--warn-soft); color: var(--warn); }
+  .badge.failed { background: var(--bad-soft); color: var(--bad); }
+  .badge.approved, .badge.auto_approved { background: var(--ok-soft); color: var(--ok); }
+  .notice { border-radius: var(--radius); padding: 10px 14px; margin-bottom: 16px; border: 1px solid var(--warn-line);
+            background: var(--warn-soft); color: #7a3e06; display: flex; gap: 10px; align-items: flex-start; }
+  .notice.ok { border-color: #9fd5b5; background: var(--ok-soft); color: #0f5132; }
+  .notice.bad { border-color: #f3b1b4; background: var(--bad-soft); color: #842029; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 8px; font: inherit;
+         font-weight: 600; cursor: pointer; border: 1px solid var(--border-strong); background: var(--surface); color: var(--text); }
+  .btn:hover { background: var(--bg); text-decoration: none; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { background: #2449c4; }
+  input[type=text], textarea { width: 100%; padding: 7px 10px; border: 1px solid var(--border-strong); border-radius: 7px;
+         font: inherit; color: var(--text); background: var(--surface); resize: vertical; }
+  input[type=text]:focus, textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
+  th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  {% block style %}{% endblock %}
 </style>
 </head>
 <body>
-<header><a href="/"><strong>Invoice review</strong></a>
-  <a href="/?status=needs_review">Needs review</a><a href="/export.csv">Export CSV</a></header>
+<header class="topbar">
+  <a class="brand" href="/"><span class="logo">&#9783;</span> Invoice review</a>
+  <nav class="nav">
+    {% set st = request.query_params.get('status') %}
+    <a href="/" class="{{ 'active' if request.url.path == '/' and not st }}">All documents</a>
+    <a href="/?status=needs_review" class="{{ 'active' if st == 'needs_review' }}">Needs review</a>
+    <a href="/export.csv">Export CSV</a>
+  </nav>
+</header>
 <main>{% block body %}{% endblock %}</main>
 </body>
 </html>

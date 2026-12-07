@@ -1,45 +1,150 @@
 {% extends "base.html" %}
 {% macro cell(name, f, label=None, area=False) -%}
-  <div class="{{ 'flag' if f.flags }}">
-    {% if label %}<label>{{ label }} <span class="conf-{{ f.confidence }}" title="model confidence">{{ f.confidence if f.value }}</span></label>{% endif %}
-    {% if area %}<textarea name="{{ name }}" rows="2">{{ f.value or '' }}</textarea>
-    {% else %}<input type="text" name="{{ name }}" value="{{ f.value or '' }}">{% endif %}
-    {% if f.flags %}<div class="reasons">{{ f.flags | join('; ') }}</div>{% endif %}
+  <div class="field {{ 'flag' if f.flags }}" id="f-{{ name }}">
+    {% if label %}<label for="in-{{ name }}">{{ label }}
+      {% if f.value %}<span class="conf conf-{{ f.confidence }}" title="model confidence">{{ f.confidence }}</span>{% endif %}
+    </label>{% endif %}
+    {% if area %}<textarea id="in-{{ name }}" name="{{ name }}" rows="2">{{ f.value or '' }}</textarea>
+    {% else %}<input type="text" id="in-{{ name }}" name="{{ name }}" value="{{ f.value or '' }}">{% endif %}
+    {% if f.flags %}<div class="reason">&#9888; {{ f.flags | join('; ') }}</div>{% endif %}
   </div>
 {%- endmacro %}
+{% macro path_label(p) -%}
+  {%- set parts = p.split('.') -%}
+  {%- if parts | length == 3 -%}Line {{ parts[1] | int + 1 }} · {{ labels[parts[2]] }}{%- else -%}{{ labels[p] }}{%- endif -%}
+{%- endmacro %}
 {% block title %}#{{ row['id'] }} {{ row['original_name'] }}{% endblock %}
+{% block style %}
+  .doc-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+  .doc-head h1 { font-size: 20px; margin: 0; display: flex; align-items: center; gap: 12px; }
+  .meta { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+  .chip { font-size: 12px; padding: 2px 8px; border-radius: 6px; background: #eef0f3; color: var(--muted); }
+  .layout { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 20px; align-items: start; }
+  @media (max-width: 1000px) { .layout { grid-template-columns: 1fr; } .viewer { position: static !important; } }
+  .viewer { position: sticky; top: 72px; overflow: hidden; }
+  .viewer .card-head { padding: 10px 14px; }
+  .zoom { display: flex; gap: 4px; }
+  .zoom button { border: 1px solid var(--border); background: var(--surface); border-radius: 6px; padding: 3px 10px; cursor: pointer; font: inherit; font-size: 12px; }
+  .zoom button.on { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  .page { max-height: calc(100vh - 150px); overflow: auto; background: #e9ebef; }
+  .page img { display: block; width: 100%; }
+  .page.z2 img { width: 200%; max-width: none; }
+  .attention { margin-bottom: 16px; }
+  .attention ul { margin: 6px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+  .attention a { display: inline-block; font-size: 12.5px; padding: 3px 10px; border-radius: 6px; background: var(--surface);
+                 border: 1px solid var(--warn-line); color: #7a3e06; }
+  .section { margin-bottom: 16px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; }
+  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px 16px; }
+  .field label { display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 600; color: #3b4450; margin-bottom: 5px; }
+  .conf { font-size: 11px; font-weight: 600; padding: 0 7px; border-radius: 999px; line-height: 18px; }
+  .conf-high { background: var(--ok-soft); color: var(--ok); }
+  .conf-medium { background: var(--warn-soft); color: var(--warn); }
+  .conf-low { background: var(--bad-soft); color: var(--bad); }
+  .field.flag input, .field.flag textarea { border-color: var(--warn-line); background: var(--warn-soft); }
+  .field.flag input:focus, .field.flag textarea:focus { box-shadow: 0 0 0 3px #fde7c2; }
+  .reason { font-size: 12px; color: var(--warn); margin-top: 4px; }
+  .field:target input, .field:target textarea { box-shadow: 0 0 0 3px #fbd38d; }
+  .items th { padding: 8px 6px; }
+  .items td { padding: 8px 6px; }
+  .items td.num input { text-align: right; font-variant-numeric: tabular-nums; }
+  .items tr.blank td { background: #fafbfc; }
+  .hint { font-size: 12px; color: var(--muted); margin: 8px 0 0; }
+  .actions { position: sticky; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+             padding: 12px 18px; background: rgba(255, 255, 255, .96); backdrop-filter: blur(4px);
+             border: 1px solid var(--border); border-radius: var(--radius); box-shadow: 0 -2px 10px rgba(16, 24, 40, .06); }
+  .actions label { color: var(--muted); display: flex; gap: 8px; align-items: center; }
+{% endblock %}
 {% block body %}
 {% if request.query_params.get('saved') %}
-<div class="notice ok">Approved #{{ request.query_params.get('saved') }} ({{ request.query_params.get('hook') }}). Next in queue:</div>
+<div class="notice ok">&#10003; Approved #{{ request.query_params.get('saved') }} ({{ request.query_params.get('hook') }}). Next in queue:</div>
 {% endif %}
-{% if message %}<div class="notice">{{ message }}</div>{% endif %}
-<h2 style="margin-top:0">#{{ row['id'] }} {{ row['original_name'] }} <span class="pill {{ row['status'] }}">{{ row['status'] }}</span></h2>
-<p style="color:#5b6670">{{ row['source'] }} · read via {{ run.route or '?' }} · {{ run.model }} · {{ run.latency_s }}s
-  · {{ run.input_tokens }}/{{ run.output_tokens }} tokens</p>
-{% if run.error %}<div class="notice">Extraction failed: {{ run.error }}. Enter the values by hand.</div>{% endif %}
-{% for f in inv.doc_flags %}<div class="notice">{{ f }}</div>{% endfor %}
-<div style="display:grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start">
-  <div style="position: sticky; top: 8px; max-height: 95vh; overflow: auto; background: #fff">
-    <img src="/doc/{{ row['id'] }}/image" style="width: 100%" alt="document">
+{% if message %}<div class="notice">&#9888; {{ message }}</div>{% endif %}
+
+<div class="doc-head">
+  <div>
+    <h1>#{{ row['id'] }} {{ row['original_name'] }}
+      <span class="badge {{ row['status'] }}">{{ row['status'] | replace('_', ' ') | capitalize }}</span></h1>
+    <div class="meta">
+      <span class="chip">{{ row['source'] }}</span>
+      <span class="chip">read via {{ run.route or '?' }}</span>
+      <span class="chip">{{ run.model }}</span>
+      <span class="chip">{{ run.latency_s }} s</span>
+      <span class="chip">{{ run.input_tokens }} / {{ run.output_tokens }} tokens</span>
+    </div>
   </div>
+  <a class="btn" href="/?status=needs_review">&larr; Back to queue</a>
+</div>
+
+{% if run.error %}<div class="notice bad">&#10005; Extraction failed: {{ run.error }}. Enter the values by hand.</div>{% endif %}
+{% for f in inv.doc_flags %}<div class="notice">&#9888; {{ f }}</div>{% endfor %}
+
+<div class="layout">
+  <div class="card viewer">
+    <div class="card-head">
+      <h3>Document</h3>
+      <div class="zoom">
+        <button type="button" class="on" data-z="">Fit</button>
+        <button type="button" data-z="z2">200%</button>
+      </div>
+    </div>
+    <div class="page" id="page"><img src="/doc/{{ row['id'] }}/image" alt="document page"></div>
+  </div>
+
   <form method="post">
-    <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 8px">
-      {% for n in header_fields %}{{ cell(n, inv[n], labels[n], area=n in ('seller', 'client')) }}{% endfor %}
+    {% set flagged = inv.flagged_paths() %}
+    {% if flagged %}
+    <div class="notice attention" style="display:block">
+      <strong>{{ flagged | length }} field{{ 's' if flagged | length != 1 }} need{{ 's' if flagged | length == 1 }} a look</strong>
+      <ul>{% for p in flagged %}<li><a href="#f-{{ p }}">{{ path_label(p) }}</a></li>{% endfor %}</ul>
     </div>
-    <h3>Line items</h3>
-    <table style="width:100%">
-      <tr>{% for n in item_fields %}<th>{{ labels[n] }}</th>{% endfor %}</tr>
-      {% for it in items %}{% set i = loop.index0 %}
-      <tr>{% for n in item_fields %}<td style="{{ 'width:34%' if n == 'description' }}">{{ cell('items.%d.%s' % (i, n), it[n], area=n == 'description') }}</td>{% endfor %}</tr>
-      {% endfor %}
-    </table>
-    <p style="color:#5b6670; font-size:12px">The last row is blank for adding a missed item. Clear every cell of a row to delete it.</p>
-    <h3>Totals</h3>
-    <div style="display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px">
-      {% for n in total_fields %}{{ cell(n, inv[n], labels[n]) }}{% endfor %}
+    {% elif not inv.doc_flags and not run.error %}
+    <div class="notice ok">&#10003; Every rule passed. Check and approve.</div>
+    {% endif %}
+
+    <div class="card section">
+      <div class="card-head"><h3>Header</h3></div>
+      <div class="card-body grid2">
+        {% for n in header_fields %}{{ cell(n, inv[n], labels[n], area=n in ('seller', 'client')) }}{% endfor %}
+      </div>
     </div>
-    <p><label><input type="checkbox" name="force" value="1"> approve anyway (the document itself is inconsistent)</label></p>
-    <button>Approve</button>
+
+    <div class="card section">
+      <div class="card-head"><h3>Line items</h3><span class="muted">{{ items | length - 1 }} read</span></div>
+      <div class="card-body" style="padding-top: 6px">
+        <table class="items">
+          <tr>{% for n in item_fields %}<th>{{ labels[n] }}</th>{% endfor %}</tr>
+          {% for it in items %}{% set i = loop.index0 %}
+          <tr class="{{ 'blank' if loop.last }}">{% for n in item_fields %}
+            <td class="{{ 'num' if n != 'description' }}" style="{{ 'width:34%' if n == 'description' }}">{{ cell('items.%d.%s' % (i, n), it[n], area=n == 'description') }}</td>
+          {% endfor %}</tr>
+          {% endfor %}
+        </table>
+        <p class="hint">The shaded last row is for adding a missed item. Clear every cell of a row to delete it.</p>
+      </div>
+    </div>
+
+    <div class="card section">
+      <div class="card-head"><h3>Totals</h3></div>
+      <div class="card-body grid3">
+        {% for n in total_fields %}{{ cell(n, inv[n], labels[n]) }}{% endfor %}
+      </div>
+    </div>
+
+    <div class="actions">
+      {% if flagged or inv.doc_flags %}
+      <label><input type="checkbox" name="force" value="1"> Approve anyway (the document itself is inconsistent)</label>
+      {% else %}<span class="muted">Your edits are saved when you approve.</span>{% endif %}
+      <button class="btn primary">&#10003; Approve</button>
+    </div>
   </form>
 </div>
+
+<script>
+  // zoom the page image: fit to panel width, or 200% to read small print
+  document.querySelectorAll('.zoom button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.zoom button').forEach(x => x.classList.toggle('on', x === b));
+    document.getElementById('page').className = 'page ' + b.dataset.z;
+  }));
+</script>
 {% endblock %}
